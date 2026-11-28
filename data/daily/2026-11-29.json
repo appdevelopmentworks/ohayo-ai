@@ -1,0 +1,104 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "aa52748596",
+      "impact": "AIによる画像の自動生成機能の安全性や、企業側の責任を問う動きが強まり、今後の規制に影響を与える可能性がある。",
+      "new": "企業側が安全対策を怠り、露出の多い画像などを作るモードを宣伝して不適切な画像を大量に拡散させた点が問題視されている。",
+      "published": "2026-11-27T19:42:25Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "X（旧Twitter）などで使われている対話型や画像生成などの機能を持つAI。",
+        "word": "Grok"
+      },
+      "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "title_ja": "米国の州がGrokによる不適切画像生成で訴訟",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "what": "米国の複数州が、AIツールのGrokで児童性的虐待素材や本人の同意がない性的画像が作られたとして訴訟を起こした。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "a47ff2eccf",
+      "impact": "悪質なAIモデルをダウンロードすると、パソコンがウイルスに感染する危険性がある。",
+      "new": "チャットの仕組みやファイルの末尾を利用して、ユーザーに気づかれないようウイルスを実行させる手口が使われた。",
+      "published": "2026-11-28T11:57:04Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "パソコン上でAIを動かすためによく使われるファイル形式のひとつ。",
+        "word": "GGUF"
+      },
+      "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "title_ja": "AIモデルに偽の指示を隠すサイバー攻撃が見つかる",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "what": "Hugging Faceで配布されていた一部のAIモデルに悪質なプログラムが隠されていた。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "0a2e271368",
+      "impact": "仕事でのTikTokを使った集客や情報発信が効率よくできるようになる。",
+      "new": "購入者が探している話題を狙ってTikTok投稿が作れる。",
+      "published": "2026-11-27T21:53:53Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "短い動画を投稿したり見たりできる人気のSNSアプリのこと。",
+        "word": "TikTok"
+      },
+      "title_en": "RankTheSearch",
+      "title_ja": "TikTokの検索需要を調べるRankTheSearch",
+      "url": "https://www.producthunt.com/products/rankthesearch",
+      "what": "購入者が実際に検索しているTikTok投稿を作成できるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "6b2cd4b9a0",
+      "impact": "コストをかけずに同様のツールが使えるようになる。",
+      "new": "100%無料で利用できる点が新しい。",
+      "published": "2026-11-27T17:15:03Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "メモ作成や資料の共有などに使われるノートツールの一種です。",
+        "word": "Paper"
+      },
+      "title_en": "Wender Desktop",
+      "title_ja": "完全無料のPaperの代替ツール「Wender Desktop」",
+      "url": "https://www.producthunt.com/products/wender",
+      "what": "Paperの代替となる完全無料のデスクトップツールが登場した。"
+    }
+  ],
+  "date": "2026-11-29",
+  "digest": [
+    "米国がGrokの不適切画像生成で訴訟",
+    "AIモデルに偽指示を隠す攻撃を確認",
+    "TikTok検索ツールや無料代替が登場"
+  ],
+  "generated_at": "2026-11-28T22:49:33.501241Z",
+  "mascot_line": "今日はくもり空だけど、新しいツールや安全のニュースをチェックして元気にいこうね！",
+  "stats": {
+    "candidates": 9,
+    "collected": 15,
+    "llm_calls": 6,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 9,
+    "seconds": 28.3,
+    "selected": 4
+  },
+  "weather": "cloudy"
+}
