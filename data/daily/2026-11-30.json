@@ -1,0 +1,61 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "df7354f989",
+      "impact": "アカウントが停止されると生活や仕事に大きな影響が出るため、今後の規約や仕組みの改善が求められる。",
+      "new": "Geminiの利用規約や自動検出の仕組みによってアカウントが使えなくなる不安が共有されたこと。",
+      "published": "2026-11-29T14:01:07Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "Googleが提供しているAIサービスの名前です。",
+        "word": "Gemini"
+      },
+      "title_en": "Google account banned due to Gemini usage?",
+      "title_ja": "Gemini利用でGoogleアカウントが停止される懸念",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "what": "長年のGoogleユーザーが、Geminiの利用でアカウントが停止されるリスクに不安を訴えている。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "5849db5c21",
+      "impact": "調べたい論文をスムーズに見つけられるようになる。",
+      "new": "完全に思い出せない内容からも論文を検索できる点。",
+      "published": "2026-11-29T03:57:43Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Scholar Search by Context.dev",
+      "title_ja": "あやふばな記憶から論文を探せるツール",
+      "url": "https://www.producthunt.com/products/context-dev",
+      "what": "あやふばな記憶から研究論文を探し出せるツールが登場した。"
+    }
+  ],
+  "date": "2026-11-30",
+  "digest": [
+    "ジェミニ利用でグーグルアカウント停止の懸念がある。",
+    "長年のユーザーが規約や自動検出の仕組みに不安を訴えている。",
+    "あいまいな記憶から論文を探し出せる便利なツールが登場した。"
+  ],
+  "generated_at": "2026-11-29T23:11:18.430161Z",
+  "mascot_line": "おはようAI！今日はとてもおだやかないい天気だね。新しいツールも使って楽しく進もう！",
+  "stats": {
+    "candidates": 6,
+    "collected": 10,
+    "llm_calls": 4,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 6,
+    "seconds": 17.2,
+    "selected": 2
+  },
+  "weather": "sunny"
+}

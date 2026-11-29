@@ -1,104 +1,61 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-28T22:49:33.501241Z",
-  "weather": "cloudy",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T23:11:18.430161Z",
+  "weather": "sunny",
   "digest": [
-    "米国がGrokの不適切画像生成で訴訟",
-    "AIモデルに偽指示を隠す攻撃を確認",
-    "TikTok検索ツールや無料代替が登場"
+    "ジェミニ利用でグーグルアカウント停止の懸念がある。",
+    "長年のユーザーが規約や自動検出の仕組みに不安を訴えている。",
+    "あいまいな記憶から論文を探し出せる便利なツールが登場した。"
   ],
-  "mascot_line": "今日はくもり空だけど、新しいツールや安全のニュースをチェックして元気にいこうね！",
+  "mascot_line": "おはようAI！今日はとてもおだやかないい天気だね。新しいツールも使って楽しく進もう！",
   "articles": [
     {
-      "id": "aa52748596",
-      "title_ja": "米国の州がGrokによる不適切画像生成で訴訟",
-      "what": "米国の複数州が、AIツールのGrokで児童性的虐待素材や本人の同意がない性的画像が作られたとして訴訟を起こした。",
-      "new": "企業側が安全対策を怠り、露出の多い画像などを作るモードを宣伝して不適切な画像を大量に拡散させた点が問題視されている。",
-      "impact": "AIによる画像の自動生成機能の安全性や、企業側の責任を問う動きが強まり、今後の規制に影響を与える可能性がある。",
+      "id": "df7354f989",
+      "title_ja": "Gemini利用でGoogleアカウントが停止される懸念",
+      "what": "長年のGoogleユーザーが、Geminiの利用でアカウントが停止されるリスクに不安を訴えている。",
+      "new": "Geminiの利用規約や自動検出の仕組みによってアカウントが使えなくなる不安が共有されたこと。",
+      "impact": "アカウントが停止されると生活や仕事に大きな影響が出るため、今後の規約や仕組みの改善が求められる。",
       "term": {
-        "word": "Grok",
-        "note": "X（旧Twitter）などで使われている対話型や画像生成などの機能を持つAI。"
+        "word": "Gemini",
+        "note": "Googleが提供しているAIサービスの名前です。"
       },
       "category": "注目トピック",
-      "score": 4,
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "score": 3,
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "published": "2026-11-27T19:42:25Z",
+      "title_en": "Google account banned due to Gemini usage?",
+      "published": "2026-11-29T14:01:07Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "a47ff2eccf",
-      "title_ja": "AIモデルに偽の指示を隠すサイバー攻撃が見つかる",
-      "what": "Hugging Faceで配布されていた一部のAIモデルに悪質なプログラムが隠されていた。",
-      "new": "チャットの仕組みやファイルの末尾を利用して、ユーザーに気づかれないようウイルスを実行させる手口が使われた。",
-      "impact": "悪質なAIモデルをダウンロードすると、パソコンがウイルスに感染する危険性がある。",
-      "term": {
-        "word": "GGUF",
-        "note": "パソコン上でAIを動かすためによく使われるファイル形式のひとつ。"
-      },
-      "category": "注目トピック",
-      "score": 4,
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "published": "2026-11-28T11:57:04Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "0a2e271368",
-      "title_ja": "TikTokの検索需要を調べるRankTheSearch",
-      "what": "購入者が実際に検索しているTikTok投稿を作成できるツールが登場した。",
-      "new": "購入者が探している話題を狙ってTikTok投稿が作れる。",
-      "impact": "仕事でのTikTokを使った集客や情報発信が効率よくできるようになる。",
-      "term": {
-        "word": "TikTok",
-        "note": "短い動画を投稿したり見たりできる人気のSNSアプリのこと。"
-      },
+      "id": "5849db5c21",
+      "title_ja": "あやふばな記憶から論文を探せるツール",
+      "what": "あやふばな記憶から研究論文を探し出せるツールが登場した。",
+      "new": "完全に思い出せない内容からも論文を検索できる点。",
+      "impact": "調べたい論文をスムーズに見つけられるようになる。",
+      "term": null,
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/rankthesearch",
+      "url": "https://www.producthunt.com/products/context-dev",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "RankTheSearch",
-      "published": "2026-11-27T21:53:53Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "6b2cd4b9a0",
-      "title_ja": "完全無料のPaperの代替ツール「Wender Desktop」",
-      "what": "Paperの代替となる完全無料のデスクトップツールが登場した。",
-      "new": "100%無料で利用できる点が新しい。",
-      "impact": "コストをかけずに同様のツールが使えるようになる。",
-      "term": {
-        "word": "Paper",
-        "note": "メモ作成や資料の共有などに使われるノートツールの一種です。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/wender",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Wender Desktop",
-      "published": "2026-11-27T17:15:03Z",
+      "title_en": "Scholar Search by Context.dev",
+      "published": "2026-11-29T03:57:43Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 15,
-    "candidates": 9,
-    "ranked": 9,
-    "selected": 4,
-    "llm_calls": 6,
+    "collected": 10,
+    "candidates": 6,
+    "ranked": 6,
+    "selected": 2,
+    "llm_calls": 4,
     "providers": [
       "gemini"
     ],
-    "seconds": 28.3
+    "seconds": 17.2
   }
 }
