@@ -1,0 +1,178 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "574d73863e",
+      "impact": "大企業や政府が、自社のデータセンター内で安全に最先端AIを利用できる環境が整う",
+      "new": "AWSとOpenAIが共同でエンジニアを派遣し、企業のAI実装を直接支援する",
+      "published": "2026-12-01T16:30:00Z",
+      "score": 4,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "AWSが提供する、複数のAIモデルを安全に管理・利用するためのクラウドサービス",
+        "word": "Amazon Bedrock"
+      },
+      "title_en": "OpenAI and AWS expand partnership at re:Invent",
+      "title_ja": "OpenAIとAWSが提携拡大、企業向けAI導入を支援",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "what": "OpenAIとAWSが提携を拡大し、企業のサイバーセキュリティ強化とAI本番運用を支援"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "d8c1c57edd",
+      "impact": "AIサービスへの依存度が高まる中、突然の利用停止リスクを認識し、代替手段の準備が重要になる",
+      "new": "利用停止の事前通知や理由説明がなく、問い合わせても回答が得られなかった点が問題視されている",
+      "published": "2026-12-01T15:41:50Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの回答を別のAIの学習データとして使う行為。今回のケースでは誤検知とされている。",
+        "word": "蒸留（distillation）"
+      },
+      "title_en": "Anthropic suspended us in the busiest week of the year",
+      "title_ja": "Anthropicが利用停止、事前通知なしにAIが途絶",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "what": "EC支援AIを開発する企業が、Anthropicから事前連絡なくモデル利用を停止された"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "8ce253a3f8",
+      "impact": "研究や調査の自動化ツールが安価になり、より複雑なタスクに対応可能になる",
+      "new": "検索環境をシミュレーションし、低コストで高性能なAIエージェントを訓練できる",
+      "published": "2026-12-01T15:56:55Z",
+      "score": 3,
+      "source": "hf_blog",
+      "source_name": "Hugging Face Blog",
+      "summary_only": false,
+      "term": {
+        "note": "AIが自分で検索や読み込みを繰り返し、答えを導き出すための学習環境を人工的に作る仕組み",
+        "word": "シミュレーション環境"
+      },
+      "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "title_ja": "Hugging Faceが低コストで訓練できる研究用AI公開",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "what": "Hugging Faceが、安価に訓練できるオープンソースの深層研究AI「DR Tulu 2」を公開した"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "ac1812644c",
+      "impact": "会議の議事録作成時間を短縮し、業務効率を高められる",
+      "new": "PC上でもクラウドでも、あらゆる通話の議事録を自動作成できる",
+      "published": "2026-12-02T04:23:44Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Wafflenote",
+      "title_ja": "PCやクラウドで使える会議議事録AIツール登場",
+      "url": "https://www.producthunt.com/products/wafflenote",
+      "what": "あらゆる通話の議事録をPCやクラウドで管理できるツールが公開された"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "92d7c4c539",
+      "impact": "アプリ内で音声からテキストへの変換が手軽にできる",
+      "new": "どのアプリでも音声を送信可能なテキストに変換できる",
+      "published": "2026-12-02T02:02:47Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Willow for Android",
+      "title_ja": "音声を送信用テキストに変換するAndroidアプリ",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "what": "音声を送信可能なテキストに変換するAndroidアプリ"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "74ea16b507",
+      "impact": "高速なコード生成で開発作業の効率化が期待できる",
+      "new": "",
+      "published": "2026-12-02T01:51:30Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "AIモデルの重み（パラメータ）が公開されており、誰でもダウンロードして利用や改造できるAIのこと",
+        "word": "オープンウェイト"
+      },
+      "title_en": "Amazon Ergo",
+      "title_ja": "Amazonが高速なオープンウェイトAI「Ergo」公開",
+      "url": "https://www.producthunt.com/products/amazon-ergo",
+      "what": ""
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "f00d53c688",
+      "impact": "AIエージェントがSNSの運用を代行し、投稿作業の負担を減らせる",
+      "new": "AIエージェントがSNSの運用を直接実行できる仕組み",
+      "published": "2026-12-01T23:03:56Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "特定のタスクをAIに自動で実行させるための接続規格やツール",
+        "word": "MCP"
+      },
+      "title_en": "Atelier Social MCP",
+      "title_ja": "AIエージェントがSNS運用を代行するツール登場",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "what": "AIエージェントがSNSの運用を代行するツールが公開された"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "888da60053",
+      "impact": "複雑なプログラミング作業を高速かつ低コストで自動化できる",
+      "new": "1.1兆パラメータの軽量なMoEモデルで、高速処理を実現",
+      "published": "2026-11-23T19:59:25Z",
+      "score": 3,
+      "source": "hf_models",
+      "source_name": "HF Trending Models",
+      "summary_only": false,
+      "term": {
+        "note": "モデルの全パラメータのうち、その瞬間に実際に計算に使われる部分の割合のこと",
+        "word": "アクティブパラメータ"
+      },
+      "title_en": "Amazon-FMR/Ergo",
+      "title_ja": "Amazonが高速なAI「Ergo」を公開",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "what": "Amazonがソフトウェア開発向けAIモデル「Ergo」を公開した"
+    }
+  ],
+  "date": "2026-12-02",
+  "digest": [
+    "OpenAIとAWSが提携拡大し企業支援",
+    "Anthropicが事前通知なく利用停止",
+    "Amazonが高速AIモデルErgoを公開"
+  ],
+  "generated_at": "2026-12-02T14:28:02.469266Z",
+  "mascot_line": "今日は穏やかなAI天気。新モデルも登場し、開発者には嬉しい一日ですね。",
+  "stats": {
+    "candidates": 41,
+    "collected": 41,
+    "llm_calls": 12,
+    "providers": [
+      "groq"
+    ],
+    "ranked": 33,
+    "seconds": 278.7,
+    "selected": 8
+  },
+  "weather": "sunny"
+}
