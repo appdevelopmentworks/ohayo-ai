@@ -1,0 +1,178 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "e428f19fbc",
+      "impact": "日常の面倒な業務をAIエージェントが代行してくれるため、仕事の効率が上がる。",
+      "new": "自分用のAIエージェントチームが構築され、実際の作業を行える。",
+      "published": "2026-12-03T03:48:26Z",
+      "score": 4,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "指示した作業を自律的に考えて実行してくれるAIのこと。",
+        "word": "AIエージェント"
+      },
+      "title_en": "Aera",
+      "title_ja": "実際の仕事を進めるAIエージェントチームAera",
+      "url": "https://www.producthunt.com/products/aera-browser",
+      "what": "ユーザーのために実際の仕事を進めるAIエージェントのチームが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "076a2847d4",
+      "impact": "安全性の確認が進み、AIの急激な暴走や危険な自己進化を防ぐことにつながる可能性がある。",
+      "new": "社内で極秘にAIを進化させるよりも、一般公開して安全性を確かめる義務を課すべきだという新しい規制のアイデアを提案した。",
+      "published": "2026-12-02T20:28:54Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが自分自身よりも賢いAIを自分で作り出し、次々に賢くなっていく仕組みのこと。",
+        "word": "自己進化"
+      },
+      "title_en": "Anthropic and OpenAI should release their secret internal models",
+      "title_ja": "AI企業は内部の最新モデルを一般公開すべきという提案",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "what": "AI開発企業が内部で使う最新モデルを、次世代の開発に使う前に一定期間一般公開すべきだという意見が論じられた。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "f2921a4160",
+      "impact": "仕事で高度なAIを使う動きが加速しており、自社の業務でも活用が進む可能性がある。",
+      "new": "ビジネスユーザーによる推論モデルへのリクエスト数が7カ月間で約3.5倍に増加したことが分かった。",
+      "published": "2026-12-02T20:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "時間をかけて深く考え、難しい問題を解くことが得意な高度なAIモデルのこと。",
+        "word": "推論モデル"
+      },
+      "title_en": "The demand for frontier intelligence",
+      "title_ja": "企業のAI推論モデルの利用が半年で約3倍に急増",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "what": "OpenAIが、ビジネスユーザーによる高性能な推論モデルの利用状況に関する調査結果を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "97eeb16efc",
+      "impact": "将来の強力なコンピューターでも解読されない安全な通信への切り替えが進む。",
+      "new": "組織や政府がインターネット上でこの変更を実装できるよう支援に取り組んでいること。",
+      "published": "2026-12-02T08:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "量子コンピューターでも解読が難しいとされる、次世代の暗号技術のこと。",
+        "word": "ポスト量子暗号"
+      },
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "title_ja": "OpenAIが次世代暗号への移行を強く支持",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "what": "OpenAIが米国政府による次世代暗号への早期移行の推奨を強く支持すると発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "c794660dc5",
+      "impact": "ロボット制御やARなどの分野で、空間をより正確に認識するアプリの開発に役立つ。",
+      "new": "従来の画像認識に加え、3D空間の把握や複数のカメラ映像での位置特定ができるようになった。",
+      "published": "2026-12-03T15:55:32Z",
+      "score": 3,
+      "source": "hf_blog",
+      "source_name": "Hugging Face Blog",
+      "summary_only": false,
+      "term": {
+        "note": "平面だけでなく、奥行きや立体的な位置関係を認識する技術。",
+        "word": "3Dアプローチ"
+      },
+      "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title_ja": "3D空間の理解ができるAIモデル「Molmo 3」公開",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "what": "物体の立体的な位置や距離を理解できるオープンなAIモデル「Molmo 3」が発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "947b9ab0e4",
+      "impact": "動画やプレゼン資料で動く素材を手軽に作れるようになる。",
+      "new": "文字による指示だけで簡単にアニメーションを作成できる点が新しい。",
+      "published": "2026-12-03T06:56:55Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "CLIPZO",
+      "title_ja": "一文だけで何でもアニメーション化できるCLIPZO",
+      "url": "https://www.producthunt.com/products/clipzo",
+      "what": "一文を入力するだけであらゆるものをアニメーションにできるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "bed9cca783",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-03T03:50:16Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Muse Charm",
+      "title_ja": "AI製品「Muse Charm」が登場",
+      "url": "https://www.producthunt.com/products/meta",
+      "what": "Muse Charmという新しいAI製品に関する情報が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "f836f70aa7",
+      "impact": "スマートフォンを手に取らずに音声で情報を確認できるようになる。",
+      "new": "ハンズフリーで耳元へ直接返事をしてくれる機能を持つこと。",
+      "published": "2026-12-02T20:37:47Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "手を使わずに機器を操作したり通話したりすること。",
+        "word": "ハンズフリー"
+      },
+      "title_en": "Reverbot",
+      "title_ja": "ハンズフリーで耳元に答える音声アシスタント登場",
+      "url": "https://www.producthunt.com/products/reverbot",
+      "what": "イヤホンで音声の答えを聞けるボイスアシスタントが公開された。"
+    }
+  ],
+  "date": "2026-12-04",
+  "digest": [
+    "仕事を進めるAIエージェントチームや新モデルが登場。",
+    "企業の推論モデル利用が急増し次世代暗号も支持された。",
+    "新しいツールや音声アシスタントが公開された。"
+  ],
+  "generated_at": "2026-12-03T18:53:12.811911Z",
+  "mascot_line": "おはよう！今日は穏やかなおだやかな一日だね。新しいAIツールを試してみるのに最高の天気だよ！",
+  "stats": {
+    "candidates": 29,
+    "collected": 44,
+    "llm_calls": 11,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 29,
+    "seconds": 75.6,
+    "selected": 8
+  },
+  "weather": "sunny"
+}
