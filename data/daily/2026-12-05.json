@@ -1,0 +1,215 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "42823a1970",
+      "impact": "検索やWorkspace、日常の作業でより賢くスムーズにAIを使えるようになる。",
+      "new": "高速で深い推論を行うGemini 4 Neon、Carbon、Hydrogenなどを新たに公開した。",
+      "published": "2026-12-03T17:00:00Z",
+      "score": 5,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "複雑なプログラミングや調査をこなすGoogleの最新のAIモデルシリーズ。",
+        "word": "Gemini 4"
+      },
+      "title_en": "The latest AI news we announced in November 2026",
+      "title_ja": "GoogleがGemini 4シリーズや新AI機能を発表",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "what": "Googleが2026年11月の最新AIニュースとして、Gemini 4シリーズなどを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "25e8d71784",
+      "impact": "AIに頼りすぎると自分で考える力が弱まる可能性があり、仕事や学習でのAIの使い方を見直すきっかけになる。",
+      "new": "AIアシスタントを使って書いた人は脳の活動が低下し、内容の記憶や学習への影響があることが研究で示された。",
+      "published": "2026-12-04T07:24:44Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "仕組みを十分に理解しないまま、便利さや効率を優先して知識や結果だけを受け取ってしまう状態のこと。",
+        "word": "知的負債"
+      },
+      "title_en": "Intellectual Debt After Generative AI",
+      "title_ja": "生成AIがもたらす「知的負債」の課題",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "what": "生成AIに文章作成などを頼ることで、仕組みや内容を理解しないまま効率だけを求める「知的負債」が日常化している。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "dbb2285f26",
+      "impact": "多様なデータをまとめて処理できる高性能なAIを手元の機器で利用できるようになる。",
+      "new": "テキストだけでなく画像や動画も入力でき、100万トークンの長い文章を処理できる。",
+      "published": "2026-12-04T00:00:00Z",
+      "score": 4,
+      "source": "hf_blog",
+      "source_name": "Hugging Face Blog",
+      "summary_only": false,
+      "term": {
+        "note": "AIの頭脳の一部だけを効率よく働かせることで、省エネと高性能を両立させる仕組み。",
+        "word": "Mixture-of-Experts"
+      },
+      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_ja": "Alibabaが新型AIモデル「Qwen 4」を公開",
+      "url": "https://huggingface.co/blog/qwen4",
+      "what": "AlibabaのQwenチームが新しいAIモデル「Qwen4-35B-A3B」を公開した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "9d20888656",
+      "impact": "行政手続きが早くなり住民サービスが向上するほか、職員の事務負担が減る。",
+      "new": "州や地方自治体の職員が日常業務や書類作成にAIを活用できるようになった。",
+      "published": "2026-12-04T16:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "企業や組織向けにセキュリティを高めたChatGPTの有料プランのこと。",
+        "word": "ChatGPT Enterprise"
+      },
+      "title_en": "Expanding AI access for California’s public servants",
+      "title_ja": "OpenAIがカリフォルニア州政府と提携しAIを提供",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "what": "OpenAIがカリフォルニア州の政府職員向けにAIツールを提供する新しい協定を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "28b623dd60",
+      "impact": "インターネット通信などで使われてきた暗号技術の安全性や、今後の見直しに影響を与える可能性がある。",
+      "new": "AIが過去に知られていた暗号の弱点を再現できるようになったことで、その秘密を守り続けることが難しくなった。",
+      "published": "2026-12-04T16:00:11Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "データを安全にやり取りするための仕組みや技術のこと。",
+        "word": "暗号"
+      },
+      "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title_ja": "AIの進化で暗号の弱点が再発見された可能性",
+      "url": "https://an.dywa.ng/ecc.html",
+      "what": "AIが、暗号システムに影響を与える弱点を再発見したのではないかという推測について述べている。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "62820b412c",
+      "impact": "ギフト選びや旅行の計画、急な料理のトラブルなどをGeminiに相談して効率よく進められるようになる。",
+      "new": "ギフトや旅行の予算、料理で足りなくなった食材の具体的な傾向と、そのまま試せるプロンプトの例が公開された。",
+      "published": "2026-12-03T14:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "AIに対する指示や質問の文章のこと。AIに望む結果を出してもらうための大切な入力文です。",
+        "word": "プロンプト"
+      },
+      "title_en": "3 Gemini holiday trends — and prompts to try",
+      "title_ja": "Geminiアプリのホリデーシーズンの活用トレンドが判明",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "what": "Geminiアプリの利用データから、ギフト選びや旅行計画、料理の代用品探しの3つでよく使われていることが分かった。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "3f36f46272",
+      "impact": "毎日の会議の記録や新しいスキルの学習が効率よく行える。",
+      "new": "どのアプリでも音声で話すだけで会議のメモが取得できる。",
+      "published": "2026-12-04T06:58:20Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Doodle 1.0 for Windows",
+      "title_ja": "音声でメモ作成やスキル向上の支援ができるアプリ",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "what": "Windows向けアプリ「Doodle 1.0」が登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "f8dd60bbf2",
+      "impact": "将来的に効率的なAIモデルを利用できるようになる可能性がある。",
+      "new": "計算資源の制限のもとで知能を拡張する仕組みを取り入れている。",
+      "published": "2026-12-04T01:07:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "MiniMax M4",
+      "title_ja": "MiniMax M4が登場",
+      "url": "https://www.producthunt.com/products/minimax",
+      "what": "MiniMax M4というAIモデルに関する情報が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "74be31d0a6",
+      "impact": "仕事や生活で大切な人の情報を忘れずに管理できるようになる。",
+      "new": "知っておくべき連絡先の情報を覚えておいてくれる点が新しい。",
+      "published": "2026-12-03T19:55:44Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Deeta",
+      "title_ja": "連絡先の情報を記憶するAI「Deeta」が登場",
+      "url": "https://www.producthunt.com/products/deeta",
+      "what": "連絡先に関する必要な情報を記憶しておくツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "79453a7f8d",
+      "impact": "AIとのチャットで重要な情報を見失いにくくなり、仕事がスムーズになる。",
+      "new": "複数のAIサービスでのやり取りを同じ画面上で付箋を使って整理できる。",
+      "published": "2026-12-03T16:59:03Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "人間のような自然な対話ができる人工知能を使ったチャットサービス。",
+        "word": "ChatGPT"
+      },
+      "title_en": "Ripply Notes",
+      "title_ja": "AIチャットに付箋を貼れるRipply Notes",
+      "url": "https://www.producthunt.com/products/ripply-notes",
+      "what": "ChatGPTやClaudeなどのチャットに付箋メモを追加できるツールが登場した。"
+    }
+  ],
+  "date": "2026-12-05",
+  "digest": [
+    "グーグルやアリババが新モデルを発表した",
+    "生成AIの利用による知的負債の課題が注目された",
+    "政府との提携や新しい便利ツールが登場した"
+  ],
+  "generated_at": "2026-12-04T23:57:04.781460Z",
+  "mascot_line": "きょうは大ニュースがいっぱいのカミナリ天気だよ！すごい情報を見逃さないでね！",
+  "stats": {
+    "candidates": 26,
+    "collected": 33,
+    "llm_calls": 13,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 26,
+    "seconds": 68.6,
+    "selected": 10
+  },
+  "weather": "thunder"
+}
