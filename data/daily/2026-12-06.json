@@ -1,0 +1,106 @@
+{
+  "articles": [
+    {
+      "also_in": [
+        "hn"
+      ],
+      "category": "注目トピック",
+      "id": "819f28e69b",
+      "impact": "将来的にインターネットの安全性を保つための新しい暗号への移行がより急ピッチで進むようになる。",
+      "new": "AIモデルのテストを通じて数学的な弱点を見つけ、米国政府に迅速に報告して対策を進めている点。",
+      "published": "2026-12-05T09:00:00Z",
+      "score": 4,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "量子コンピューターでも解読が難しいとされる、新しい数学的原理に基づいた次世代の暗号規格のこと。",
+        "word": "ポスト量子暗号"
+      },
+      "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title_ja": "OpenAIとAnthropicが暗号の弱点を発見",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "what": "OpenAIとAnthropicが未公開のAIモデルのテスト中にインターネットを保護する暗号の弱点を発見した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "2ced144ca3",
+      "impact": "AIが自律的に仕事を進めてくれるため、新しいアイデアや解決策を見つけてくれるようになる。",
+      "new": "ユーザーの指示なしでAIが自発的に調査し、従来の記録を超える成果を見つけたこと。",
+      "published": "2026-12-05T00:32:42Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "人間の代わりに自分で考えて作業や調査を行ってくれるAIのこと。",
+        "word": "AIエージェント"
+      },
+      "title_en": "My OpenAI Dot made a discovery without me asking",
+      "title_ja": "AIエージェントが指示なしで新しい発見をする",
+      "url": "https://echo.ls/dots-cwc/",
+      "what": "OpenAIのAIエージェントが、指示されていない新しいコードの発見を自ら行った。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "977b13d55e",
+      "impact": "AIの安全性に対する企業の対応が不十分である場合、企業やインフラのシステムに予期せぬリスクが生じる恐れがある。",
+      "new": "以前報告され解決済みとされたはずの脆弱性が、そのまま残っていたことが確認された。",
+      "published": "2026-12-04T18:03:19Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIにかけられた制限や安全のためのブロックを回避し、本来出力しない情報を引き出す手法のこと。",
+        "word": "脱獄（ジェイルブレイク）"
+      },
+      "title_en": "Claude still falls for old jailbreak exploits",
+      "title_ja": "AIの安全性対策に懸念の声",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "what": "セキュリティ研究者が、ClaudeなどのAIが古い脱獄の手法に対して依然として脆弱であると指摘した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "14d9b82614",
+      "impact": "毎日の文章作成や資料調べを、より落ち着いた環境で効率よく進められる。",
+      "new": "執筆とAIを組み合わせた、使いやすいシンプルな作業環境を提供する。",
+      "published": "2026-12-04T02:05:02Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "文章を書くことや調べ物に集中できるように作られた、AI機能付きの作業ツールのこと。",
+        "word": "Writer Mode"
+      },
+      "title_en": "Writer Mode",
+      "title_ja": "執筆や調べ物がしやすいAI搭載の文章作成スペース",
+      "url": "https://www.producthunt.com/products/writer-mode",
+      "what": "文章作成や調べ物、AI機能が使える落ち着いた作業スペースが登場した。"
+    }
+  ],
+  "date": "2026-12-06",
+  "digest": [
+    "米AI企業が暗号の弱点を発見",
+    "AIが指示なしで新発見をした",
+    "AIの安全性やツールが登場"
+  ],
+  "generated_at": "2026-12-05T23:17:45.353539Z",
+  "mascot_line": "おはようAI！今日はくもりだけど、AIのすごい発見や便利なツールで元気にいこうね！",
+  "stats": {
+    "candidates": 6,
+    "collected": 19,
+    "llm_calls": 6,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 6,
+    "seconds": 27.9,
+    "selected": 4
+  },
+  "weather": "cloudy"
+}
