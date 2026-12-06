@@ -1,106 +1,44 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-05T23:17:45.353539Z",
-  "weather": "cloudy",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T23:26:01.006314Z",
+  "weather": "sunny",
   "digest": [
-    "米AI企業が暗号の弱点を発見",
-    "AIが指示なしで新発見をした",
-    "AIの安全性やツールが登場"
+    "開発企業についての議論が投稿された",
+    "理念と現実のギャップが問題提起された",
+    "企業の現状について記事が公開された"
   ],
-  "mascot_line": "おはようAI！今日はくもりだけど、AIのすごい発見や便利なツールで元気にいこうね！",
+  "mascot_line": "きょうは晴れでおだやかな一日だね。あんソロピックの議論を読んで、AIの未来について考えてみよう！",
   "articles": [
     {
-      "id": "819f28e69b",
-      "title_ja": "OpenAIとAnthropicが暗号の弱点を発見",
-      "what": "OpenAIとAnthropicが未公開のAIモデルのテスト中にインターネットを保護する暗号の弱点を発見した。",
-      "new": "AIモデルのテストを通じて数学的な弱点を見つけ、米国政府に迅速に報告して対策を進めている点。",
-      "impact": "将来的にインターネットの安全性を保つための新しい暗号への移行がより急ピッチで進むようになる。",
+      "id": "3cf354dfaa",
+      "title_ja": "Anthropicの理念に関する議論が投稿される",
+      "what": "AI開発企業Anthropicの理念や現状について議論する記事が公開された。",
+      "new": "Anthropicが掲げる理想と現実のギャップについて問題提起がなされている。",
+      "impact": "AI企業の倫理や今後の動向への関心が高まるきっかけになる。",
       "term": {
-        "word": "ポスト量子暗号",
-        "note": "量子コンピューターでも解読が難しいとされる、新しい数学的原理に基づいた次世代の暗号規格のこと。"
-      },
-      "category": "注目トピック",
-      "score": 4,
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "published": "2026-12-05T09:00:00Z",
-      "summary_only": false,
-      "also_in": [
-        "hn"
-      ]
-    },
-    {
-      "id": "2ced144ca3",
-      "title_ja": "AIエージェントが指示なしで新しい発見をする",
-      "what": "OpenAIのAIエージェントが、指示されていない新しいコードの発見を自ら行った。",
-      "new": "ユーザーの指示なしでAIが自発的に調査し、従来の記録を超える成果を見つけたこと。",
-      "impact": "AIが自律的に仕事を進めてくれるため、新しいアイデアや解決策を見つけてくれるようになる。",
-      "term": {
-        "word": "AIエージェント",
-        "note": "人間の代わりに自分で考えて作業や調査を行ってくれるAIのこと。"
-      },
-      "category": "注目トピック",
-      "score": 4,
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "My OpenAI Dot made a discovery without me asking",
-      "published": "2026-12-05T00:32:42Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "977b13d55e",
-      "title_ja": "AIの安全性対策に懸念の声",
-      "what": "セキュリティ研究者が、ClaudeなどのAIが古い脱獄の手法に対して依然として脆弱であると指摘した。",
-      "new": "以前報告され解決済みとされたはずの脆弱性が、そのまま残っていたことが確認された。",
-      "impact": "AIの安全性に対する企業の対応が不十分である場合、企業やインフラのシステムに予期せぬリスクが生じる恐れがある。",
-      "term": {
-        "word": "脱獄（ジェイルブレイク）",
-        "note": "AIにかけられた制限や安全のためのブロックを回避し、本来出力しない情報を引き出す手法のこと。"
+        "word": "Anthropic",
+        "note": "対話型AI「Claude」などを開発しているアメリカのAI企業のこと。"
       },
       "category": "注目トピック",
       "score": 3,
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "Claude still falls for old jailbreak exploits",
-      "published": "2026-12-04T18:03:19Z",
+      "title_en": "Anthropic is not living up to its ideals",
+      "published": "2026-12-05T20:43:01Z",
       "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "14d9b82614",
-      "title_ja": "執筆や調べ物がしやすいAI搭載の文章作成スペース",
-      "what": "文章作成や調べ物、AI機能が使える落ち着いた作業スペースが登場した。",
-      "new": "執筆とAIを組み合わせた、使いやすいシンプルな作業環境を提供する。",
-      "impact": "毎日の文章作成や資料調べを、より落ち着いた環境で効率よく進められる。",
-      "term": {
-        "word": "Writer Mode",
-        "note": "文章を書くことや調べ物に集中できるように作られた、AI機能付きの作業ツールのこと。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/writer-mode",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Writer Mode",
-      "published": "2026-12-04T02:05:02Z",
-      "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 19,
-    "candidates": 6,
-    "ranked": 6,
-    "selected": 4,
-    "llm_calls": 6,
+    "collected": 9,
+    "candidates": 5,
+    "ranked": 5,
+    "selected": 1,
+    "llm_calls": 3,
     "providers": [
       "gemini"
     ],
-    "seconds": 27.9
+    "seconds": 13.3
   }
 }

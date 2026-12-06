@@ -1,0 +1,44 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "3cf354dfaa",
+      "impact": "AI企業の倫理や今後の動向への関心が高まるきっかけになる。",
+      "new": "Anthropicが掲げる理想と現実のギャップについて問題提起がなされている。",
+      "published": "2026-12-05T20:43:01Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "対話型AI「Claude」などを開発しているアメリカのAI企業のこと。",
+        "word": "Anthropic"
+      },
+      "title_en": "Anthropic is not living up to its ideals",
+      "title_ja": "Anthropicの理念に関する議論が投稿される",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "what": "AI開発企業Anthropicの理念や現状について議論する記事が公開された。"
+    }
+  ],
+  "date": "2026-12-07",
+  "digest": [
+    "開発企業についての議論が投稿された",
+    "理念と現実のギャップが問題提起された",
+    "企業の現状について記事が公開された"
+  ],
+  "generated_at": "2026-12-06T23:26:01.006314Z",
+  "mascot_line": "きょうは晴れでおだやかな一日だね。あんソロピックの議論を読んで、AIの未来について考えてみよう！",
+  "stats": {
+    "candidates": 5,
+    "collected": 9,
+    "llm_calls": 3,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 5,
+    "seconds": 13.3,
+    "selected": 1
+  },
+  "weather": "sunny"
+}
