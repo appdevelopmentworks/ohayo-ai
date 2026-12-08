@@ -1,0 +1,133 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "af4959d56d",
+      "impact": "将来的にAIを用いた暗号化技術の開発やビジネス利用に影響が出る可能性がある。",
+      "new": "AIを活用した暗号技術の分野において、新たな制限がかけられる可能性があること。",
+      "published": "2026-12-06T20:29:13Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": true,
+      "term": {
+        "note": "アメリカの安全保障や暗号解読などを担当する政府機関のこと。",
+        "word": "NSA"
+      },
+      "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+      "title_ja": "米NSAがAI暗号化研究の規制を検討",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "what": "アメリカ国家安全保障局（NSA）がAIを使った暗号化の仕事に対する規制を検討している。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "a309e17eed",
+      "impact": "ノイズの多い環境や多言語でも正確な文字起こしが可能になる",
+      "new": "オープンウェイトで、多言語・ノイズ環境でも高精度な文字起こしを実現",
+      "published": "2026-12-07T21:46:56Z",
+      "score": 3,
+      "source": "simonwillison",
+      "source_name": "Simon Willison's Weblog",
+      "summary_only": false,
+      "term": {
+        "note": "音声認識の誤り率を示す指標。数値が低いほど正確に文字起こしできていることを意味する。",
+        "word": "WER（単語誤り率）"
+      },
+      "title_en": "A web app for running live transcription through Cohere Transcribe 2",
+      "title_ja": "Cohereが高精度な音声文字起こしAIを公開",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "what": "Cohereがオープンウェイトの音声文字起こしモデルを2種類公開した"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "69ab7fcb00",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-07T07:22:25Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Ante",
+      "title_ja": "AI時代のナレッジベース「Ante」が登場",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "what": "AI時代向けのナレッジベース「Ante」がProduct Huntに登場した"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "bcd4140edb",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-07T03:41:44Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Hook Demo",
+      "title_ja": "アプリの映像からSNS用コンテンツを自動生成",
+      "url": "https://www.producthunt.com/products/hook-demo",
+      "what": "自分のアプリの映像からSNS用コンテンツを切り出すツール"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "5f948e27ed",
+      "impact": "SNSのレシピ動画から料理手順を簡単にテキスト化できる",
+      "new": "TikTokやInstagramのレシピ動画から実際のレシピに変換する",
+      "published": "2026-12-07T00:27:13Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Miga",
+      "title_ja": "SNS動画からレシピをテキスト化できるツール",
+      "url": "https://www.producthunt.com/products/miga",
+      "what": "TikTokやInstagramのレシピ動画から実際のレシピに変換できる"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "09320bd546",
+      "impact": "会社内の情報とAIエージェントを一元管理し、業務の効率化が期待できる",
+      "new": "人間の社員とAIエージェントを一つのシステムで統合管理する",
+      "published": "2026-12-06T12:03:26Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Morrow - Company Brain / Company OS",
+      "title_ja": "Morrowが社員とAIを統合する企業OSを発表",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "what": "Morrowが会社の人間とAIエージェントを統合するツールを発表した"
+    }
+  ],
+  "date": "2026-12-08",
+  "digest": [
+    "米NSAがAI暗号化規制を検討",
+    "Cohereが高精度音声AI公開",
+    "AnteやMorrowなど新ツール登場"
+  ],
+  "generated_at": "2026-12-08T05:42:04.108194Z",
+  "mascot_line": "今日は穏やかなお天気。AIニュースもゆっくり楽しみましょう！",
+  "stats": {
+    "candidates": 22,
+    "collected": 23,
+    "llm_calls": 15,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 22,
+    "seconds": 243.0,
+    "selected": 6
+  },
+  "weather": "sunny"
+}
