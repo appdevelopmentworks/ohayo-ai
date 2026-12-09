@@ -1,0 +1,301 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "5356b7cf09",
+      "impact": "検索上で手軽に画像の作成や微調整ができるようになり、アイデアの可視化が簡単になる。",
+      "new": "指示への従いやすさやキャラクターの統一感が向上し、画像の編集や透明背景にも対応した。",
+      "published": "2026-12-08T17:00:00Z",
+      "score": 4,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "より正確な画像作成や編集ができるようになった、Googleの最新画像モデルのこと。",
+        "word": "NanoBanana3"
+      },
+      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "title_ja": "Google検索で最新画像モデルNanoBanana3が利用可能に",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "what": "Google検索に最新の画像生成モデルNanoBanana3が世界中で順次公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "dae8af6d85",
+      "impact": "画像のデザイン修正や文字の書き換えが簡単になり、仕事での資料作りや画像制作の効率が上がる。",
+      "new": "オブジェクト単位の分離やレイヤー分け、透明背景への対応など、より精密なクリエイティブ制御が可能になった。",
+      "published": "2026-12-08T14:20:38Z",
+      "score": 4,
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "summary_only": false,
+      "term": {
+        "note": "画像を透明なフィルムのように何枚も重ねて管理する仕組み。部分ごとの編集がしやすくなる。",
+        "word": "レイヤー"
+      },
+      "title_en": "Nano Banana 3 brings precise creative control to your images",
+      "title_ja": "Googleが画像編集AI「Nano Banana 3」を発表",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "what": "Googleは、画像を指定した通りに細かく編集できるAIモデル「Nano Banana 3」を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "04cd69e363",
+      "impact": "売上の変動や購入をやめた理由を質問するだけで簡単に分析できるようになる。",
+      "new": "データの変化をただ報告するだけでなく、その原因まで診断して見つけ出せる。",
+      "published": "2026-12-08T17:00:00Z",
+      "score": 4,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "Googleアナリティクスに追加された、会話形式でデータ分析の相談ができる機能のこと。",
+        "word": "Ask Advisor"
+      },
+      "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "title_ja": "Googleアナリティクスに会話型AI機能が登場",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "what": "GoogleアナリティクスにGeminiを使った会話型機能「Ask Advisor」が追加された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "bb3d53942d",
+      "impact": "AIの自動化が進み、コストを抑えながら効率的に仕事で活用できるようになる。",
+      "new": "AIが自分で考えて動くエージェントによる利用が急増し、全体の約8割を占めるようになった。",
+      "published": "2026-12-08T17:00:16Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが文章を読み書きするときの言葉の単位のこと。",
+        "word": "トークン"
+      },
+      "title_en": "State of AI, 2026",
+      "title_ja": "AIの利用状況に関する2026年レポートが公開",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "what": "OpenRouterがAIの利用動向をまとめた2026年版のレポートを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "da9db286ff",
+      "impact": "リアルタイムでの映像編集やゲームの自動生成を手軽に行えるようになる。",
+      "new": "パソコンのグラフィックボードで1080pの動画をリアルタイムで出力できる点が新しい。",
+      "published": "2026-12-08T00:00:00Z",
+      "score": 3,
+      "source": "hf_papers",
+      "source_name": "HF Daily Papers",
+      "summary_only": false,
+      "term": {
+        "note": "AIの処理を効率化するため、部分ごとに専門のプログラムを使い分ける仕組みのこと。",
+        "word": "mixture-of-experts"
+      },
+      "title_en": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "title_ja": "リアルタイムで動画生成や編集ができるVidu S3公開",
+      "url": "https://arxiv.org/abs/2612.05429",
+      "what": "キャラクターの対話や動画編集、ゲーム作成ができる新しいAIモデル「Vidu S3」が発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "05c2b5d27d",
+      "impact": "動画作成や映像制作の新しい手段として活用できるようになる。",
+      "new": "次世代の技術を用いた動画モデルである点が新しい。",
+      "published": "2026-12-07T18:36:03Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "AIを使って自動で映像や動画を作り出す仕組みのことです。",
+        "word": "動画モデル"
+      },
+      "title_en": "HappyWan",
+      "title_ja": "Alibabaが次世代の動画モデルを発表",
+      "url": "https://www.producthunt.com/products/happywan-4",
+      "what": "Alibabaが次世代の動画モデルを公開した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "9381283c90",
+      "impact": "プログラミングの歴史や偉人の考え方を知るきっかけになる。",
+      "new": "著名なコンピュータ科学者に関する話題が議論されている。",
+      "published": "2026-12-08T14:48:53Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "title_ja": "ドナルド・クヌース氏の講演に関する記事が公開",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "what": "ドナルド・クヌース氏の講演についての記事がLessWrongに投稿された。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "1df6603832",
+      "impact": "指示の出し方を工夫すれば、お金をかけずに自分のパソコンでAI開発ができる。",
+      "new": "「Qwen4」は無料で動かせるが、要望のすきまを補う力はGPTに劣る。",
+      "published": "2026-12-08T11:43:29Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "開発者によく使われている人気のAIモデルの名前。",
+        "word": "Qwen"
+      },
+      "title_en": "Local LLM development is here?",
+      "title_ja": "自分のパソコンで動くAI「Qwen4」の検証結果",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "what": "自分のパソコンで動く最新のAIモデル「Qwen4」と有料の「GPT」を比較した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "05da59c27c",
+      "impact": "音声データを外部に送信せずに素早く文字起こしができるため、セキュリティを保ったまま作業効率を上げられるようになる。",
+      "new": "WebGPUなどを活用して処理を高速化し、音声が外部のサーバーに送信されないプライバシーに配慮した仕組みになっている。",
+      "published": "2026-12-08T22:38:00Z",
+      "score": 3,
+      "source": "simonwillison",
+      "source_name": "Simon Willison's Weblog",
+      "summary_only": false,
+      "term": {
+        "note": "音声や会話を聞き取り、テキストの文章に変換すること。",
+        "word": "文字起こし"
+      },
+      "title_en": "Earshot: speech to text that stays on your device",
+      "title_ja": "端末内で音声を文字起こしする「Earshot」",
+      "url": "https://robert.wittams.com/posts/earshot/",
+      "what": "音声データを外部に出さず、ブラウザ上で文字起こしや話者の識別ができるツール「Earshot」が開発された。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "541a27bde8",
+      "impact": "将来的に自分で学習して進化するロボットの性能を正しく評価できるようになる。",
+      "new": "プログラム制御から学習過程の自己改善までを段階的に整理し、評価方法を示したこと。",
+      "published": "2026-12-08T00:00:00Z",
+      "score": 3,
+      "source": "hf_papers",
+      "source_name": "HF Daily Papers",
+      "summary_only": false,
+      "term": {
+        "note": "ロボットが経験を通じてどれだけ自律的に学習し、能力を向上させられるかを示す段階のこと。",
+        "word": "ロボットの知能レベル"
+      },
+      "title_en": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+      "title_ja": "ロボットの知能レベルを示す6段階の枠組みを提案",
+      "url": "https://arxiv.org/abs/2612.05701",
+      "what": "ロボットが経験から能力を習得して保持する仕組みを分類する6段階の枠組みを提案した。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "66498e8af0",
+      "impact": "将来的に自動運転の検証や交通のシミュレーションに役立つ可能性がある。",
+      "new": "交通量や信号の変化、車の動きまでをシミュレーションと動画生成で再現できる点が新しい。",
+      "published": "2026-12-08T00:00:00Z",
+      "score": 3,
+      "source": "hf_papers",
+      "source_name": "HF Daily Papers",
+      "summary_only": false,
+      "term": {
+        "note": "AIが現実世界の仕組みや環境を内部で理解し、次の状態を予測する仕組みのことです。",
+        "word": "ワールドモデル"
+      },
+      "title_en": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "title_ja": "実際の道路と交通の動きを再現するAIモデル",
+      "url": "https://arxiv.org/abs/2612.11222",
+      "what": "現実の街の見た目と交通の動きを組み合わせて再現する運転シミュレーションモデルが発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "c49d63d4bf",
+      "impact": "顧客事例を作る作業が簡単になり、マーケティングの負担が軽くなる。",
+      "new": "顧客の声から一連のマーケティング用事例を効率よく作り出せること。",
+      "published": "2026-12-08T02:34:51Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "実際の顧客の成功事例を紹介し、自社の商品やサービスの良さを伝える文章のこと。",
+        "word": "ケーススタディ"
+      },
+      "title_en": "Signal",
+      "title_ja": "顧客インタビューから事例記事を作るSignal",
+      "url": "https://www.producthunt.com/products/vouch-4",
+      "what": "1件の顧客インタビューをもとに完全な導入事例キャンペーンを作成できる。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "4ad7c05cab",
+      "impact": "毎日の定型業務をAIで自動化し、仕事の効率を上げることができる。",
+      "new": "自社の業務ソフト内でAIを活用した一連の処理を構築できる点が新しい。",
+      "published": "2026-12-08T00:01:36Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "仕事の一連の流れや、作業の手順のこと。",
+        "word": "ワークフロー"
+      },
+      "title_en": "Reflex Workflows",
+      "title_ja": "ビジネス向けAI作業手順を作れるReflex Workflows",
+      "url": "https://www.producthunt.com/products/reflex-5",
+      "what": "自社のビジネスで使うソフトにAIの作業手順を組み込めるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "421db5114b",
+      "impact": "デザイン作業の選択肢が増える。",
+      "new": "Claude Designの代替として利用できる。",
+      "published": "2026-12-07T21:22:37Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "デザインや開発を効率化するためのツールやプラットフォームを提供するサービス。",
+        "word": "Magic Patterns"
+      },
+      "title_en": "MagicOS by Magic Patterns",
+      "title_ja": "Claude Designに代わるMagicOSが登場",
+      "url": "https://www.producthunt.com/products/magicpatterns",
+      "what": "Magic PatternsがMagicOSを公開した。"
+    }
+  ],
+  "date": "2026-12-09",
+  "digest": [
+    "グーグル検索で最新画像モデルが利用可能に",
+    "グーグルアナリティクスに会話型機能が追加",
+    "利用動向レポートでエージェントが急増"
+  ],
+  "generated_at": "2026-12-09T02:42:22.931116Z",
+  "mascot_line": "今日は少し曇りだけど、便利な新機能がたくさん登場しているよ！一緒にチェックしようね。",
+  "stats": {
+    "candidates": 36,
+    "collected": 40,
+    "llm_calls": 17,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 31,
+    "seconds": 82.8,
+    "selected": 14
+  },
+  "weather": "cloudy"
+}
