@@ -1,301 +1,183 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T02:42:22.931116Z",
-  "weather": "cloudy",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:55:03.884434Z",
+  "weather": "sunny",
   "digest": [
-    "グーグル検索で最新画像モデルが利用可能に",
-    "グーグルアナリティクスに会話型機能が追加",
-    "利用動向レポートでエージェントが急増"
+    "プロジェクト全体を自動作成するAIが発表された",
+    "高解像度や安全機能を持つ新モデルや機能が登場した",
+    "電力消費量の公開や規制に関する議論が行われた"
   ],
-  "mascot_line": "今日は少し曇りだけど、便利な新機能がたくさん登場しているよ！一緒にチェックしようね。",
+  "mascot_line": "おはようAI！今日はとってもおだやかな一日だね。新しいツールを使って楽しく学ぼう！",
   "articles": [
     {
-      "id": "5356b7cf09",
-      "title_ja": "Google検索で最新画像モデルNanoBanana3が利用可能に",
-      "what": "Google検索に最新の画像生成モデルNanoBanana3が世界中で順次公開された。",
-      "new": "指示への従いやすさやキャラクターの統一感が向上し、画像の編集や透明背景にも対応した。",
-      "impact": "検索上で手軽に画像の作成や微調整ができるようになり、アイデアの可視化が簡単になる。",
+      "id": "26d1c3bcda",
+      "title_ja": "Canvaがプロジェクト全体を自動作成するAIを発表",
+      "what": "Canvaから、プロジェクト全体を自動で組み立てるAIエージェントが登場した。",
+      "new": "デザインの指示を出すだけで、丸ごと編集可能なプロジェクトを作れる点が新しい。",
+      "impact": "資料作りやデザイン作業の時間を大幅に短縮できるようになる。",
       "term": {
-        "word": "NanoBanana3",
-        "note": "より正確な画像作成や編集ができるようになった、Googleの最新画像モデルのこと。"
+        "word": "AIエージェント",
+        "note": "人間の指示を受けて、自分で考えて仕事を進めてくれるAIのこと。"
       },
-      "category": "画像・動画",
+      "category": "便利なツール",
       "score": 4,
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "google_ai",
-      "source_name": "Google AI (The Keyword)",
-      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "published": "2026-12-08T17:00:00Z",
-      "summary_only": false,
+      "url": "https://www.producthunt.com/products/canva",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Cora by Canva",
+      "published": "2026-12-08T21:09:47Z",
+      "summary_only": true,
       "also_in": []
     },
     {
-      "id": "dae8af6d85",
-      "title_ja": "Googleが画像編集AI「Nano Banana 3」を発表",
-      "what": "Googleは、画像を指定した通りに細かく編集できるAIモデル「Nano Banana 3」を発表した。",
-      "new": "オブジェクト単位の分離やレイヤー分け、透明背景への対応など、より精密なクリエイティブ制御が可能になった。",
-      "impact": "画像のデザイン修正や文字の書き換えが簡単になり、仕事での資料作りや画像制作の効率が上がる。",
+      "id": "0561a6f274",
+      "title_ja": "Googleの画像モデル「Nano Banana 3」が登場",
+      "what": "Googleが8K出力や背景透過、レイヤーに対応した画像モデルを発表した。",
+      "new": "超高解像度の8K出力に加え、背景を透明にしたりレイヤー構造を扱える点が新しい。",
+      "impact": "高精細な画像や編集しやすい素材をAIで簡単につくれるようになる。",
       "term": {
         "word": "レイヤー",
-        "note": "画像を透明なフィルムのように何枚も重ねて管理する仕組み。部分ごとの編集がしやすくなる。"
+        "note": "画像を透明なフィルムのように重ねて編集する仕組みのこと。"
       },
       "category": "画像・動画",
-      "score": 4,
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title_en": "Nano Banana 3 brings precise creative control to your images",
-      "published": "2026-12-08T14:20:38Z",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Nano Banana 3",
+      "published": "2026-12-08T17:04:50Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "e76431827b",
+      "title_ja": "OpenAIがChatGPTの電気や水の使用量を発表",
+      "what": "OpenAIが、ChatGPTの1回の利用にかかる電気や水、CO2の量を調査して発表した。",
+      "new": "実際のデータセンターの記録に基づき、一般的な質問や複雑な処理ごとの具体的な消費量を公開した。",
+      "impact": "AIの利用に伴う環境への影響や、質問の内容による消費量の違いが具体的な数値で分かるようになる。",
+      "term": {
+        "word": "データセンター",
+        "note": "AIの計算やインターネットのデータを保管・処理するために、大量のサーバーを動かしている施設のこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "title_en": "How much water and electricity does AI use?",
+      "published": "2026-12-09T09:00:00Z",
+      "summary_only": false,
+      "also_in": [
+        "hn"
+      ]
+    },
+    {
+      "id": "d724972858",
+      "title_ja": "AI企業の経営者が規制を求める本当の理由",
+      "what": "AI企業の経営者が政府による規制を求めていることに対する疑問が投げかけられた。",
+      "new": "資本主義の歴史において企業が規制を求める背景には規制の網を逆手にとる狙いがあるという意見が出た。",
+      "impact": "AI企業の言葉をうのみにせずその意図を慎重に見極める視点を持つきっかけになる。",
+      "term": {
+        "word": "規制の虜",
+        "note": "企業が自分たちに有利になるよう政府の規制を利用すること。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Why are we taking AI executives seriously?",
+      "published": "2026-12-09T14:23:33Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "04cd69e363",
-      "title_ja": "Googleアナリティクスに会話型AI機能が登場",
-      "what": "GoogleアナリティクスにGeminiを使った会話型機能「Ask Advisor」が追加された。",
-      "new": "データの変化をただ報告するだけでなく、その原因まで診断して見つけ出せる。",
-      "impact": "売上の変動や購入をやめた理由を質問するだけで簡単に分析できるようになる。",
+      "id": "550e879ddd",
+      "title_ja": "ChatGPT、暴力的なやり取りを防ぐ新機能を導入",
+      "what": "OpenAIが暴力的な懸念のあるやり取りを早期に防ぐ新しい安全機能をChatGPTに追加した。",
+      "new": "警告の表示や会話の強制終了、アカウントの一時停止などを自動で行えるようになった。",
+      "impact": "安全対策が強化され、危険な利用を防ぐための早期対応が可能になる。",
       "term": {
-        "word": "Ask Advisor",
-        "note": "Googleアナリティクスに追加された、会話形式でデータ分析の相談ができる機能のこと。"
+        "word": "Moonshot",
+        "note": "オンラインの安全確保や暴力防止を専門とする組織"
       },
-      "category": "便利なツール",
-      "score": 4,
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "published": "2026-12-09T18:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "756019390a",
+      "title_ja": "Googleが政策立案者向けのAI研究支援ツールを開発",
+      "what": "Google Researchが南アフリカの機関と協力し、政策立案者を支援するAI研究ツールを開発している。",
+      "new": "実際の公共データを使って政策案を検証し、経済への影響を事前に評価できる仕組みを取り入れている。",
+      "impact": "将来的に政策の検討やデータ分析のプロセスが効率化され、より実態に合った施策立案に役立つ可能性がある。",
+      "term": {
+        "word": "ポリシーコンパス",
+        "note": "政策立案者がAIを使ってデータを検証し、影響を評価するための研究用アシスタント。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "source": "google_ai",
       "source_name": "Google AI (The Keyword)",
-      "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "published": "2026-12-08T17:00:00Z",
+      "title_en": "We’re co-designing an AI research assistant for policymakers.",
+      "published": "2026-12-09T17:00:00Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "bb3d53942d",
-      "title_ja": "AIの利用状況に関する2026年レポートが公開",
-      "what": "OpenRouterがAIの利用動向をまとめた2026年版のレポートを発表した。",
-      "new": "AIが自分で考えて動くエージェントによる利用が急増し、全体の約8割を占めるようになった。",
-      "impact": "AIの自動化が進み、コストを抑えながら効率的に仕事で活用できるようになる。",
-      "term": {
-        "word": "トークン",
-        "note": "AIが文章を読み書きするときの言葉の単位のこと。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "State of AI, 2026",
-      "published": "2026-12-08T17:00:16Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "da9db286ff",
-      "title_ja": "リアルタイムで動画生成や編集ができるVidu S3公開",
-      "what": "キャラクターの対話や動画編集、ゲーム作成ができる新しいAIモデル「Vidu S3」が発表された。",
-      "new": "パソコンのグラフィックボードで1080pの動画をリアルタイムで出力できる点が新しい。",
-      "impact": "リアルタイムでの映像編集やゲームの自動生成を手軽に行えるようになる。",
-      "term": {
-        "word": "mixture-of-experts",
-        "note": "AIの処理を効率化するため、部分ごとに専門のプログラムを使い分ける仕組みのこと。"
-      },
-      "category": "画像・動画",
-      "score": 3,
-      "url": "https://arxiv.org/abs/2612.05429",
-      "source": "hf_papers",
-      "source_name": "HF Daily Papers",
-      "title_en": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-      "published": "2026-12-08T00:00:00Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "05c2b5d27d",
-      "title_ja": "Alibabaが次世代の動画モデルを発表",
-      "what": "Alibabaが次世代の動画モデルを公開した。",
-      "new": "次世代の技術を用いた動画モデルである点が新しい。",
-      "impact": "動画作成や映像制作の新しい手段として活用できるようになる。",
-      "term": {
-        "word": "動画モデル",
-        "note": "AIを使って自動で映像や動画を作り出す仕組みのことです。"
-      },
-      "category": "画像・動画",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/happywan-4",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "HappyWan",
-      "published": "2026-12-07T18:36:03Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "9381283c90",
-      "title_ja": "ドナルド・クヌース氏の講演に関する記事が公開",
-      "what": "ドナルド・クヌース氏の講演についての記事がLessWrongに投稿された。",
-      "new": "著名なコンピュータ科学者に関する話題が議論されている。",
-      "impact": "プログラミングの歴史や偉人の考え方を知るきっかけになる。",
+      "id": "05cb5c057b",
+      "title_ja": "AIが自分についてどう見ているか無料でわかるツール",
+      "what": "AIが他人からどう見られているかを無料で確認できるレポート作成ツールが登場した。",
+      "new": "AIが自分について話している内容を簡単に確認できるようになったこと。",
+      "impact": "自身のネット上の評価やAIからの印象を手軽に把握して対策できるようになる。",
       "term": null,
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "published": "2026-12-08T14:48:53Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "1df6603832",
-      "title_ja": "自分のパソコンで動くAI「Qwen4」の検証結果",
-      "what": "自分のパソコンで動く最新のAIモデル「Qwen4」と有料の「GPT」を比較した。",
-      "new": "「Qwen4」は無料で動かせるが、要望のすきまを補う力はGPTに劣る。",
-      "impact": "指示の出し方を工夫すれば、お金をかけずに自分のパソコンでAI開発ができる。",
-      "term": {
-        "word": "Qwen",
-        "note": "開発者によく使われている人気のAIモデルの名前。"
-      },
-      "category": "新モデル",
-      "score": 3,
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Local LLM development is here?",
-      "published": "2026-12-08T11:43:29Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "05da59c27c",
-      "title_ja": "端末内で音声を文字起こしする「Earshot」",
-      "what": "音声データを外部に出さず、ブラウザ上で文字起こしや話者の識別ができるツール「Earshot」が開発された。",
-      "new": "WebGPUなどを活用して処理を高速化し、音声が外部のサーバーに送信されないプライバシーに配慮した仕組みになっている。",
-      "impact": "音声データを外部に送信せずに素早く文字起こしができるため、セキュリティを保ったまま作業効率を上げられるようになる。",
-      "term": {
-        "word": "文字起こし",
-        "note": "音声や会話を聞き取り、テキストの文章に変換すること。"
-      },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://robert.wittams.com/posts/earshot/",
-      "source": "simonwillison",
-      "source_name": "Simon Willison's Weblog",
-      "title_en": "Earshot: speech to text that stays on your device",
-      "published": "2026-12-08T22:38:00Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "541a27bde8",
-      "title_ja": "ロボットの知能レベルを示す6段階の枠組みを提案",
-      "what": "ロボットが経験から能力を習得して保持する仕組みを分類する6段階の枠組みを提案した。",
-      "new": "プログラム制御から学習過程の自己改善までを段階的に整理し、評価方法を示したこと。",
-      "impact": "将来的に自分で学習して進化するロボットの性能を正しく評価できるようになる。",
-      "term": {
-        "word": "ロボットの知能レベル",
-        "note": "ロボットが経験を通じてどれだけ自律的に学習し、能力を向上させられるかを示す段階のこと。"
-      },
-      "category": "研究・論文",
-      "score": 3,
-      "url": "https://arxiv.org/abs/2612.05701",
-      "source": "hf_papers",
-      "source_name": "HF Daily Papers",
-      "title_en": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-      "published": "2026-12-08T00:00:00Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "66498e8af0",
-      "title_ja": "実際の道路と交通の動きを再現するAIモデル",
-      "what": "現実の街の見た目と交通の動きを組み合わせて再現する運転シミュレーションモデルが発表された。",
-      "new": "交通量や信号の変化、車の動きまでをシミュレーションと動画生成で再現できる点が新しい。",
-      "impact": "将来的に自動運転の検証や交通のシミュレーションに役立つ可能性がある。",
-      "term": {
-        "word": "ワールドモデル",
-        "note": "AIが現実世界の仕組みや環境を内部で理解し、次の状態を予測する仕組みのことです。"
-      },
-      "category": "研究・論文",
-      "score": 3,
-      "url": "https://arxiv.org/abs/2612.11222",
-      "source": "hf_papers",
-      "source_name": "HF Daily Papers",
-      "title_en": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-      "published": "2026-12-08T00:00:00Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "c49d63d4bf",
-      "title_ja": "顧客インタビューから事例記事を作るSignal",
-      "what": "1件の顧客インタビューをもとに完全な導入事例キャンペーンを作成できる。",
-      "new": "顧客の声から一連のマーケティング用事例を効率よく作り出せること。",
-      "impact": "顧客事例を作る作業が簡単になり、マーケティングの負担が軽くなる。",
-      "term": {
-        "word": "ケーススタディ",
-        "note": "実際の顧客の成功事例を紹介し、自社の商品やサービスの良さを伝える文章のこと。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/vouch-4",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Signal",
-      "published": "2026-12-08T02:34:51Z",
+      "title_en": "Career Visibility Report by Trove",
+      "published": "2026-12-08T15:24:01Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "4ad7c05cab",
-      "title_ja": "ビジネス向けAI作業手順を作れるReflex Workflows",
-      "what": "自社のビジネスで使うソフトにAIの作業手順を組み込めるツールが登場した。",
-      "new": "自社の業務ソフト内でAIを活用した一連の処理を構築できる点が新しい。",
-      "impact": "毎日の定型業務をAIで自動化し、仕事の効率を上げることができる。",
+      "id": "24fa49acac",
+      "title_ja": "Macで使えるオフライン動画写真検索AIが登場",
+      "what": "Mac上の動画や写真、顔をオフラインで検索できるAIツールが公開された。",
+      "new": "インターネット接続なしで、動画や写真の中身をAIで探せる。",
+      "impact": "パソコン内の大量の画像や動画から、見つけたいものを素早く探し出せる。",
       "term": {
-        "word": "ワークフロー",
-        "note": "仕事の一連の流れや、作業の手順のこと。"
+        "word": "オフライン",
+        "note": "インターネットにつないでいない状態のこと。"
       },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/reflex-5",
+      "url": "https://www.producthunt.com/products/invenio",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Reflex Workflows",
-      "published": "2026-12-08T00:01:36Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "421db5114b",
-      "title_ja": "Claude Designに代わるMagicOSが登場",
-      "what": "Magic PatternsがMagicOSを公開した。",
-      "new": "Claude Designの代替として利用できる。",
-      "impact": "デザイン作業の選択肢が増える。",
-      "term": {
-        "word": "Magic Patterns",
-        "note": "デザインや開発を効率化するためのツールやプラットフォームを提供するサービス。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/magicpatterns",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "MagicOS by Magic Patterns",
-      "published": "2026-12-07T21:22:37Z",
+      "title_en": "Invenio",
+      "published": "2026-12-08T14:18:20Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 40,
-    "candidates": 36,
-    "ranked": 31,
-    "selected": 14,
-    "llm_calls": 17,
+    "collected": 26,
+    "candidates": 23,
+    "ranked": 23,
+    "selected": 8,
+    "llm_calls": 10,
     "providers": [
       "gemini"
     ],
-    "seconds": 82.8
+    "seconds": 48.0
   }
 }

@@ -1,0 +1,183 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "26d1c3bcda",
+      "impact": "資料作りやデザイン作業の時間を大幅に短縮できるようになる。",
+      "new": "デザインの指示を出すだけで、丸ごと編集可能なプロジェクトを作れる点が新しい。",
+      "published": "2026-12-08T21:09:47Z",
+      "score": 4,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "人間の指示を受けて、自分で考えて仕事を進めてくれるAIのこと。",
+        "word": "AIエージェント"
+      },
+      "title_en": "Cora by Canva",
+      "title_ja": "Canvaがプロジェクト全体を自動作成するAIを発表",
+      "url": "https://www.producthunt.com/products/canva",
+      "what": "Canvaから、プロジェクト全体を自動で組み立てるAIエージェントが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "0561a6f274",
+      "impact": "高精細な画像や編集しやすい素材をAIで簡単につくれるようになる。",
+      "new": "超高解像度の8K出力に加え、背景を透明にしたりレイヤー構造を扱える点が新しい。",
+      "published": "2026-12-08T17:04:50Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "画像を透明なフィルムのように重ねて編集する仕組みのこと。",
+        "word": "レイヤー"
+      },
+      "title_en": "Nano Banana 3",
+      "title_ja": "Googleの画像モデル「Nano Banana 3」が登場",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "what": "Googleが8K出力や背景透過、レイヤーに対応した画像モデルを発表した。"
+    },
+    {
+      "also_in": [
+        "hn"
+      ],
+      "category": "注目トピック",
+      "id": "e76431827b",
+      "impact": "AIの利用に伴う環境への影響や、質問の内容による消費量の違いが具体的な数値で分かるようになる。",
+      "new": "実際のデータセンターの記録に基づき、一般的な質問や複雑な処理ごとの具体的な消費量を公開した。",
+      "published": "2026-12-09T09:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの計算やインターネットのデータを保管・処理するために、大量のサーバーを動かしている施設のこと。",
+        "word": "データセンター"
+      },
+      "title_en": "How much water and electricity does AI use?",
+      "title_ja": "OpenAIがChatGPTの電気や水の使用量を発表",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "what": "OpenAIが、ChatGPTの1回の利用にかかる電気や水、CO2の量を調査して発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "d724972858",
+      "impact": "AI企業の言葉をうのみにせずその意図を慎重に見極める視点を持つきっかけになる。",
+      "new": "資本主義の歴史において企業が規制を求める背景には規制の網を逆手にとる狙いがあるという意見が出た。",
+      "published": "2026-12-09T14:23:33Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "企業が自分たちに有利になるよう政府の規制を利用すること。",
+        "word": "規制の虜"
+      },
+      "title_en": "Why are we taking AI executives seriously?",
+      "title_ja": "AI企業の経営者が規制を求める本当の理由",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "what": "AI企業の経営者が政府による規制を求めていることに対する疑問が投げかけられた。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "550e879ddd",
+      "impact": "安全対策が強化され、危険な利用を防ぐための早期対応が可能になる。",
+      "new": "警告の表示や会話の強制終了、アカウントの一時停止などを自動で行えるようになった。",
+      "published": "2026-12-09T18:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "オンラインの安全確保や暴力防止を専門とする組織",
+        "word": "Moonshot"
+      },
+      "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "title_ja": "ChatGPT、暴力的なやり取りを防ぐ新機能を導入",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "what": "OpenAIが暴力的な懸念のあるやり取りを早期に防ぐ新しい安全機能をChatGPTに追加した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "756019390a",
+      "impact": "将来的に政策の検討やデータ分析のプロセスが効率化され、より実態に合った施策立案に役立つ可能性がある。",
+      "new": "実際の公共データを使って政策案を検証し、経済への影響を事前に評価できる仕組みを取り入れている。",
+      "published": "2026-12-09T17:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "政策立案者がAIを使ってデータを検証し、影響を評価するための研究用アシスタント。",
+        "word": "ポリシーコンパス"
+      },
+      "title_en": "We’re co-designing an AI research assistant for policymakers.",
+      "title_ja": "Googleが政策立案者向けのAI研究支援ツールを開発",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "what": "Google Researchが南アフリカの機関と協力し、政策立案者を支援するAI研究ツールを開発している。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "05cb5c057b",
+      "impact": "自身のネット上の評価やAIからの印象を手軽に把握して対策できるようになる。",
+      "new": "AIが自分について話している内容を簡単に確認できるようになったこと。",
+      "published": "2026-12-08T15:24:01Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Career Visibility Report by Trove",
+      "title_ja": "AIが自分についてどう見ているか無料でわかるツール",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "what": "AIが他人からどう見られているかを無料で確認できるレポート作成ツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "24fa49acac",
+      "impact": "パソコン内の大量の画像や動画から、見つけたいものを素早く探し出せる。",
+      "new": "インターネット接続なしで、動画や写真の中身をAIで探せる。",
+      "published": "2026-12-08T14:18:20Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "インターネットにつないでいない状態のこと。",
+        "word": "オフライン"
+      },
+      "title_en": "Invenio",
+      "title_ja": "Macで使えるオフライン動画写真検索AIが登場",
+      "url": "https://www.producthunt.com/products/invenio",
+      "what": "Mac上の動画や写真、顔をオフラインで検索できるAIツールが公開された。"
+    }
+  ],
+  "date": "2026-12-10",
+  "digest": [
+    "プロジェクト全体を自動作成するAIが発表された",
+    "高解像度や安全機能を持つ新モデルや機能が登場した",
+    "電力消費量の公開や規制に関する議論が行われた"
+  ],
+  "generated_at": "2026-12-10T06:55:03.884434Z",
+  "mascot_line": "おはようAI！今日はとってもおだやかな一日だね。新しいツールを使って楽しく学ぼう！",
+  "stats": {
+    "candidates": 23,
+    "collected": 26,
+    "llm_calls": 10,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 23,
+    "seconds": 48.0,
+    "selected": 8
+  },
+  "weather": "sunny"
+}
