@@ -1,0 +1,302 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "bc75fa0710",
+      "impact": "手順や比較、店の一覧などを音声の会話を止めることなく画面ですぐに確認できるようになる。",
+      "new": "Gemini 4 Liveモデルを使い、音声での会話中に重要な詳細やWebリンクが画面にリアルタイムで表示される。",
+      "published": "2026-12-10T17:00:00Z",
+      "score": 4,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "声を使いながら質問したりアイデアを話し合ったりできるGoogleの機能。",
+        "word": "Search Live"
+      },
+      "title_en": "Search Live adds new visual responses for your voice conversations.",
+      "title_ja": "Google音声検索に画面の視覚的な答えを追加",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "what": "Googleの音声会話機能に、画面で見てわかる視覚的な返答機能が追加された。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "943cb21e64",
+      "impact": "コールセンターの対応や長時間の会議の議事録作成などがより正確になり、業務効率が向上する。",
+      "new": "雑音の多い電話や最大8時間の長時間の音声を正確に文字起こしできるようになり、カスタム用語の追加にも対応した。",
+      "published": "2026-12-10T17:17:34Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "人間の話し声を自動で聞き取って、テキストの文章に変換する技術のこと。",
+        "word": "音声文字起こし"
+      },
+      "title_en": "Gemini Transcribe 1",
+      "title_ja": "Googleが音声文字起こしAI「Gemini Transcribe 1」を発表",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "what": "Googleがリアルタイムと長時間の音声認識に優れた新しい音声文字起こしモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "2ec9060bd9",
+      "impact": "コールセンターの自動化や長時間の会議記録の精度が上がり、業務効率化が進む。",
+      "new": "雑音の多い電話や最大8時間の音声でも高精度で処理でき、カスタム用語を1,000語まで追加できる。",
+      "published": "2026-12-10T17:06:40Z",
+      "score": 4,
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "summary_only": false,
+      "term": {
+        "note": "人間の話し声をAIが自動で聞き取ってテキストの文章に変換する技術のこと。",
+        "word": "音声文字起こし"
+      },
+      "title_en": "Accurate, robust transcription for real-world audio",
+      "title_ja": "Googleが音声文字起こしAIの最新モデル2種を発表",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "what": "Googleがリアルタイムと長時間の音声文字起こしに特化した新モデル2種を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "eccf946fc5",
+      "impact": "将来的に手元のパソコン等で自由にAIモデルを使えなくなる可能性があり、事前のダウンロードなどの対策が提案されている。",
+      "new": "収益確保や安全保障上の理由から、身元確認や高額な罰金で公開型AIモデルの利用を難しくする動きが出ている。",
+      "published": "2026-12-11T02:39:54Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの設計図や重みと呼ばれる内部データが一般に公開されており、無料でダウンロードして自分の環境で動かせるAIのこと。",
+        "word": "オープンウェイトAIモデル"
+      },
+      "title_en": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "title_ja": "政府や大手AI企業が公開型AIモデルを制限するうわさ",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "what": "米国政府や最先端AI企業が、公開型のAIモデルを規制しようと計画しているという情報が共有された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "1eeca6e062",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-10T04:24:35Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": true,
+      "term": null,
+      "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "title_ja": "先進的なAIの連邦政府による監督法案が提出される",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "what": "最先端のAIを連邦政府が監督するための法案が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "42d3eac7fe",
+      "impact": "プログラミングの知識がなくても、アイデアを言葉にするだけで手軽にゲーム作成を楽しめる。",
+      "new": "新たに40以上の言語に対応し、ブラウザ上で誰でも簡単にゲームを作って共有できるようになった。",
+      "published": "2026-12-10T17:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "コードを書かずに、言葉で説明するだけでブラウザ上でゲームを作れるGoogleの機能。",
+        "word": "Playground"
+      },
+      "title_en": "Playground is expanding to more countries and languages around the world.",
+      "title_ja": "Googleのゲーム作成機能が世界30カ国以上で利用可能に",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "what": "Googleがコードを書かずにゲームを作れる「Playground」を30カ国以上で展開した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "cc50ad6986",
+      "impact": "見落としがちな作業や確認事項をAIが補ってくれるようになる。",
+      "new": "人間のように自分で気づいて仕事を手伝うAI機能であること。",
+      "published": "2026-12-11T03:40:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "人間の同僚のように一緒に仕事をしてくれるAIのこと。",
+        "word": "AI coworker"
+      },
+      "title_en": "Claude Duet",
+      "title_ja": "AIの同僚が仕事を見つけるClaude Duet",
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "what": "AIの同僚が注意すべき点を見つけて知らせてくれるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "c75683e9a0",
+      "impact": "将来的にAIが生成した画像や音声の細かい修正や編集がブラウザ上で手軽に行えるようになる可能性がある。",
+      "new": "文字や図形だけでなく音声や動画も含めて1つのSVGファイル内でコードとして表現できる点が新しい。",
+      "published": "2026-12-10T12:50:21Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "Webサイトなどで使われる、拡大しても画質が荒れないベクター形式の画像ファイルのこと。",
+        "word": "SVG"
+      },
+      "title_en": "Qwen-SVG",
+      "title_ja": "画像や音声をすべてコードで生成するQwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "what": "画像、言語、音声をすべてコードで表現して生成する技術Qwen-SVGが発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "a89af57cf2",
+      "impact": "受け取った画像や動画がAI製かどうかをより簡単に確かめられるようになる。",
+      "new": "従来の独自技術に加え、業界標準のC2PA規格などもまとめて確認できるようになった。",
+      "published": "2026-12-10T17:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "AIで作られた画像や音声などに埋め込まれた目に見えない目印を検出し、判別するためのツール。",
+        "word": "SynthID Detector"
+      },
+      "title_en": "New updates to SynthID Detector",
+      "title_ja": "GoogleのAI検出ツールが動画や音声にも対応",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "what": "GoogleがAIで作られた画像や動画、音声を判別する検出ツールのアップデートを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "309d0c9ecf",
+      "impact": "がんなどの病気の仕組みや細胞の反応の理解が進み、研究の効率が大きく高まる。",
+      "new": "タンパク質同士の立体的な相互作用を予測し、従来の手法よりも正確に候補を絞り込める。",
+      "published": "2026-12-10T13:59:25Z",
+      "score": 3,
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "summary_only": false,
+      "term": {
+        "note": "細胞内で他のタンパク質を変化させ、情報を伝える役割を持つ酵素のこと。",
+        "word": "キナーゼ"
+      },
+      "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "title_ja": "Googleが細胞の仕組みを予測する新AIを発表",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "what": "細胞内の酵素の働きを予測して病気の解明などを助ける新しい分子生物学モデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "f21ee4ef23",
+      "impact": "創薬や生命科学の研究が加速し、新しい医薬品を患者に早く届けられるようになる可能性が高まる。",
+      "new": "専用のソフトウェアを使わずに自分でコードを書き、数週間かかる解析を数時間で完了させた。",
+      "published": "2026-12-10T08:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "凍らせた生体試料に電子線を当て、分子の細かい立体構造を観察するための顕微鏡。",
+        "word": "クライオ電子顕微鏡"
+      },
+      "title_en": "Reconstructing molecular structures with AI",
+      "title_ja": "OpenAIのAIが分子構造の解析で専門家並みの成果",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "what": "新モデルのGPT-6.2 Astraが、複雑な実験データから分子構造を自動で再構築できることが示された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "3b0730c3cf",
+      "impact": "資料作りやデザイン作業で、ブランドの公式素材を調べる手間が減る。",
+      "new": "ChatGPT上で企業の正確なデザインデータを直接呼び出せる点が新しい。",
+      "published": "2026-12-10T20:23:53Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "文字の書体やデザインのこと。資料の雰囲気を統一するのに大切な要素。",
+        "word": "フォント"
+      },
+      "title_en": "Brandfetch for ChatGPT",
+      "title_ja": "ChatGPTで企業の公式ロゴや色が使えるように",
+      "url": "https://www.producthunt.com/products/brandfetch",
+      "what": "5000万以上のブランドのロゴや色、フォント情報をChatGPTで扱えるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "c02dbeacdb",
+      "impact": "作業画面を見せながら相談できるようになり、仕事や操作のサポートが受けやすくなる。",
+      "new": "自分の画面を見せながらAIとリアルタイムで会話できること。",
+      "published": "2026-12-10T04:15:53Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "パソコンの画面上で一緒に作業したりおしゃべりしたりしてくれるAIのこと。",
+        "word": "デスクトップ仲間"
+      },
+      "title_en": "Nico",
+      "title_ja": "画面共有して会話できるAIデスクトップ仲間登場",
+      "url": "https://www.producthunt.com/products/nico-2",
+      "what": "画面を共有しながら何でも話せるAIデスクトップ仲間が登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "27e2cf75ef",
+      "impact": "AIを使ったアイデアや作品の活用方法を簡単に見つけて真似できるようになる。",
+      "new": "他の人が作った作品をアレンジして共有できるようになった。",
+      "published": "2026-12-09T20:23:10Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "文章を書いたり相談に答えたりしてくれる高性能なAIサービスのこと。",
+        "word": "Claude"
+      },
+      "title_en": "Claude Explore",
+      "title_ja": "Claudeの作品を探して共有できる新機能",
+      "url": "https://www.producthunt.com/products/claude-explore",
+      "what": "Claudeを使った作品を見つけたり、共有したりできるサービスが登場した。"
+    }
+  ],
+  "date": "2026-12-11",
+  "digest": [
+    "Googleが音声AIの新モデル2種と視覚機能追加",
+    "政府のAI監督法案と公開型モデル規制の動き",
+    "ClaudeやQwenなど多様なAIツールと研究発表"
+  ],
+  "generated_at": "2026-12-11T08:33:49.172119Z",
+  "mascot_line": "今日は動きが少しあるね。新しい音声AIや規制の話など、気になるニュースが並んでるよ。",
+  "stats": {
+    "candidates": 38,
+    "collected": 41,
+    "llm_calls": 24,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 38,
+    "seconds": 120.3,
+    "selected": 14
+  },
+  "weather": "cloudy"
+}

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12月11日（金）のAIニュース | おはようAI</title>
+<meta name="description" content="Googleが音声AIの新モデル2種と視覚機能追加。政府のAI監督法案と公開型モデル規制の動き。ClaudeやQwenなど多様なAIツールと研究発表。">
+<meta name="theme-color" content="#F3FAF7">
+<link rel="icon" href="/assets/nyusuke.svg" type="image/svg+xml"><link rel="canonical" href="https://ohayo-ai.aileap.workers.dev/archive/2026-12-11/"><meta property="og:site_name" content="おはようAI">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="12月11日（金）のAIニュース | おはようAI">
+<meta property="og:description" content="Googleが音声AIの新モデル2種と視覚機能追加。政府のAI監督法案と公開型モデル規制の動き。ClaudeやQwenなど多様なAIツールと研究発表。"><meta property="og:url" content="https://ohayo-ai.aileap.workers.dev/archive/2026-12-11/"><meta property="og:image" content="https://ohayo-ai.aileap.workers.dev/ogp/2026-12-11.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&amp;display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=9933468c">
+<script src="/assets/app.js?v=9933468c" defer></script>
+</head>
+<body class="page-edition">
+<a class="skip" href="#content">本文へ移動</a>
+<header class="site-header">
+<a class="brand" href="/">
+<svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><line x1="20" y1="7" x2="20" y2="2" stroke="#1F2D2A" stroke-width="2.5" stroke-linecap="round"/><rect x="2" y="7" width="36" height="31" rx="15" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="2.5"/><rect x="8" y="13" width="24" height="15" rx="7" fill="#1F2D2A"/><circle cx="15" cy="20.5" r="2.4" fill="#FFFFFF"/><circle cx="25" cy="20.5" r="2.4" fill="#FFFFFF"/></svg>
+<span class="brand-text"><span class="brand-name rd">おはようAI</span><span class="brand-tagline">毎朝7時、AIのニュースをやさしく</span></span>
+</a>
+<div class="header-side">
+<div class="edition-date">
+<div class="edition-day">12月11日（金）</div>
+<div class="edition-time">17:33 更新</div>
+</div>
+<nav class="header-nav" aria-label="サイト内のページ">
+<a class="pill" href="/archive/">過去のニュース</a>
+<a class="pill" href="/behind/">仕組み</a>
+</nav>
+</div>
+</header>
+
+<div id="content">
+<div class="layout">
+
+<aside class="side">
+<section class="panel weather-panel" aria-label="この日のAI天気">
+<div class="weather-row">
+<svg class="wx" viewBox="0 0 64 68" width="64" height="68" aria-hidden="true"><circle cx="44" cy="22" r="10" fill="#FFC542" stroke="#1F2D2A" stroke-width="3"/><path d="M20 52 H46 A10 10 0 0 0 47 32 A14 14 0 0 0 21 30 A11 11 0 0 0 20 52 Z" fill="#E9F0EE" stroke="#1F2D2A" stroke-width="3" stroke-linejoin="round"/></svg>
+<div class="weather-text">
+<p class="weather-kicker">この日のAI天気</p>
+<p class="weather-name rd">くもり</p>
+<p class="weather-sub">ちょっと動きあり</p>
+</div>
+</div>
+<div class="hero-mint"><svg class="mint mint-hero mint-cloudy" viewBox="0 0 160 170" width="168" height="178" role="img" aria-label="マスコットのニュー助">
+<ellipse cx="80" cy="162" rx="40" ry="6" fill="#1F2D2A" fill-opacity="0.1"/>
+<g class="mint-body"><g class="mint-react">
+<line x1="80" y1="34" x2="80" y2="18" stroke="#1F2D2A" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="14" r="7" fill="#FFB547" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="60" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="100" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-l" x="14" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-r" x="126" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="26" y="32" width="108" height="112" rx="50" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="42" y="50" width="76" height="50" rx="22" fill="#1F2D2A"/>
+<g class="mint-eyes"><circle cx="67" cy="70" r="5" fill="#FFFFFF"/><circle cx="99" cy="70" r="5" fill="#FFFFFF"/></g><path class="mint-mouth" d="M74 89 L87 86" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<circle cx="116" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<rect x="66" y="110" width="28" height="16" rx="6" fill="#FFFFFF" stroke="#1F2D2A" stroke-width="2"/>
+<path d="M69 118 H74 L77 113 L81 123 L84 117 H91" fill="none" stroke="#0B7A65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+</svg></div>
+<div class="bubble">
+<p class="bubble-greet rd">おはよう！今日はちょっと動きあり。この3つをチェックしよう</p>
+<ol class="digest"><li class="say say1"><span class="digest-n" aria-hidden="true">1</span><span>Googleが音声AIの新モデル2種と視覚機能追加</span></li><li class="say say2"><span class="digest-n" aria-hidden="true">2</span><span>政府のAI監督法案と公開型モデル規制の動き</span></li><li class="say say3"><span class="digest-n" aria-hidden="true">3</span><span>ClaudeやQwenなど多様なAIツールと研究発表</span></li></ol>
+<p class="mascot-line rd">今日は動きが少しあるね。新しい音声AIや規制の話など、気になるニュースが並んでるよ。<span class="mascot-name">― ニュー助</span></p>
+</div>
+<div class="chips">
+<span class="chip">この日のニュース <strong>14</strong> 本</span>
+<span class="chip">一次ソース <strong>7</strong> サイト</span>
+</div>
+</section>
+</aside>
+
+<main class="main">
+<div class="section-head">
+<h1 class="section-title rd">12月11日（金）のニュース</h1>
+<p class="section-note">大事な順にならんでいます</p>
+</div>
+
+<nav class="tabs" aria-label="カテゴリで絞り込む" hidden><button class="tab" type="button" data-tab="all" aria-pressed="true">すべて<span class="tab-count">14</span></button><button class="tab" type="button" data-tab="hot" aria-pressed="false">注目<span class="tab-count">5</span></button><button class="tab" type="button" data-tab="image" aria-pressed="false">画像・動画<span class="tab-count">0</span></button><button class="tab" type="button" data-tab="tool" aria-pressed="false">ツール<span class="tab-count">7</span></button><button class="tab" type="button" data-tab="model" aria-pressed="false">新モデル<span class="tab-count">2</span></button><button class="tab" type="button" data-tab="research" aria-pressed="false">研究<span class="tab-count">3</span></button></nav>
+
+<div class="cards"><article class="card" id="bc75fa0710" data-tabs="all hot tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-4">要チェック</span>
+</div>
+<h3 class="card-title">Google音声検索に画面の視覚的な答えを追加</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>Googleの音声会話機能に、画面で見てわかる視覚的な返答機能が追加された。</dd></div><div><dt>何がすごいの？</dt><dd>Gemini 4 Liveモデルを使い、音声での会話中に重要な詳細やWebリンクが画面にリアルタイムで表示される。</dd></div><div><dt>どう変わる？</dt><dd>手順や比較、店の一覧などを音声の会話を止めることなく画面ですぐに確認できるようになる。</dd></div></dl><details class="term" data-word="Search Live" data-note="声を使いながら質問したりアイデアを話し合ったりできるGoogleの機能。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">Search Live</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">声を使いながら質問したりアイデアを話し合ったりできるGoogleの機能。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google・AIによる要約</span>
+</div>
+</article><article class="card" id="943cb21e64" data-tabs="all hot model">
+<div class="badges">
+<span class="badge cat-model">新モデル</span>
+<span class="badge rank-4">要チェック</span>
+</div>
+<h3 class="card-title">Googleが音声文字起こしAI「Gemini Transcribe 1」を発表</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>Googleがリアルタイムと長時間の音声認識に優れた新しい音声文字起こしモデルを発表した。</dd></div><div><dt>何がすごいの？</dt><dd>雑音の多い電話や最大8時間の長時間の音声を正確に文字起こしできるようになり、カスタム用語の追加にも対応した。</dd></div><div><dt>どう変わる？</dt><dd>コールセンターの対応や長時間の会議の議事録作成などがより正確になり、業務効率が向上する。</dd></div></dl><details class="term" data-word="音声文字起こし" data-note="人間の話し声を自動で聞き取って、テキストの文章に変換する技術のこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">音声文字起こし</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">人間の話し声を自動で聞き取って、テキストの文章に変換する技術のこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google・AIによる要約</span>
+</div>
+</article><article class="card" id="2ec9060bd9" data-tabs="all hot model">
+<div class="badges">
+<span class="badge cat-model">新モデル</span>
+<span class="badge rank-4">要チェック</span>
+</div>
+<h3 class="card-title">Googleが音声文字起こしAIの最新モデル2種を発表</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>Googleがリアルタイムと長時間の音声文字起こしに特化した新モデル2種を発表した。</dd></div><div><dt>何がすごいの？</dt><dd>雑音の多い電話や最大8時間の音声でも高精度で処理でき、カスタム用語を1,000語まで追加できる。</dd></div><div><dt>どう変わる？</dt><dd>コールセンターの自動化や長時間の会議記録の精度が上がり、業務効率化が進む。</dd></div></dl><details class="term" data-word="音声文字起こし" data-note="人間の話し声をAIが自動で聞き取ってテキストの文章に変換する技術のこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">音声文字起こし</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">人間の話し声をAIが自動で聞き取ってテキストの文章に変換する技術のこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google DeepMind・AIによる要約</span>
+</div>
+</article><article class="card" id="eccf946fc5" data-tabs="all hot topic">
+<div class="badges">
+<span class="badge cat-topic">注目トピック</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">政府や大手AI企業が公開型AIモデルを制限するうわさ</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>米国政府や最先端AI企業が、公開型のAIモデルを規制しようと計画しているという情報が共有された。</dd></div><div><dt>何がすごいの？</dt><dd>収益確保や安全保障上の理由から、身元確認や高額な罰金で公開型AIモデルの利用を難しくする動きが出ている。</dd></div><div><dt>どう変わる？</dt><dd>将来的に手元のパソコン等で自由にAIモデルを使えなくなる可能性があり、事前のダウンロードなどの対策が提案されている。</dd></div></dl><details class="term" data-word="オープンウェイトAIモデル" data-note="AIの設計図や重みと呼ばれる内部データが一般に公開されており、無料でダウンロードして自分の環境で動かせるAIのこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">オープンウェイトAIモデル</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">AIの設計図や重みと呼ばれる内部データが一般に公開されており、無料でダウンロードして自分の環境で動かせるAIのこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://twitter.com/franzbruckhoff/status/2130839147124519241" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: twitter.com・AIによる要約</span>
+</div>
+</article><article class="card" id="1eeca6e062" data-tabs="all hot topic">
+<div class="badges">
+<span class="badge cat-topic">注目トピック</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">先進的なAIの連邦政府による監督法案が提出される</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>最先端のAIを連邦政府が監督するための法案が公開された。</dd></div></dl><div class="card-foot">
+<a class="source-link" href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: sarajacobs.house.gov・AIによる要約（概要のみ）</span>
+</div>
+</article><article class="card" id="42d3eac7fe" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">Googleのゲーム作成機能が世界30カ国以上で利用可能に</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>Googleがコードを書かずにゲームを作れる「Playground」を30カ国以上で展開した。</dd></div><div><dt>何がすごいの？</dt><dd>新たに40以上の言語に対応し、ブラウザ上で誰でも簡単にゲームを作って共有できるようになった。</dd></div><div><dt>どう変わる？</dt><dd>プログラミングの知識がなくても、アイデアを言葉にするだけで手軽にゲーム作成を楽しめる。</dd></div></dl><details class="term" data-word="Playground" data-note="コードを書かずに、言葉で説明するだけでブラウザ上でゲームを作れるGoogleの機能。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">Playground</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">コードを書かずに、言葉で説明するだけでブラウザ上でゲームを作れるGoogleの機能。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google・AIによる要約</span>
+</div>
+</article><article class="card" id="cc50ad6986" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">AIの同僚が仕事を見つけるClaude Duet</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>AIの同僚が注意すべき点を見つけて知らせてくれるツールが登場した。</dd></div><div><dt>何がすごいの？</dt><dd>人間のように自分で気づいて仕事を手伝うAI機能であること。</dd></div><div><dt>どう変わる？</dt><dd>見落としがちな作業や確認事項をAIが補ってくれるようになる。</dd></div></dl><details class="term" data-word="AI coworker" data-note="人間の同僚のように一緒に仕事をしてくれるAIのこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">AI coworker</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">人間の同僚のように一緒に仕事をしてくれるAIのこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://www.producthunt.com/products/claude-cowork-plugins" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Product Hunt・AIによる要約（概要のみ）</span>
+</div>
+</article><article class="card" id="c75683e9a0" data-tabs="all research">
+<div class="badges">
+<span class="badge cat-research">研究・論文</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">画像や音声をすべてコードで生成するQwen-SVG</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>画像、言語、音声をすべてコードで表現して生成する技術Qwen-SVGが発表された。</dd></div><div><dt>何がすごいの？</dt><dd>文字や図形だけでなく音声や動画も含めて1つのSVGファイル内でコードとして表現できる点が新しい。</dd></div><div><dt>どう変わる？</dt><dd>将来的にAIが生成した画像や音声の細かい修正や編集がブラウザ上で手軽に行えるようになる可能性がある。</dd></div></dl><details class="term" data-word="SVG" data-note="Webサイトなどで使われる、拡大しても画質が荒れないベクター形式の画像ファイルのこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">SVG</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">Webサイトなどで使われる、拡大しても画質が荒れないベクター形式の画像ファイルのこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: GitHub・AIによる要約</span>
+</div>
+</article><article class="card" id="a89af57cf2" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">GoogleのAI検出ツールが動画や音声にも対応</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>GoogleがAIで作られた画像や動画、音声を判別する検出ツールのアップデートを発表した。</dd></div><div><dt>何がすごいの？</dt><dd>従来の独自技術に加え、業界標準のC2PA規格などもまとめて確認できるようになった。</dd></div><div><dt>どう変わる？</dt><dd>受け取った画像や動画がAI製かどうかをより簡単に確かめられるようになる。</dd></div></dl><details class="term" data-word="SynthID Detector" data-note="AIで作られた画像や音声などに埋め込まれた目に見えない目印を検出し、判別するためのツール。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">SynthID Detector</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">AIで作られた画像や音声などに埋め込まれた目に見えない目印を検出し、判別するためのツール。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google・AIによる要約</span>
+</div>
+</article><article class="card" id="309d0c9ecf" data-tabs="all research">
+<div class="badges">
+<span class="badge cat-research">研究・論文</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">Googleが細胞の仕組みを予測する新AIを発表</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>細胞内の酵素の働きを予測して病気の解明などを助ける新しい分子生物学モデルを発表した。</dd></div><div><dt>何がすごいの？</dt><dd>タンパク質同士の立体的な相互作用を予測し、従来の手法よりも正確に候補を絞り込める。</dd></div><div><dt>どう変わる？</dt><dd>がんなどの病気の仕組みや細胞の反応の理解が進み、研究の効率が大きく高まる。</dd></div></dl><details class="term" data-word="キナーゼ" data-note="細胞内で他のタンパク質を変化させ、情報を伝える役割を持つ酵素のこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">キナーゼ</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">細胞内で他のタンパク質を変化させ、情報を伝える役割を持つ酵素のこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Google DeepMind・AIによる要約</span>
+</div>
+</article><article class="card" id="f21ee4ef23" data-tabs="all research">
+<div class="badges">
+<span class="badge cat-research">研究・論文</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">OpenAIのAIが分子構造の解析で専門家並みの成果</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>新モデルのGPT-6.2 Astraが、複雑な実験データから分子構造を自動で再構築できることが示された。</dd></div><div><dt>何がすごいの？</dt><dd>専用のソフトウェアを使わずに自分でコードを書き、数週間かかる解析を数時間で完了させた。</dd></div><div><dt>どう変わる？</dt><dd>創薬や生命科学の研究が加速し、新しい医薬品を患者に早く届けられるようになる可能性が高まる。</dd></div></dl><details class="term" data-word="クライオ電子顕微鏡" data-note="凍らせた生体試料に電子線を当て、分子の細かい立体構造を観察するための顕微鏡。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">クライオ電子顕微鏡</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">凍らせた生体試料に電子線を当て、分子の細かい立体構造を観察するための顕微鏡。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: OpenAI・AIによる要約</span>
+</div>
+</article><article class="card" id="3b0730c3cf" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">ChatGPTで企業の公式ロゴや色が使えるように</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>5000万以上のブランドのロゴや色、フォント情報をChatGPTで扱えるツールが登場した。</dd></div><div><dt>何がすごいの？</dt><dd>ChatGPT上で企業の正確なデザインデータを直接呼び出せる点が新しい。</dd></div><div><dt>どう変わる？</dt><dd>資料作りやデザイン作業で、ブランドの公式素材を調べる手間が減る。</dd></div></dl><details class="term" data-word="フォント" data-note="文字の書体やデザインのこと。資料の雰囲気を統一するのに大切な要素。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">フォント</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">文字の書体やデザインのこと。資料の雰囲気を統一するのに大切な要素。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://www.producthunt.com/products/brandfetch" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Product Hunt・AIによる要約（概要のみ）</span>
+</div>
+</article><article class="card" id="c02dbeacdb" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">画面共有して会話できるAIデスクトップ仲間登場</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>画面を共有しながら何でも話せるAIデスクトップ仲間が登場した。</dd></div><div><dt>何がすごいの？</dt><dd>自分の画面を見せながらAIとリアルタイムで会話できること。</dd></div><div><dt>どう変わる？</dt><dd>作業画面を見せながら相談できるようになり、仕事や操作のサポートが受けやすくなる。</dd></div></dl><details class="term" data-word="デスクトップ仲間" data-note="パソコンの画面上で一緒に作業したりおしゃべりしたりしてくれるAIのこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">デスクトップ仲間</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">パソコンの画面上で一緒に作業したりおしゃべりしたりしてくれるAIのこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://www.producthunt.com/products/nico-2" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Product Hunt・AIによる要約（概要のみ）</span>
+</div>
+</article><article class="card" id="27e2cf75ef" data-tabs="all tool">
+<div class="badges">
+<span class="badge cat-tool">便利なツール</span>
+<span class="badge rank-3">知っておくと得</span>
+</div>
+<h3 class="card-title">Claudeの作品を探して共有できる新機能</h3>
+<dl class="card-lines"><div><dt>どんなニュース？</dt><dd>Claudeを使った作品を見つけたり、共有したりできるサービスが登場した。</dd></div><div><dt>何がすごいの？</dt><dd>他の人が作った作品をアレンジして共有できるようになった。</dd></div><div><dt>どう変わる？</dt><dd>AIを使ったアイデアや作品の活用方法を簡単に見つけて真似できるようになる。</dd></div></dl><details class="term" data-word="Claude" data-note="文章を書いたり相談に答えたりしてくれる高性能なAIサービスのこと。">
+<summary><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7A5A12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span class="term-name"><span class="term-kicker">用語メモ</span><span class="term-word">Claude</span></span><span class="term-hint">タップで解説</span></summary>
+<p class="term-note">文章を書いたり相談に答えたりしてくれる高性能なAIサービスのこと。</p>
+</details><div class="card-foot">
+<a class="source-link" href="https://www.producthunt.com/products/claude-explore" target="_blank" rel="noopener">一次ソースを見る（英語）<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+<span class="credit">出典: Product Hunt・AIによる要約（概要のみ）</span>
+</div>
+</article></div>
+
+<div class="empty" hidden>
+<svg class="mint " viewBox="0 0 160 170" width="110" height="117" role="img" aria-label="考えるニュー助">
+<ellipse cx="80" cy="162" rx="40" ry="6" fill="#1F2D2A" fill-opacity="0.1"/>
+<g class="mint-body"><g class="mint-react">
+<line x1="80" y1="34" x2="80" y2="18" stroke="#1F2D2A" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="14" r="7" fill="#FFB547" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="60" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="100" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-l" x="14" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-r" x="126" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="26" y="32" width="108" height="112" rx="50" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="42" y="50" width="76" height="50" rx="22" fill="#1F2D2A"/>
+<g class="mint-eyes"><circle cx="67" cy="70" r="5" fill="#FFFFFF"/><circle cx="99" cy="70" r="5" fill="#FFFFFF"/></g><path class="mint-mouth" d="M74 89 L87 86" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<circle cx="116" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<rect x="66" y="110" width="28" height="16" rx="6" fill="#FFFFFF" stroke="#1F2D2A" stroke-width="2"/>
+<path d="M69 118 H74 L77 113 L81 123 L84 117 H91" fill="none" stroke="#0B7A65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+</svg>
+<p class="empty-title rd">今日は「<span class="empty-label"></span>」のニュースはお休み</p>
+<p class="empty-note">ほかのタブものぞいてみてね</p>
+</div><section class="finish finish--archive" aria-label="ほかの日">
+<p class="finish-title rd">この日のニュースは以上です</p>
+<p class="finish-note"><a href="/">今日のニュースを見る</a> ・ <a href="/archive/">ほかの日を見る</a></p>
+</section></main>
+</div>
+</div>
+
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-lead">
+<p class="footer-kicker">このサイトについて</p>
+<p class="footer-title rd">このサイトは、AIが毎朝自動で調べて、まとめて、作っています</p>
+<a class="button button--light" href="/behind/">仕組みを見る<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+</div>
+<nav class="footer-nav" aria-label="フッター">
+<a href="/">今日のニュース</a>
+<a href="/archive/">過去のニュース</a>
+<a href="/glossary/">用語集</a>
+<a href="/behind/">このサイトの仕組み</a>
+</nav>
+<p class="footer-note">要約はAIが作成しています。正確な内容は、各記事の一次ソース（英語）でご確認ください。<br>© AILEAP</p>
+</div>
+</footer>
+
+<dialog class="sheet" id="term-sheet" aria-labelledby="term-sheet-word">
+<div class="sheet-panel">
+<span class="sheet-handle" aria-hidden="true"></span>
+<div class="sheet-body">
+<svg class="mint mint-talk sheet-mint" viewBox="0 0 160 170" width="84" height="89" role="img" aria-label="説明するニュー助">
+<ellipse cx="80" cy="162" rx="40" ry="6" fill="#1F2D2A" fill-opacity="0.1"/>
+<g class="mint-body"><g class="mint-react">
+<line x1="80" y1="34" x2="80" y2="18" stroke="#1F2D2A" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80" cy="14" r="7" fill="#FFB547" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="60" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<ellipse cx="100" cy="146" rx="14" ry="8" fill="#5FC4AB" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-l" x="14" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect class="mint-arm-r" x="126" y="86" width="20" height="34" rx="10" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="26" y="32" width="108" height="112" rx="50" fill="#7FD9C2" stroke="#1F2D2A" stroke-width="3"/>
+<rect x="42" y="50" width="76" height="50" rx="22" fill="#1F2D2A"/>
+<g class="mint-eyes"><circle cx="64" cy="74" r="6" fill="#FFFFFF"/><circle cx="96" cy="74" r="6" fill="#FFFFFF"/></g><path class="mint-mouth" d="M72 86 Q80 93 88 86" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<circle cx="116" cy="112" r="6" fill="#FF8FA8" fill-opacity="0.65"/>
+<rect x="66" y="110" width="28" height="16" rx="6" fill="#FFFFFF" stroke="#1F2D2A" stroke-width="2"/>
+<path d="M69 118 H74 L77 113 L81 123 L84 117 H91" fill="none" stroke="#0B7A65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+</svg>
+<div class="sheet-text">
+<p class="term-kicker">用語メモ</p>
+<p class="sheet-word rd" id="term-sheet-word"></p>
+<p class="sheet-note"></p>
+</div>
+</div>
+<form method="dialog"><button class="button button--wide" type="submit">わかった！</button></form>
+</div>
+</dialog></body>
+</html>
