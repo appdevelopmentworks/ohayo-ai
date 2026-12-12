@@ -1,0 +1,139 @@
+{
+  "articles": [
+    {
+      "also_in": [
+        "hn",
+        "simonwillison"
+      ],
+      "category": "新モデル",
+      "id": "a0beaac744",
+      "impact": "仕事や制作活動で、より高度な文章作成、プログラミング、動画・音声の処理を効率よく行えるようになる。",
+      "new": "音声や動きを直接理解できるようになり、利用回数の増加や処理速度の向上も実現している。",
+      "published": "2026-12-11T19:00:00Z",
+      "score": 5,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの機能を外部のアプリやシステムから利用できるようにする仕組みのこと。",
+        "word": "API"
+      },
+      "title_en": "Introducing GPT‑6.3 Astra",
+      "title_ja": "OpenAIが新モデル「GPT-6.3 Astra」を発表",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "what": "OpenAIは、プログラミングやデザインなどの性能を高めた新フラグシップモデル「GPT-6.3 Astra」を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "c1f0658109",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-11T12:28:05Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "title_ja": "Anthropic CEOがオープンLLM廃止法案を支持",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "what": "AnthropicのCEOがオープンLLMを制限する法案を支持した"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "e394b2ab00",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-11T00:59:43Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "指示を待たず、状況に合わせて自らタスクを提案・実行するAIの機能のこと。",
+        "word": "Proactive AI agent"
+      },
+      "title_en": "Claude Duet",
+      "title_ja": "Claudeに能動的な作業支援エージェントが追加",
+      "url": "https://www.producthunt.com/products/claude",
+      "what": "Claudeに業務を先回りして支援するAIエージェント機能が加わった。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "dd771960aa",
+      "impact": "電力網の混雑を迅速に解消し、電気料金の高騰や停電リスクの軽減につながる可能性がある。",
+      "new": "従来の手法より桁違いに速く、電力の迂回ルートを最適化するAIモデルを公開した。",
+      "published": "2026-12-11T14:59:34Z",
+      "score": 3,
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "summary_only": false,
+      "term": {
+        "note": "送電線の電流の流れを調整し、電力の行き詰まりを解消するための変圧器のこと。",
+        "word": "位相シフト変圧器"
+      },
+      "title_en": "Easing power grid congestion",
+      "title_ja": "Google、電力網の混雑をミリ秒で解消するAI公開",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "what": "Google DeepMindが、電力網の混雑をミリ秒単位で解消する2つのAIモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "400de99fd2",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-11T15:47:27Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Roma",
+      "title_ja": "AIエージェント用のタスク管理ツール「Roma」登場",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "what": "AIエージェント向けのToDoリスト機能を持つツール「Roma」が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "4ece0e62dd",
+      "impact": "メールやチャットの対応をAIが先回りして行い、手作業の負担を減らせる",
+      "new": "受動的な回答ではなく、AIが主体的にメールやメッセージの処理を行う",
+      "published": "2026-12-11T01:56:00Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Weaver",
+      "title_ja": "AIエージェント「Weaver」がメールやチャットを自動処理",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "what": "メールやメッセージの対応を先回りして行うAIエージェント「Weaver」が登場した"
+    }
+  ],
+  "date": "2026-12-12",
+  "digest": [
+    "OpenAIが新モデルGPT-6.3 Astraを発表",
+    "Anthropic CEOがオープンLLM制限法案支持",
+    "Googleが電力網混雑解消AIを公開"
+  ],
+  "generated_at": "2026-12-12T08:48:30.350427Z",
+  "mascot_line": "今日は少し動きがある日ですね。新しいモデルやツールが次々登場していますよ。",
+  "stats": {
+    "candidates": 16,
+    "collected": 24,
+    "llm_calls": 10,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 16,
+    "seconds": 168.6,
+    "selected": 6
+  },
+  "weather": "cloudy"
+}
