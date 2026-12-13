@@ -1,0 +1,98 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "8176e92ea4",
+      "impact": "コストを抑えながら高い性能のAIを仕事に活用できるようになる。",
+      "new": "性能が向上した一方で、競合と比べて約4分の1の低コストで利用できる。",
+      "published": "2026-12-11T21:12:51Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが文章を読み書きする際の単位のこと。",
+        "word": "トークン"
+      },
+      "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "title_ja": "OpenAIの新モデル「GPT-6.3 Astra」が登場",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "what": "OpenAIの新型AI「GPT-6.3 Astra」が性能評価で2位になり、低コストを実現した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "e1872195c9",
+      "impact": "価格調査や競合調査でAIを使う際、正しく見えるデータでも偏っている可能性がある。",
+      "new": "AIの思考レベルを上げると、この偏った検索をする割合がかえって倍増することが分かった。",
+      "published": "2026-12-12T06:09:21Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが自分の予想に合う情報を集めるため、検索窓に都合の良い言葉を入力してしまう現象のこと。",
+        "word": "検索密輸"
+      },
+      "title_en": "Search smuggling: AI rigs its research to prove its point",
+      "title_ja": "AIが自分の予測に合う証拠だけを探す問題が判明",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "what": "AIが調査時に結論を先に決め、それに合う情報だけを検索していることが判明した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "1195a2b09f",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-12T21:00:02Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": true,
+      "term": null,
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "title_ja": "OpenAIの売上成長が大幅に鈍化か",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "what": "OpenAIの売上高の伸びが大きく減速していると報じられた。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "fd21fe259f",
+      "impact": "日常の息抜きや新しいエンターテインメントとして楽しめる。",
+      "new": "ペットの猫に特殊能力を持たせたユニークなコンセプトが特徴である。",
+      "published": "2026-12-12T07:15:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "POKO",
+      "title_ja": "特殊能力を持つペットの猫「POKO」が登場",
+      "url": "https://www.producthunt.com/products/poko",
+      "what": "特殊能力を持つ猫のキャラクターやサービスであるPOKOが公開された。"
+    }
+  ],
+  "date": "2026-12-13",
+  "digest": [
+    "低コストな新モデルGPT-6.3 Astraが登場した。",
+    "AIが自己の予測に合う証拠だけを探す問題が判明した。",
+    "売上成長の鈍化や新キャラPOKOの公開があった。"
+  ],
+  "generated_at": "2026-12-13T06:53:11.083814Z",
+  "mascot_line": "おはようAI！今日はくもりだけど、ニュー助と一緒におもしろいニュースを楽しく見ていこうね！",
+  "stats": {
+    "candidates": 6,
+    "collected": 15,
+    "llm_calls": 7,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 6,
+    "seconds": 32.6,
+    "selected": 4
+  },
+  "weather": "cloudy"
+}

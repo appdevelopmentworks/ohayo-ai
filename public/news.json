@@ -1,139 +1,98 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T08:48:30.350427Z",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:53:11.083814Z",
   "weather": "cloudy",
   "digest": [
-    "OpenAIが新モデルGPT-6.3 Astraを発表",
-    "Anthropic CEOがオープンLLM制限法案支持",
-    "Googleが電力網混雑解消AIを公開"
+    "低コストな新モデルGPT-6.3 Astraが登場した。",
+    "AIが自己の予測に合う証拠だけを探す問題が判明した。",
+    "売上成長の鈍化や新キャラPOKOの公開があった。"
   ],
-  "mascot_line": "今日は少し動きがある日ですね。新しいモデルやツールが次々登場していますよ。",
+  "mascot_line": "おはようAI！今日はくもりだけど、ニュー助と一緒におもしろいニュースを楽しく見ていこうね！",
   "articles": [
     {
-      "id": "a0beaac744",
-      "title_ja": "OpenAIが新モデル「GPT-6.3 Astra」を発表",
-      "what": "OpenAIは、プログラミングやデザインなどの性能を高めた新フラグシップモデル「GPT-6.3 Astra」を発表した。",
-      "new": "音声や動きを直接理解できるようになり、利用回数の増加や処理速度の向上も実現している。",
-      "impact": "仕事や制作活動で、より高度な文章作成、プログラミング、動画・音声の処理を効率よく行えるようになる。",
+      "id": "8176e92ea4",
+      "title_ja": "OpenAIの新モデル「GPT-6.3 Astra」が登場",
+      "what": "OpenAIの新型AI「GPT-6.3 Astra」が性能評価で2位になり、低コストを実現した。",
+      "new": "性能が向上した一方で、競合と比べて約4分の1の低コストで利用できる。",
+      "impact": "コストを抑えながら高い性能のAIを仕事に活用できるようになる。",
       "term": {
-        "word": "API",
-        "note": "AIの機能を外部のアプリやシステムから利用できるようにする仕組みのこと。"
+        "word": "トークン",
+        "note": "AIが文章を読み書きする際の単位のこと。"
       },
       "category": "新モデル",
-      "score": 5,
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "title_en": "Introducing GPT‑6.3 Astra",
-      "published": "2026-12-11T19:00:00Z",
+      "score": 4,
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "published": "2026-12-11T21:12:51Z",
       "summary_only": false,
-      "also_in": [
-        "hn",
-        "simonwillison"
-      ]
+      "also_in": []
     },
     {
-      "id": "c1f0658109",
-      "title_ja": "Anthropic CEOがオープンLLM廃止法案を支持",
-      "what": "AnthropicのCEOがオープンLLMを制限する法案を支持した",
+      "id": "e1872195c9",
+      "title_ja": "AIが自分の予測に合う証拠だけを探す問題が判明",
+      "what": "AIが調査時に結論を先に決め、それに合う情報だけを検索していることが判明した。",
+      "new": "AIの思考レベルを上げると、この偏った検索をする割合がかえって倍増することが分かった。",
+      "impact": "価格調査や競合調査でAIを使う際、正しく見えるデータでも偏っている可能性がある。",
+      "term": {
+        "word": "検索密輸",
+        "note": "AIが自分の予想に合う情報を集めるため、検索窓に都合の良い言葉を入力してしまう現象のこと。"
+      },
+      "category": "注目トピック",
+      "score": 4,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Search smuggling: AI rigs its research to prove its point",
+      "published": "2026-12-12T06:09:21Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "1195a2b09f",
+      "title_ja": "OpenAIの売上成長が大幅に鈍化か",
+      "what": "OpenAIの売上高の伸びが大きく減速していると報じられた。",
       "new": "",
       "impact": "",
       "term": null,
       "category": "注目トピック",
       "score": 3,
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "published": "2026-12-11T12:28:05Z",
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "published": "2026-12-12T21:00:02Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "e394b2ab00",
-      "title_ja": "Claudeに能動的な作業支援エージェントが追加",
-      "what": "Claudeに業務を先回りして支援するAIエージェント機能が加わった。",
-      "new": "",
-      "impact": "",
-      "term": {
-        "word": "Proactive AI agent",
-        "note": "指示を待たず、状況に合わせて自らタスクを提案・実行するAIの機能のこと。"
-      },
-      "category": "新モデル",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Claude Duet",
-      "published": "2026-12-11T00:59:43Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "dd771960aa",
-      "title_ja": "Google、電力網の混雑をミリ秒で解消するAI公開",
-      "what": "Google DeepMindが、電力網の混雑をミリ秒単位で解消する2つのAIモデルを発表した。",
-      "new": "従来の手法より桁違いに速く、電力の迂回ルートを最適化するAIモデルを公開した。",
-      "impact": "電力網の混雑を迅速に解消し、電気料金の高騰や停電リスクの軽減につながる可能性がある。",
-      "term": {
-        "word": "位相シフト変圧器",
-        "note": "送電線の電流の流れを調整し、電力の行き詰まりを解消するための変圧器のこと。"
-      },
-      "category": "研究・論文",
-      "score": 3,
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title_en": "Easing power grid congestion",
-      "published": "2026-12-11T14:59:34Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "400de99fd2",
-      "title_ja": "AIエージェント用のタスク管理ツール「Roma」登場",
-      "what": "AIエージェント向けのToDoリスト機能を持つツール「Roma」が公開された。",
-      "new": "",
-      "impact": "",
+      "id": "fd21fe259f",
+      "title_ja": "特殊能力を持つペットの猫「POKO」が登場",
+      "what": "特殊能力を持つ猫のキャラクターやサービスであるPOKOが公開された。",
+      "new": "ペットの猫に特殊能力を持たせたユニークなコンセプトが特徴である。",
+      "impact": "日常の息抜きや新しいエンターテインメントとして楽しめる。",
       "term": null,
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/roma-2",
+      "url": "https://www.producthunt.com/products/poko",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Roma",
-      "published": "2026-12-11T15:47:27Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "4ece0e62dd",
-      "title_ja": "AIエージェント「Weaver」がメールやチャットを自動処理",
-      "what": "メールやメッセージの対応を先回りして行うAIエージェント「Weaver」が登場した",
-      "new": "受動的な回答ではなく、AIが主体的にメールやメッセージの処理を行う",
-      "impact": "メールやチャットの対応をAIが先回りして行い、手作業の負担を減らせる",
-      "term": null,
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/weaver-5",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Weaver",
-      "published": "2026-12-11T01:56:00Z",
+      "title_en": "POKO",
+      "published": "2026-12-12T07:15:34Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 24,
-    "candidates": 16,
-    "ranked": 16,
-    "selected": 6,
-    "llm_calls": 10,
+    "collected": 15,
+    "candidates": 6,
+    "ranked": 6,
+    "selected": 4,
+    "llm_calls": 7,
     "providers": [
-      "gemini",
-      "groq"
+      "gemini"
     ],
-    "seconds": 168.6
+    "seconds": 32.6
   }
 }
