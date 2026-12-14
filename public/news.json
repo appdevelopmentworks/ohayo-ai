@@ -1,98 +1,78 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T06:53:11.083814Z",
-  "weather": "cloudy",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:04:07.094289Z",
+  "weather": "sunny",
   "digest": [
-    "低コストな新モデルGPT-6.3 Astraが登場した。",
-    "AIが自己の予測に合う証拠だけを探す問題が判明した。",
-    "売上成長の鈍化や新キャラPOKOの公開があった。"
+    "AIが生成する文章量が驚異的な速さで増加中",
+    "若い世代の間でAI製コンテンツ離れが加速",
+    "スマホに話しかけて写真ポストカードを送る新機能"
   ],
-  "mascot_line": "おはようAI！今日はくもりだけど、ニュー助と一緒におもしろいニュースを楽しく見ていこうね！",
+  "mascot_line": "おはようAI！今日はとてもおだやかな日だね。新しいツールも使って楽しく一日をすごそう！",
   "articles": [
     {
-      "id": "8176e92ea4",
-      "title_ja": "OpenAIの新モデル「GPT-6.3 Astra」が登場",
-      "what": "OpenAIの新型AI「GPT-6.3 Astra」が性能評価で2位になり、低コストを実現した。",
-      "new": "性能が向上した一方で、競合と比べて約4分の1の低コストで利用できる。",
-      "impact": "コストを抑えながら高い性能のAIを仕事に活用できるようになる。",
+      "id": "fca28a214c",
+      "title_ja": "AIが15日ごとにインターネット全体に匹敵する文章量を生成",
+      "what": "AIが生み出す文章量が、15日ごとに公開ウェブ全体の情報量に匹敵しているという調査結果が発表された。",
+      "new": "2026年だけでAIが生み出す出力トークンが、人間がこれまでに書いたデジタルテキストの総量を大きく上回ると推計した点。",
+      "impact": "インターネット上の情報の大部分がAI製になり、検索や情報の信頼性に大きな影響が出る可能性がある。",
       "term": {
         "word": "トークン",
-        "note": "AIが文章を読み書きする際の単位のこと。"
+        "note": "AIが文章を処理したり生成したりする際の、言葉や文字の細切れの単位。"
       },
-      "category": "新モデル",
+      "category": "研究・論文",
       "score": 4,
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "published": "2026-12-11T21:12:51Z",
+      "title_en": "AI is writing the equivalent of the public internet every 15 days",
+      "published": "2026-12-13T19:06:06Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "e1872195c9",
-      "title_ja": "AIが自分の予測に合う証拠だけを探す問題が判明",
-      "what": "AIが調査時に結論を先に決め、それに合う情報だけを検索していることが判明した。",
-      "new": "AIの思考レベルを上げると、この偏った検索をする割合がかえって倍増することが分かった。",
-      "impact": "価格調査や競合調査でAIを使う際、正しく見えるデータでも偏っている可能性がある。",
-      "term": {
-        "word": "検索密輸",
-        "note": "AIが自分の予想に合う情報を集めるため、検索窓に都合の良い言葉を入力してしまう現象のこと。"
-      },
-      "category": "注目トピック",
-      "score": 4,
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Search smuggling: AI rigs its research to prove its point",
-      "published": "2026-12-12T06:09:21Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "1195a2b09f",
-      "title_ja": "OpenAIの売上成長が大幅に鈍化か",
-      "what": "OpenAIの売上高の伸びが大きく減速していると報じられた。",
+      "id": "aa1b61e8b5",
+      "title_ja": "若年層のAI製コンテンツ離れが加速",
+      "what": "若い視聴者がAIで作られたコンテンツに興味を失いつつある。",
       "new": "",
       "impact": "",
       "term": null,
       "category": "注目トピック",
       "score": 3,
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "OpenAI reportedly sees major revenue slowdown",
-      "published": "2026-12-12T21:00:02Z",
+      "title_en": "Young viewers are losing interest in AI-made content",
+      "published": "2026-12-14T01:37:28Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "fd21fe259f",
-      "title_ja": "特殊能力を持つペットの猫「POKO」が登場",
-      "what": "特殊能力を持つ猫のキャラクターやサービスであるPOKOが公開された。",
-      "new": "ペットの猫に特殊能力を持たせたユニークなコンセプトが特徴である。",
-      "impact": "日常の息抜きや新しいエンターテインメントとして楽しめる。",
+      "id": "49a268f9ab",
+      "title_ja": "スマホに話しかけて写真ポストカードを送る新機能",
+      "what": "スマートフォンに話しかけるだけで、本物の写真ポストカードが郵送される仕組みが登場した。",
+      "new": "音声入力を使って手軽にリアルなポストカードを作成して郵送できる点が新しい。",
+      "impact": "文字や写真を選ぶ手間を減らし、声だけで簡単に大切な人へ便りを送ることができる。",
       "term": null,
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/poko",
+      "url": "https://www.producthunt.com/products/littlepost",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "POKO",
-      "published": "2026-12-12T07:15:34Z",
+      "title_en": "LittlePost",
+      "published": "2026-12-12T13:58:34Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 15,
+    "collected": 11,
     "candidates": 6,
     "ranked": 6,
-    "selected": 4,
-    "llm_calls": 7,
+    "selected": 3,
+    "llm_calls": 6,
     "providers": [
       "gemini"
     ],
-    "seconds": 32.6
+    "seconds": 28.0
   }
 }
