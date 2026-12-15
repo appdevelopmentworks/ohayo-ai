@@ -1,78 +1,178 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T07:04:07.094289Z",
-  "weather": "sunny",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T13:20:24.800353Z",
+  "weather": "cloudy",
   "digest": [
-    "AIが生成する文章量が驚異的な速さで増加中",
-    "若い世代の間でAI製コンテンツ離れが加速",
-    "スマホに話しかけて写真ポストカードを送る新機能"
+    "AIエージェントがタスク代行で進化",
+    "動画生成AIが高速精密に刷新",
+    "ローカルAIでPC内動作が実現"
   ],
-  "mascot_line": "おはようAI！今日はとてもおだやかな日だね。新しいツールも使って楽しく一日をすごそう！",
+  "mascot_line": "今日もAIが動き出しました。ニュー助がやさしくご案内しますね。",
   "articles": [
     {
-      "id": "fca28a214c",
-      "title_ja": "AIが15日ごとにインターネット全体に匹敵する文章量を生成",
-      "what": "AIが生み出す文章量が、15日ごとに公開ウェブ全体の情報量に匹敵しているという調査結果が発表された。",
-      "new": "2026年だけでAIが生み出す出力トークンが、人間がこれまでに書いたデジタルテキストの総量を大きく上回ると推計した点。",
-      "impact": "インターネット上の情報の大部分がAI製になり、検索や情報の信頼性に大きな影響が出る可能性がある。",
+      "id": "7887a50cfe",
+      "title_ja": "Google、Geminiにタスク自動実行のエージェント機能を追加",
+      "what": "GoogleがGeminiに、バックグラウンドでタスクを自動処理するエージェント機能を無料公開した",
+      "new": "複数のタスクを1つの会話で管理し、バックグラウンドで自動処理するエージェント機能",
+      "impact": "メールや予定の整理をAIに任せ、重要な連絡を逃さず効率的に業務を進められる",
       "term": {
-        "word": "トークン",
-        "note": "AIが文章を処理したり生成したりする際の、言葉や文字の細切れの単位。"
+        "word": "エージェント",
+        "note": "ユーザーの指示に基づき、複数のアプリやウェブサイトを横断してタスクを自動で実行するAI機能"
       },
-      "category": "研究・論文",
+      "category": "新モデル",
       "score": 4,
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "url": "https://gemini.google/overview/agent/",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "AI is writing the equivalent of the public internet every 15 days",
-      "published": "2026-12-13T19:06:06Z",
+      "title_en": "Gemini Agent",
+      "published": "2026-12-14T17:12:31Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "aa1b61e8b5",
-      "title_ja": "若年層のAI製コンテンツ離れが加速",
-      "what": "若い視聴者がAIで作られたコンテンツに興味を失いつつある。",
+      "id": "250fe17bbc",
+      "title_ja": "OpenAI、PC操作を10倍速で代行するSkydive公開",
+      "what": "OpenAIが、音声や文字指示でPC操作を高速に代行する新機能Skydiveを公開した",
+      "new": "既存の機能比10倍以上の速度で、音声や文字指示をリアルタイムに画面操作へ変換する",
+      "impact": "マウスやキーボードの操作をAIが高速代行し、複雑な作業の効率が大幅に向上する",
+      "term": {
+        "word": "computer use",
+        "note": "AIがスクリーンショットや動画を見て、クリックや入力などPCの操作を自動で行う機能のこと"
+      },
+      "category": "新モデル",
+      "score": 4,
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "title_en": "Meet Skydive",
+      "published": "2026-12-14T18:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "ee9a46c1cd",
+      "title_ja": "OpenAI新モデルが動画や3D作成で高性能",
+      "what": "OpenAIの新モデルGPT-6.3 Astraが、動画や3Dモデリングで優れた性能を発揮している。",
+      "new": "画像生成とプログラミングを組み合わせ、複雑な動画や3Dモデルを自動で作成する能力が備わった。",
+      "impact": "動画や3Dモデルの作成が、専門的な編集ソフトを使わずにAIに指示するだけで可能になる。",
+      "term": {
+        "word": "Ultraモード",
+        "note": "OpenAIが提供するAIモデルの高性能版。より複雑なタスクや長時間の処理に対応するために設計されている。"
+      },
+      "category": "新モデル",
+      "score": 4,
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "published": "2026-12-15T00:41:50Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "cf9e7f8b7e",
+      "title_ja": "DeepSeekがPCを自動操作できるAI機能強化",
+      "what": "DeepSeekがPCを自動操作してタスクをこなすAIモデルの最新バージョンを公開した",
+      "new": "AIが画面を見てマウスやキーボードを操作し、複雑な作業を自動で完了できる機能を強化した",
+      "impact": "",
+      "term": null,
+      "category": "新モデル",
+      "score": 3,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "DeepSeek-v4.1-Flash-1214",
+      "published": "2026-12-14T12:40:17Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "763f7b94f1",
+      "title_ja": "OpenAI、AI時代における人間の理解力維持を重視",
+      "what": "OpenAIが、AIの能力向上に伴い人間の理解力や判断力を維持することが重要であるという方針を公開した。",
+      "new": "AIの能力向上に伴い、人間の理解力や判断力を維持することが重要であるという方針を明確にした。",
+      "impact": "AIに判断を委ねることで人間の思考力が低下するリスクを認識し、適切な監督の必要性を考えるきっかけになる。",
+      "term": {
+        "word": "超知能",
+        "note": "AIが人間の理解を超えて賢くなる状態を指す。この記事では、その時代でも人間がAIを制御し続けられるよう理解力を保つことが重要とされている。"
+      },
+      "category": "研究・論文",
+      "score": 3,
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "title_en": "Preserving human understanding in the age of superintelligence",
+      "published": "2026-12-14T12:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "258e75fc39",
+      "title_ja": "Nuv1が独自の性格を持つポケットAIとして登場",
+      "what": "Nuv1が独自の性格を持つDIYポケットAIコンパニオンとして紹介された",
       "new": "",
       "impact": "",
       "term": null,
-      "category": "注目トピック",
+      "category": "便利なツール",
       "score": 3,
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Young viewers are losing interest in AI-made content",
-      "published": "2026-12-14T01:37:28Z",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Nuv1",
+      "published": "2026-12-15T07:53:37Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "49a268f9ab",
-      "title_ja": "スマホに話しかけて写真ポストカードを送る新機能",
-      "what": "スマートフォンに話しかけるだけで、本物の写真ポストカードが郵送される仕組みが登場した。",
-      "new": "音声入力を使って手軽にリアルなポストカードを作成して郵送できる点が新しい。",
-      "impact": "文字や写真を選ぶ手間を減らし、声だけで簡単に大切な人へ便りを送ることができる。",
-      "term": null,
+      "id": "16edeebbdd",
+      "title_ja": "自分のPC内で動くローカルAIエージェント「Enio」",
+      "what": "自分のPC内で動作し、作業を代行するAIエージェント「Enio」が登場した。",
+      "new": "インターネット接続を前提とせず、自分のPC内でAIが動作する点が新しい。",
+      "impact": "自分のPCでAIに作業を任せられるため、データの外部送信を避けたい場合に安心感が増す。",
+      "term": {
+        "word": "ローカルAI",
+        "note": "インターネットを介さず、自分のPC内でAIが動作し、データを外部に送信しない仕組みのこと。"
+      },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/littlepost",
+      "url": "https://www.producthunt.com/products/enio",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "LittlePost",
-      "published": "2026-12-12T13:58:34Z",
+      "title_en": "Enio",
+      "published": "2026-12-14T02:34:25Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "62ea8e89ca",
+      "title_ja": "PixVerse V7、高速精密な動画生成AIとして登場",
+      "what": "PixVerse V7という、高速で精密な動画制作向けのAIモデルが公開された",
+      "new": "高速かつ精密な動画制作を可能にするフラッグシップモデルとして登場",
+      "impact": "動画制作のスピードと精度が向上し、業務効率化につながる可能性がある",
+      "term": {
+        "word": "AI video model",
+        "note": "AIが動画を作るための、特定のバージョンや技術の呼び名"
+      },
+      "category": "新モデル",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/pixverse",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "PixVerse V7",
+      "published": "2026-12-13T13:59:23Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 11,
-    "candidates": 6,
-    "ranked": 6,
-    "selected": 3,
-    "llm_calls": 6,
+    "collected": 26,
+    "candidates": 23,
+    "ranked": 23,
+    "selected": 8,
+    "llm_calls": 13,
     "providers": [
-      "gemini"
+      "groq"
     ],
-    "seconds": 28.0
+    "seconds": 309.0
   }
 }
