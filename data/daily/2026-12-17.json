@@ -1,0 +1,105 @@
+{
+  "articles": [
+    {
+      "also_in": [
+        "deepmind",
+        "hn"
+      ],
+      "category": "新モデル",
+      "id": "6d1aade10c",
+      "impact": "企業のセキュリティ対策が強化され、サイバー攻撃への対応や脆弱性の修正がより迅速になる。",
+      "new": "複雑なシステムの脆弱性発見や自動修正において、従来のモデルを大きく上回る性能を発揮する点。",
+      "published": "2026-12-16T16:00:00Z",
+      "score": 4,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "コンピュータのシステムやソフトウェアにおける、セキュリティ上の弱点や欠陥のこと。",
+        "word": "脆弱性"
+      },
+      "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+      "title_ja": "グーグルがサイバー防御特化のAI「Gemini Titanium」を発表",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "what": "グーグルがサイバー防衛に特化した最先端のAIモデル「Gemini Titanium」を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "057414f2b5",
+      "impact": "音声AIとの会話がより自然になり、作業中のリアルタイムな相談や指示出しがしやすくなる",
+      "new": "話しながら同時に映像も見られる、初のフルデュプレックス型音声AIモデル",
+      "published": "2026-12-16T20:03:38Z",
+      "score": 4,
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "summary_only": false,
+      "term": {
+        "note": "AIが話す間もユーザーの音声を聞き続け、割り込みや同時進行の対話ができる技術",
+        "word": "フルデュプレックス"
+      },
+      "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "title_ja": "Google、映像を見ながら話せる新AIモデル公開",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "what": ""
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "9416cef383",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-16T15:54:59Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "title_ja": "Google、FTC和解で10億ドル支払いと学校向けAI選択制",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "what": "GoogleがFTCとの和解で10億ドルを支払う"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "ec96568345",
+      "impact": "画像診断のAI活用は限定的で、医師の判断が引き続き不可欠だと確認できる",
+      "new": "狭いチェックリストでは高評価でも、実際のCTレポート作成では重大な誤りが頻発する",
+      "published": "2026-12-16T11:02:32Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが画像から読み取った所見を、臨床的に意味のある報告書としてまとめる能力のこと",
+        "word": "画像レポート作成"
+      },
+      "title_en": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "title_ja": "AIはCTレポート作成で8割以上重大な誤り",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "what": "8つのAIモデルを比較した結果、実際のCTレポート作成では81〜93%に重大な誤りがあった"
+    }
+  ],
+  "date": "2026-12-17",
+  "digest": [
+    "グーグルがサイバー防御特化のAIを発表した。",
+    "映像を見ながら話せる新AIモデルが公開された。",
+    "FTC和解とCTレポート作成の誤りが話題だ。"
+  ],
+  "generated_at": "2026-12-16T23:27:20.023077Z",
+  "mascot_line": "こんにちは、ニュー助だよ！今日も一緒にたくさんのAIニュースをチェックしていこうね！",
+  "stats": {
+    "candidates": 13,
+    "collected": 37,
+    "llm_calls": 11,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 13,
+    "seconds": 145.1,
+    "selected": 4
+  },
+  "weather": "cloudy"
+}
