@@ -1,178 +1,289 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:20:24.800353Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:05:50.688059Z",
   "weather": "cloudy",
   "digest": [
-    "AIエージェントがタスク代行で進化",
-    "動画生成AIが高速精密に刷新",
-    "ローカルAIでPC内動作が実現"
+    "グーグルが音楽生成や動画制作の新機能を発表",
+    "企業のAI活用拡大の一方で利用制限や格差が課題",
+    "科学研究や医療など幅広い分野でAIの成果が続々と登場"
   ],
-  "mascot_line": "今日もAIが動き出しました。ニュー助がやさしくご案内しますね。",
+  "mascot_line": "おはよう！今日の天気はくもりだけど、新しい音楽や動画のAIニュースで気分を上げていこうね！",
   "articles": [
     {
-      "id": "7887a50cfe",
-      "title_ja": "Google、Geminiにタスク自動実行のエージェント機能を追加",
-      "what": "GoogleがGeminiに、バックグラウンドでタスクを自動処理するエージェント機能を無料公開した",
-      "new": "複数のタスクを1つの会話で管理し、バックグラウンドで自動処理するエージェント機能",
-      "impact": "メールや予定の整理をAIに任せ、重要な連絡を逃さず効率的に業務を進められる",
+      "id": "ae32fbd774",
+      "title_ja": "Googleが音楽制作AI「Lyria 4」を発表",
+      "what": "Googleが、楽曲の構成を計画して共同制作ができる新しい音楽生成AI「Lyria 4」を発表した。",
+      "new": "曲全体を一度に作るのではなく、全体の構成を計画し、特定の部分や楽器だけを修正できるようになった。",
+      "impact": "自分の鼻歌や録音をもとに、楽器の変更やジャンルの変換などを会話形式で簡単に行えるようになる。",
       "term": {
-        "word": "エージェント",
-        "note": "ユーザーの指示に基づき、複数のアプリやウェブサイトを横断してタスクを自動で実行するAI機能"
+        "word": "ステム",
+        "note": "ボーカルやドラムなど、楽曲を構成する楽器ごとの音の素材のこと。"
       },
       "category": "新モデル",
       "score": 4,
-      "url": "https://gemini.google/overview/agent/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Gemini Agent",
-      "published": "2026-12-14T17:12:31Z",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title_en": "Lyria 4: Evolving music generation into co-production",
+      "published": "2026-12-15T18:01:30Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "250fe17bbc",
-      "title_ja": "OpenAI、PC操作を10倍速で代行するSkydive公開",
-      "what": "OpenAIが、音声や文字指示でPC操作を高速に代行する新機能Skydiveを公開した",
-      "new": "既存の機能比10倍以上の速度で、音声や文字指示をリアルタイムに画面操作へ変換する",
-      "impact": "マウスやキーボードの操作をAIが高速代行し、複雑な作業の効率が大幅に向上する",
+      "id": "1c15f5b532",
+      "title_ja": "Googleの音楽生成AI「Google Lyria 4」",
+      "what": "Googleが音楽の作成や編集、リミックスができる「Google Lyria 4」を発表した。",
+      "new": "個別の音源や曲の構成を指定して、音楽を作ったり作り直したりできる。",
+      "impact": "音楽制作の知識がなくても、自分の好みに合わせた曲を簡単に作れるようになる。",
       "term": {
-        "word": "computer use",
-        "note": "AIがスクリーンショットや動画を見て、クリックや入力などPCの操作を自動で行う機能のこと"
+        "word": "ステム (stems)",
+        "note": "ボーカルや楽器など、音楽のパートごとに分かれた音声データの単位のこと。"
       },
-      "category": "新モデル",
+      "category": "便利なツール",
       "score": 4,
-      "url": "https://openai.com/index/meet-skydive",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Google Lyria 4",
+      "published": "2026-12-15T18:02:16Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "9f04a7b7eb",
+      "title_ja": "AIの利用制限が厳しくなりコストが負担に",
+      "what": "AIサービスの利用制限が変わり、仕事で手放せなくなったあとに制限や追加費用が負担になっている。",
+      "new": "複数のAI企業が利用制限の仕組みを変更し、高度な機能や異なる作業で利用枠が共有されるようになったこと。",
+      "impact": "仕事でAIに頼るほど利用枠を早く消費し、作業が止まったり追加の費用負担が発生したりする。",
+      "term": {
+        "word": "利用制限",
+        "note": "一定期間内にAIを使える量や回数の上限のこと。最近は複雑な作業をすると枠を早く使い切る仕組みに変わっている。"
+      },
+      "category": "注目トピック",
+      "score": 4,
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "AI was cheap until we couldn't work without it",
+      "published": "2026-12-15T21:57:34Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "116f61e384",
+      "title_ja": "Google Flowが動画制作を支援する新機能を発表",
+      "what": "Google Flowが動画制作を計画から編集まで一貫して支援する機能を発表した。",
+      "new": "最長60秒の複数カットの動画制作や、音声の追加、修正をチャットで簡単に行える。",
+      "impact": "商品紹介やキャンペーンの動画制作を、アイデア出しから仕上げまでスムーズに行えるようになる。",
+      "term": {
+        "word": "Lyria",
+        "note": "Googleが開発した音楽や音声を生成する技術のこと。"
+      },
+      "category": "画像・動画",
+      "score": 4,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "title_en": "A more helpful creative agent in Google Flow",
+      "published": "2026-12-15T18:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "6276ecf027",
+      "title_ja": "企業のAI活用が急拡大する一方、先進企業との格差が開く",
+      "what": "企業のAI利用が急速に拡大する中で、先進企業と一般企業の間で活用の格差が広がっている。",
+      "new": "AIに自律的な作業を任せる「AIエージェント」の利用が、製造業や金融など幅広い業界に急速に広がったこと。",
+      "impact": "今後はAIエージェントを業務に組み込むことで、業務効率化や働き方の見直しが進むようになる。",
+      "term": {
+        "word": "AIエージェント",
+        "note": "指示されたことだけでなく、自分で考えて自律的に仕事を進めてくれるAIのこと。"
+      },
+      "category": "注目トピック",
+      "score": 4,
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "openai",
       "source_name": "OpenAI News",
-      "title_en": "Meet Skydive",
-      "published": "2026-12-14T18:00:00Z",
+      "title_en": "AI use is accelerating. So is the gap between companies.",
+      "published": "2026-12-15T06:00:00Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "ee9a46c1cd",
-      "title_ja": "OpenAI新モデルが動画や3D作成で高性能",
-      "what": "OpenAIの新モデルGPT-6.3 Astraが、動画や3Dモデリングで優れた性能を発揮している。",
-      "new": "画像生成とプログラミングを組み合わせ、複雑な動画や3Dモデルを自動で作成する能力が備わった。",
-      "impact": "動画や3Dモデルの作成が、専門的な編集ソフトを使わずにAIに指示するだけで可能になる。",
+      "id": "1c1029e3ac",
+      "title_ja": "ブラウザで画像・動画を作れるDiffusers.js公開",
+      "what": "サーバーを使わずブラウザ上で画像や動画、音楽を生成できるJavaScriptライブラリが公開された。",
+      "new": "特別な変換をせず公開されたモデルをそのまま読み込み、パソコンの性能を使ってブラウザで動かせる。",
+      "impact": "サーバー代をかけずにAI生成機能をWebサイトやアプリへ手軽に組み込めるようになる。",
       "term": {
-        "word": "Ultraモード",
-        "note": "OpenAIが提供するAIモデルの高性能版。より複雑なタスクや長時間の処理に対応するために設計されている。"
+        "word": "WebGPU",
+        "note": "パソコンのグラフィック性能をブラウザから最大限に引き出し、AIなどの重い処理を高速に動かすための技術。"
+      },
+      "category": "便利なツール",
+      "score": 4,
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "hf_blog",
+      "source_name": "Hugging Face Blog",
+      "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "published": "2026-12-15T00:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "547eb3e54a",
+      "title_ja": "Google、判断特化AI「Gemini Decision 2」公開",
+      "what": "Googleが、画像や音声から確率スコアを即座に返す判断AIを公開した",
+      "new": "テキスト生成ではなく、確率スコアを即座に返す判断特化型AI",
+      "impact": "画像や音声の判定が高速化し、業務の自動化コストが下がる",
+      "term": {
+        "word": "Decision Model",
+        "note": "文章を1語ずつ生成するのではなく、選択肢の正しさの確率を即座に返すAIモデルのこと"
       },
       "category": "新モデル",
-      "score": 4,
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "published": "2026-12-15T00:41:50Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "cf9e7f8b7e",
-      "title_ja": "DeepSeekがPCを自動操作できるAI機能強化",
-      "what": "DeepSeekがPCを自動操作してタスクをこなすAIモデルの最新バージョンを公開した",
-      "new": "AIが画面を見てマウスやキーボードを操作し、複雑な作業を自動で完了できる機能を強化した",
-      "impact": "",
-      "term": null,
-      "category": "新モデル",
       "score": 3,
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "DeepSeek-v4.1-Flash-1214",
-      "published": "2026-12-14T12:40:17Z",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title_en": "Gemini Decision 2: A frontier decision model",
+      "published": "2026-12-15T09:55:26Z",
+      "summary_only": false,
+      "also_in": [
+        "hn"
+      ]
+    },
+    {
+      "id": "aaba4e5903",
+      "title_ja": "Googleが6,000万件のAI利用データから分かった3つの傾向を発表",
+      "what": "GoogleがAIの利用状況を分析した調査レポートを発表した。",
+      "new": "世界151カ国から6,000万件のデータを用いて、若者層の普及や仕事での活用実態を明らかにした。",
+      "impact": "世界的なAIの広がり方や、多様な仕事や生活での活用方法の傾向を知ることができる。",
+      "term": {
+        "word": "マルチモーダル",
+        "note": "文字だけでなく、画像や音声など複数の種類のデータを同時に理解して処理できる機能のこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "title_en": "3 things we learned from 60 million AI interactions",
+      "published": "2026-12-15T14:00:00Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "763f7b94f1",
-      "title_ja": "OpenAI、AI時代における人間の理解力維持を重視",
-      "what": "OpenAIが、AIの能力向上に伴い人間の理解力や判断力を維持することが重要であるという方針を公開した。",
-      "new": "AIの能力向上に伴い、人間の理解力や判断力を維持することが重要であるという方針を明確にした。",
-      "impact": "AIに判断を委ねることで人間の思考力が低下するリスクを認識し、適切な監督の必要性を考えるきっかけになる。",
+      "id": "4a027f04ee",
+      "title_ja": "GoogleのAIが科学研究を加速、量子物理やタンパク質解析で成果",
+      "what": "Gemini 4を活用したAIエージェントが、量子物理学やタンパク質構造予測などの科学研究を加速させている。",
+      "new": "AIエージェントが自律的に仮説検証やシミュレーションを行い、量子物理の難問解決やタンパク質予測の精度向上を実現した。",
+      "impact": "最先端の科学技術や医薬品開発のスピードが飛躍的に早まり、新しい素材や治療法の発見につながる。",
       "term": {
-        "word": "超知能",
-        "note": "AIが人間の理解を超えて賢くなる状態を指す。この記事では、その時代でも人間がAIを制御し続けられるよう理解力を保つことが重要とされている。"
+        "word": "AIエージェント",
+        "note": "人間の指示を受けて自動で考え、道具を使いながら作業を進めてくれるAIの仕組みのこと。"
       },
       "category": "研究・論文",
       "score": 3,
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "title_en": "Preserving human understanding in the age of superintelligence",
-      "published": "2026-12-14T12:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "title_en": "How Gemini 4 is helping scientists accelerate their research",
+      "published": "2026-12-15T17:30:00Z",
+      "summary_only": false,
+      "also_in": [
+        "deepmind"
+      ]
+    },
+    {
+      "id": "d2e5e381a1",
+      "title_ja": "科学者によるAIの利用実態に関する調査結果を公開",
+      "what": "GoogleやMITなどの研究チームが科学者によるAIの利用実態に関する調査結果を発表した。",
+      "new": "約100万件以上のGeminiの利用データや科学者への調査を基に、実際の活用法や時間の節約効果を明らかにした。",
+      "impact": "研究の効率化が進む一方で、実験や検証の重要性が高まるなど科学研究の進め方が変化していく。",
+      "term": {
+        "word": "Gemini",
+        "note": "Googleが開発した対話型のAIアシスタントなどの総称です。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "title_en": "How scientists really use AI, according to new data",
+      "published": "2026-12-15T15:00:00Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "258e75fc39",
-      "title_ja": "Nuv1が独自の性格を持つポケットAIとして登場",
-      "what": "Nuv1が独自の性格を持つDIYポケットAIコンパニオンとして紹介された",
-      "new": "",
-      "impact": "",
-      "term": null,
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/nuv1",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Nuv1",
-      "published": "2026-12-15T07:53:37Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "16edeebbdd",
-      "title_ja": "自分のPC内で動くローカルAIエージェント「Enio」",
-      "what": "自分のPC内で動作し、作業を代行するAIエージェント「Enio」が登場した。",
-      "new": "インターネット接続を前提とせず、自分のPC内でAIが動作する点が新しい。",
-      "impact": "自分のPCでAIに作業を任せられるため、データの外部送信を避けたい場合に安心感が増す。",
+      "id": "a914997cff",
+      "title_ja": "超軽量な音声合成モデル「Phonon」の小型版3種が公開",
+      "what": "サーバー不要で動作する音声合成モデル「Phonon」のさらに小さな英語モデル3種が無償公開された。",
+      "new": "従来モデルより5倍以上小さくなり、小型機器やブラウザでもスムーズに音声生成ができるようになった。",
+      "impact": "スマホやマイコンなどの小さな機器でも、高品質な音声合成機能を簡単かつ手軽に組み込めるようになる。",
       "term": {
-        "word": "ローカルAI",
-        "note": "インターネットを介さず、自分のPC内でAIが動作し、データを外部に送信しない仕組みのこと。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/enio",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Enio",
-      "published": "2026-12-14T02:34:25Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "62ea8e89ca",
-      "title_ja": "PixVerse V7、高速精密な動画生成AIとして登場",
-      "what": "PixVerse V7という、高速で精密な動画制作向けのAIモデルが公開された",
-      "new": "高速かつ精密な動画制作を可能にするフラッグシップモデルとして登場",
-      "impact": "動画制作のスピードと精度が向上し、業務効率化につながる可能性がある",
-      "term": {
-        "word": "AI video model",
-        "note": "AIが動画を作るための、特定のバージョンや技術の呼び名"
+        "word": "音声合成",
+        "note": "テキスト（文字）のデータを読み込ませることで、自動的に人工的な音声を作り出す技術のこと。"
       },
       "category": "新モデル",
       "score": 3,
-      "url": "https://www.producthunt.com/products/pixverse",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "hf_blog",
+      "source_name": "Hugging Face Blog",
+      "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "published": "2026-12-15T00:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "92d7c4c539",
+      "title_ja": "会議にボットを呼ばずに議事録を作成できるツール",
+      "what": "会議にボットを招待することなく議事録を作成できるツールが登場した。",
+      "new": "会議へのボット参加が不要な仕組みになっている点。",
+      "impact": "オンライン会議に記録用のボットを入れる手間や違和感がなくなる。",
+      "term": {
+        "word": "ボット",
+        "note": "ここでは自動で会議に参加して記録をとるプログラムのこと。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/willow-voice",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "PixVerse V7",
-      "published": "2026-12-13T13:59:23Z",
+      "title_en": "Willow Notetaker",
+      "published": "2026-12-16T03:12:05Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "a6312c9d0c",
+      "title_ja": "専門家監修の13分AI理学療法サービス",
+      "what": "専門の理学療法士が監修した13分のAI理学療法サービスが登場した。",
+      "new": "AIを活用して自宅にいながら短時間で理学療法のサポートが受けられる。",
+      "impact": "自宅で手軽に体のケアやリハビリができるようになり、通院の負担が減る。",
+      "term": {
+        "word": "理学療法",
+        "note": "運動やマッサージなどを通して、体の機能回復を目指す治療法のこと。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/loosn",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Loosn",
+      "published": "2026-12-14T15:34:57Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 26,
-    "candidates": 23,
-    "ranked": 23,
-    "selected": 8,
-    "llm_calls": 13,
+    "collected": 42,
+    "candidates": 27,
+    "ranked": 27,
+    "selected": 13,
+    "llm_calls": 22,
     "providers": [
-      "groq"
+      "groq",
+      "gemini"
     ],
-    "seconds": 309.0
+    "seconds": 205.4
   }
 }
