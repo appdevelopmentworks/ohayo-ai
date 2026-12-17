@@ -1,105 +1,218 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-16T23:27:20.023077Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-17T21:18:10.119571Z",
   "weather": "cloudy",
   "digest": [
-    "グーグルがサイバー防御特化のAIを発表した。",
-    "映像を見ながら話せる新AIモデルが公開された。",
-    "FTC和解とCTレポート作成の誤りが話題だ。"
+    "グーグルファイナンスのアイオーエス版アプリが登場した。",
+    "九十秒の動画を作れるピックスバースオムニが発表された。",
+    "オープンエーアイが選挙の対策報告書を公開した。"
   ],
-  "mascot_line": "こんにちは、ニュー助だよ！今日も一緒にたくさんのAIニュースをチェックしていこうね！",
+  "mascot_line": "今日はくもり空だけど、新しいツールがたくさん登場してワクワクするね！一緒にチェックしよう！",
   "articles": [
     {
-      "id": "6d1aade10c",
-      "title_ja": "グーグルがサイバー防御特化のAI「Gemini Titanium」を発表",
-      "what": "グーグルがサイバー防衛に特化した最先端のAIモデル「Gemini Titanium」を発表した。",
-      "new": "複雑なシステムの脆弱性発見や自動修正において、従来のモデルを大きく上回る性能を発揮する点。",
-      "impact": "企業のセキュリティ対策が強化され、サイバー攻撃への対応や脆弱性の修正がより迅速になる。",
+      "id": "5004236b28",
+      "title_ja": "GoogleファイナンスのiOS版アプリが世界中で登場",
+      "what": "Googleファイナンスの新しいiOS版アプリが世界で公開された。",
+      "new": "AIによる即座の解説機能や、自動で同期する資産管理機能がスマホで使えるようになった。",
+      "impact": "株価のチェックや資産の管理、AIへの金融に関する質問がスマホで手軽に行えるようになる。",
       "term": {
-        "word": "脆弱性",
-        "note": "コンピュータのシステムやソフトウェアにおける、セキュリティ上の弱点や欠陥のこと。"
+        "word": "iOS",
+        "note": "iPhoneやiPadなどのApple製品で使われている基本ソフトのことです。"
       },
-      "category": "新モデル",
+      "category": "便利なツール",
       "score": 4,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "source": "google_ai",
       "source_name": "Google AI (The Keyword)",
-      "title_en": "Advancing frontier cyber defense with Gemini Titanium",
-      "published": "2026-12-16T16:00:00Z",
-      "summary_only": false,
-      "also_in": [
-        "deepmind",
-        "hn"
-      ]
-    },
-    {
-      "id": "057414f2b5",
-      "title_ja": "Google、映像を見ながら話せる新AIモデル公開",
-      "what": "",
-      "new": "話しながら同時に映像も見られる、初のフルデュプレックス型音声AIモデル",
-      "impact": "音声AIとの会話がより自然になり、作業中のリアルタイムな相談や指示出しがしやすくなる",
-      "term": {
-        "word": "フルデュプレックス",
-        "note": "AIが話す間もユーザーの音声を聞き続け、割り込みや同時進行の対話ができる技術"
-      },
-      "category": "新モデル",
-      "score": 4,
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "published": "2026-12-16T20:03:38Z",
+      "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "published": "2026-12-17T17:00:00Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "9416cef383",
-      "title_ja": "Google、FTC和解で10億ドル支払いと学校向けAI選択制",
-      "what": "GoogleがFTCとの和解で10億ドルを支払う",
-      "new": "",
-      "impact": "",
-      "term": null,
+      "id": "f9a290abdd",
+      "title_ja": "90秒の動画を2K画質で作れるPixVerse-Omniが登場",
+      "what": "世界初となる90秒間の2K動画をネイティブ生成できる動画モデルPixVerse-Omniが発表された。",
+      "new": "テキストや画像などの複数データを組み合わせて、最大90秒で2K画質の動画や音声を作成できる。",
+      "impact": "映画や商業用の動画作成において、人物の一貫性を保った長尺動画の制作コストを大幅に下げられる。",
+      "term": {
+        "word": "PixVerse-Omni",
+        "note": "テキストや画像などの複数のデータを組み合わせて、高画質な動画や音声を作り出せる新しいAIモデル。"
+      },
+      "category": "研究・論文",
+      "score": 4,
+      "url": "https://arxiv.org/abs/2612.25958",
+      "source": "hf_papers",
+      "source_name": "HF Daily Papers",
+      "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "published": "2026-12-17T00:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "7379159793",
+      "title_ja": "OpenAIが選挙におけるAI活用と対策の報告書を公開",
+      "what": "OpenAIが、国内外の選挙で有権者を支援し不正利用を防いだ取り組みの報告書を発表した。",
+      "new": "正確な投票情報の提供やリアルタイムの開票速報の連携などを行った点が新しい。",
+      "impact": "選挙に関する正確な情報をChatGPTで安全に得られるようになる。",
+      "term": {
+        "word": "フロンティアモデル",
+        "note": "最先端の技術を使って作られた、性能が非常に高いAIモデルのこと。"
+      },
       "category": "注目トピック",
       "score": 3,
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "published": "2026-12-16T15:54:59Z",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "title_en": "Global post-election report",
+      "published": "2026-12-17T17:00:00Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "7d94cb7630",
+      "title_ja": "人間らしい声の無料オープンソース音声モデル",
+      "what": "人間のように自然な声で話す無料の音声モデルが公開された。",
+      "new": "非常に人間らしい音声を出力できる点と、自由に使える点が新しい。",
+      "impact": "動画のナレーションや音声対話サービスの作成が手軽にできるようになる。",
+      "term": {
+        "word": "オープンソース",
+        "note": "誰でも自由に中身を見て、改良や利用ができる仕組みのこと。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/caramel-2-3",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Caramel-2",
+      "published": "2026-12-16T17:50:12Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "ec96568345",
-      "title_ja": "AIはCTレポート作成で8割以上重大な誤り",
-      "what": "8つのAIモデルを比較した結果、実際のCTレポート作成では81〜93%に重大な誤りがあった",
-      "new": "狭いチェックリストでは高評価でも、実際のCTレポート作成では重大な誤りが頻発する",
-      "impact": "画像診断のAI活用は限定的で、医師の判断が引き続き不可欠だと確認できる",
+      "id": "10e51d3e3c",
+      "title_ja": "文章でデザインを変えられるメールソフト",
+      "what": "文章を入力するだけで見た目を変更できる新しいメールソフトが登場した。",
+      "new": "ひとつの文章でメールクライアントの見た目や形を自由にカスタマイズできる点。",
+      "impact": "好みの見た目に素早く調整でき、毎日のメールチェックが少し快適になる。",
       "term": {
-        "word": "画像レポート作成",
-        "note": "AIが画像から読み取った所見を、臨床的に意味のある報告書としてまとめる能力のこと"
+        "word": "メールクライアント",
+        "note": "パソコンやスマートフォンでメールの送受信や管理をするための専用アプリのこと。"
       },
-      "category": "研究・論文",
+      "category": "便利なツール",
       "score": 3,
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "url": "https://www.producthunt.com/products/mailspring",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Mailspring 2.0",
+      "published": "2026-12-16T16:40:35Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "df5c183337",
+      "title_ja": "チャットで動画編集ができる「Clueso AI」",
+      "what": "チャットで指示するだけで動画を編集できるツールが登場した。",
+      "new": "文字で話しかける感覚で簡単に動画の編集作業が行える。",
+      "impact": "動画編集にかかる時間や手間を大きく減らすことができる。",
+      "term": null,
+      "category": "画像・動画",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/clueso",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Clueso AI",
+      "published": "2026-12-16T14:23:43Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "9d8205c8a2",
+      "title_ja": "Gemini Decision 2が公開された",
+      "what": "Gemini Decision 2が公開された。",
+      "new": "より高速なマルチモーダルでの決定ができるようになった。",
+      "impact": "仕事での意思決定をより速く行えるようになる可能性がある。",
+      "term": {
+        "word": "マルチモーダル",
+        "note": "文字だけでなく、画像や音声など複数の情報を同時に理解して処理できる仕組みのこと。"
+      },
+      "category": "新モデル",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Gemini Decision 2",
+      "published": "2026-12-16T12:45:34Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "ae943c8f3d",
+      "title_ja": "AIの文章をそのまま送る人に不満の声",
+      "what": "AIで作った長い文章をそのまま大量に送りつけてくる人に対して、強い不満が投稿された。",
+      "new": "AIが生成した未確認の長文テキストを他人に読ませる行為が、業務の負担になっている。",
+      "impact": "AIの出力をそのまま相手に送ると、相手に余計な仕事を増やしてしまい信頼を失う可能性がある。",
+      "term": null,
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://news.ycombinator.com/item?id=50927814",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "published": "2026-12-16T11:02:32Z",
+      "title_en": "I don't want your Claude output",
+      "published": "2026-12-16T23:28:40Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "80bbb0937f",
+      "title_ja": "AIの進化が長年の問題解決の研究に矛盾している",
+      "what": "現在のAIの使い方はこれまでの問題解決の研究と異なり、課題の発見よりも解決策の出力に重点を置いている。",
+      "new": "AIは明確な問題に対して解決策を出すよう作られているが、実際の研究では正しい問題を見つけることが重要である。",
+      "impact": "AIに頼ることで正しい課題設定ができなくなる恐れがあり、仕事での問題発見の重要性が再認識される。",
+      "term": {
+        "word": "問題発見",
+        "note": "決まりきった課題を解くことではなく、何が本当の問題かを探し出すプロセスのこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "AI undermines decades of research on effective problem solving",
+      "published": "2026-12-16T16:23:17Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "c4b0537d73",
+      "title_ja": "芸術家から学ぶ、2026年のクリエイティブAI活用法",
+      "what": "Googleが芸術家や文化機関と協力し、創作現場における生成AIの活用法に関する4つの教訓を発表した。",
+      "new": "映画制作や美術の現場でAIをどう使うべきか、アーティストとの共同制作から得た実践的な知見をまとめた点。",
+      "impact": "クリエイティブな仕事において、人間の想像力を主役にしながらAIを道具として使いこなすヒントが得られる。",
+      "term": {
+        "word": "Veo",
+        "note": "動画を生成するためのGoogleのAIモデル。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "title_en": "What artists taught us about creative tools in 2026",
+      "published": "2026-12-17T14:00:00Z",
       "summary_only": false,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 37,
-    "candidates": 13,
-    "ranked": 13,
-    "selected": 4,
-    "llm_calls": 11,
+    "collected": 35,
+    "candidates": 25,
+    "ranked": 25,
+    "selected": 10,
+    "llm_calls": 13,
     "providers": [
-      "gemini",
-      "groq"
+      "gemini"
     ],
-    "seconds": 145.1
+    "seconds": 73.1
   }
 }

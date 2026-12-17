@@ -1,0 +1,218 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "5004236b28",
+      "impact": "株価のチェックや資産の管理、AIへの金融に関する質問がスマホで手軽に行えるようになる。",
+      "new": "AIによる即座の解説機能や、自動で同期する資産管理機能がスマホで使えるようになった。",
+      "published": "2026-12-17T17:00:00Z",
+      "score": 4,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "iPhoneやiPadなどのApple製品で使われている基本ソフトのことです。",
+        "word": "iOS"
+      },
+      "title_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "title_ja": "GoogleファイナンスのiOS版アプリが世界中で登場",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "what": "Googleファイナンスの新しいiOS版アプリが世界で公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "f9a290abdd",
+      "impact": "映画や商業用の動画作成において、人物の一貫性を保った長尺動画の制作コストを大幅に下げられる。",
+      "new": "テキストや画像などの複数データを組み合わせて、最大90秒で2K画質の動画や音声を作成できる。",
+      "published": "2026-12-17T00:00:00Z",
+      "score": 4,
+      "source": "hf_papers",
+      "source_name": "HF Daily Papers",
+      "summary_only": false,
+      "term": {
+        "note": "テキストや画像などの複数のデータを組み合わせて、高画質な動画や音声を作り出せる新しいAIモデル。",
+        "word": "PixVerse-Omni"
+      },
+      "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "title_ja": "90秒の動画を2K画質で作れるPixVerse-Omniが登場",
+      "url": "https://arxiv.org/abs/2612.25958",
+      "what": "世界初となる90秒間の2K動画をネイティブ生成できる動画モデルPixVerse-Omniが発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "7379159793",
+      "impact": "選挙に関する正確な情報をChatGPTで安全に得られるようになる。",
+      "new": "正確な投票情報の提供やリアルタイムの開票速報の連携などを行った点が新しい。",
+      "published": "2026-12-17T17:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "最先端の技術を使って作られた、性能が非常に高いAIモデルのこと。",
+        "word": "フロンティアモデル"
+      },
+      "title_en": "Global post-election report",
+      "title_ja": "OpenAIが選挙におけるAI活用と対策の報告書を公開",
+      "url": "https://openai.com/index/global-post-election-report",
+      "what": "OpenAIが、国内外の選挙で有権者を支援し不正利用を防いだ取り組みの報告書を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "7d94cb7630",
+      "impact": "動画のナレーションや音声対話サービスの作成が手軽にできるようになる。",
+      "new": "非常に人間らしい音声を出力できる点と、自由に使える点が新しい。",
+      "published": "2026-12-16T17:50:12Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "誰でも自由に中身を見て、改良や利用ができる仕組みのこと。",
+        "word": "オープンソース"
+      },
+      "title_en": "Caramel-2",
+      "title_ja": "人間らしい声の無料オープンソース音声モデル",
+      "url": "https://www.producthunt.com/products/caramel-2-3",
+      "what": "人間のように自然な声で話す無料の音声モデルが公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "10e51d3e3c",
+      "impact": "好みの見た目に素早く調整でき、毎日のメールチェックが少し快適になる。",
+      "new": "ひとつの文章でメールクライアントの見た目や形を自由にカスタマイズできる点。",
+      "published": "2026-12-16T16:40:35Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "パソコンやスマートフォンでメールの送受信や管理をするための専用アプリのこと。",
+        "word": "メールクライアント"
+      },
+      "title_en": "Mailspring 2.0",
+      "title_ja": "文章でデザインを変えられるメールソフト",
+      "url": "https://www.producthunt.com/products/mailspring",
+      "what": "文章を入力するだけで見た目を変更できる新しいメールソフトが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "df5c183337",
+      "impact": "動画編集にかかる時間や手間を大きく減らすことができる。",
+      "new": "文字で話しかける感覚で簡単に動画の編集作業が行える。",
+      "published": "2026-12-16T14:23:43Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Clueso AI",
+      "title_ja": "チャットで動画編集ができる「Clueso AI」",
+      "url": "https://www.producthunt.com/products/clueso",
+      "what": "チャットで指示するだけで動画を編集できるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "9d8205c8a2",
+      "impact": "仕事での意思決定をより速く行えるようになる可能性がある。",
+      "new": "より高速なマルチモーダルでの決定ができるようになった。",
+      "published": "2026-12-16T12:45:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "文字だけでなく、画像や音声など複数の情報を同時に理解して処理できる仕組みのこと。",
+        "word": "マルチモーダル"
+      },
+      "title_en": "Gemini Decision 2",
+      "title_ja": "Gemini Decision 2が公開された",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "what": "Gemini Decision 2が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "ae943c8f3d",
+      "impact": "AIの出力をそのまま相手に送ると、相手に余計な仕事を増やしてしまい信頼を失う可能性がある。",
+      "new": "AIが生成した未確認の長文テキストを他人に読ませる行為が、業務の負担になっている。",
+      "published": "2026-12-16T23:28:40Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "I don't want your Claude output",
+      "title_ja": "AIの文章をそのまま送る人に不満の声",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "what": "AIで作った長い文章をそのまま大量に送りつけてくる人に対して、強い不満が投稿された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "80bbb0937f",
+      "impact": "AIに頼ることで正しい課題設定ができなくなる恐れがあり、仕事での問題発見の重要性が再認識される。",
+      "new": "AIは明確な問題に対して解決策を出すよう作られているが、実際の研究では正しい問題を見つけることが重要である。",
+      "published": "2026-12-16T16:23:17Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "決まりきった課題を解くことではなく、何が本当の問題かを探し出すプロセスのこと。",
+        "word": "問題発見"
+      },
+      "title_en": "AI undermines decades of research on effective problem solving",
+      "title_ja": "AIの進化が長年の問題解決の研究に矛盾している",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "what": "現在のAIの使い方はこれまでの問題解決の研究と異なり、課題の発見よりも解決策の出力に重点を置いている。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "c4b0537d73",
+      "impact": "クリエイティブな仕事において、人間の想像力を主役にしながらAIを道具として使いこなすヒントが得られる。",
+      "new": "映画制作や美術の現場でAIをどう使うべきか、アーティストとの共同制作から得た実践的な知見をまとめた点。",
+      "published": "2026-12-17T14:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "動画を生成するためのGoogleのAIモデル。",
+        "word": "Veo"
+      },
+      "title_en": "What artists taught us about creative tools in 2026",
+      "title_ja": "芸術家から学ぶ、2026年のクリエイティブAI活用法",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "what": "Googleが芸術家や文化機関と協力し、創作現場における生成AIの活用法に関する4つの教訓を発表した。"
+    }
+  ],
+  "date": "2026-12-18",
+  "digest": [
+    "グーグルファイナンスのアイオーエス版アプリが登場した。",
+    "九十秒の動画を作れるピックスバースオムニが発表された。",
+    "オープンエーアイが選挙の対策報告書を公開した。"
+  ],
+  "generated_at": "2026-12-17T21:18:10.119571Z",
+  "mascot_line": "今日はくもり空だけど、新しいツールがたくさん登場してワクワクするね！一緒にチェックしよう！",
+  "stats": {
+    "candidates": 25,
+    "collected": 35,
+    "llm_calls": 13,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 25,
+    "seconds": 73.1,
+    "selected": 10
+  },
+  "weather": "cloudy"
+}
