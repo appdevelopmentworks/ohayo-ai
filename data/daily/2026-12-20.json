@@ -1,0 +1,64 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "c8674f293d",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-19T14:06:24Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの開発を手がける企業の名前です。",
+        "word": "Anthropic"
+      },
+      "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "title_ja": "Anthropicの動きが科学の自由を脅かすという指摘",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "what": "Anthropicが科学の自由に対する最大の脅威の一つになりつつあるという意見が話題になった。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "da0c945328",
+      "impact": "自分の顔や姿が勝手に使われるリスクを減らせる。",
+      "new": "自分の似姿が無断でAIに使われることから保護できる点。",
+      "published": "2026-12-18T14:53:02Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "AIで作られた、人物そっくりの画像や動く映像のこと。",
+        "word": "AIアバター"
+      },
+      "title_en": "HeyGen Identity Vault",
+      "title_ja": "自分の顔を守るAI「HeyGen Identity Vault」",
+      "url": "https://www.producthunt.com/products/heygen",
+      "what": "勝手にAIアバターが作られるのを防ぐ仕組みが登場した。"
+    }
+  ],
+  "date": "2026-12-20",
+  "digest": [
+    "科学の自由を脅かす指摘が話題に",
+    "勝手なAIアバター作成を防ぐ新機能登場",
+    "自分の似姿を無断利用から保護できる"
+  ],
+  "generated_at": "2026-12-19T20:19:31.502964Z",
+  "mascot_line": "おはようAI！今日は穏やかなお天気だよ。安全対策のニュースをチェックして楽しく過ごそうね！",
+  "stats": {
+    "candidates": 4,
+    "collected": 22,
+    "llm_calls": 4,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 4,
+    "seconds": 17.6,
+    "selected": 2
+  },
+  "weather": "sunny"
+}
