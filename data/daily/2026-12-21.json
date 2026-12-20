@@ -1,0 +1,44 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "d73e765c0a",
+      "impact": "データが外部に出ない安全な環境で、AIアシスタントを利用できるようになる。",
+      "new": "クラウドを使わず、自分のパソコン内でAIを直接実行できる点。",
+      "published": "2026-12-20T06:19:19Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "スケジュール管理や質問への回答など、個人の作業をサポートしてくれる便利な道具のこと。",
+        "word": "パーソナルアシスタント"
+      },
+      "title_en": "Tarry",
+      "title_ja": "自分のパソコンで動くパーソナルAIアシスタント",
+      "url": "https://www.producthunt.com/products/tarry",
+      "what": "自分のパソコン上でAIを動かせるパーソナルアシスタントが登場した。"
+    }
+  ],
+  "date": "2026-12-21",
+  "digest": [
+    "自分のパソコンで動くパーソナルAIが登場した。",
+    "クラウドを使わずにAIを直接実行できる点。",
+    "手元の環境で便利に使えるアシスタント機能。"
+  ],
+  "generated_at": "2026-12-20T20:35:53.936318Z",
+  "mascot_line": "きょうは晴れでおだやかな一日だね！パソコンで動くAIといっしょに、楽しく新しいことを始めよう！",
+  "stats": {
+    "candidates": 4,
+    "collected": 9,
+    "llm_calls": 3,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 4,
+    "seconds": 12.9,
+    "selected": 1
+  },
+  "weather": "sunny"
+}

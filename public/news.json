@@ -1,64 +1,44 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-19T20:19:31.502964Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T20:35:53.936318Z",
   "weather": "sunny",
   "digest": [
-    "科学の自由を脅かす指摘が話題に",
-    "勝手なAIアバター作成を防ぐ新機能登場",
-    "自分の似姿を無断利用から保護できる"
+    "自分のパソコンで動くパーソナルAIが登場した。",
+    "クラウドを使わずにAIを直接実行できる点。",
+    "手元の環境で便利に使えるアシスタント機能。"
   ],
-  "mascot_line": "おはようAI！今日は穏やかなお天気だよ。安全対策のニュースをチェックして楽しく過ごそうね！",
+  "mascot_line": "きょうは晴れでおだやかな一日だね！パソコンで動くAIといっしょに、楽しく新しいことを始めよう！",
   "articles": [
     {
-      "id": "c8674f293d",
-      "title_ja": "Anthropicの動きが科学の自由を脅かすという指摘",
-      "what": "Anthropicが科学の自由に対する最大の脅威の一つになりつつあるという意見が話題になった。",
-      "new": "",
-      "impact": "",
+      "id": "d73e765c0a",
+      "title_ja": "自分のパソコンで動くパーソナルAIアシスタント",
+      "what": "自分のパソコン上でAIを動かせるパーソナルアシスタントが登場した。",
+      "new": "クラウドを使わず、自分のパソコン内でAIを直接実行できる点。",
+      "impact": "データが外部に出ない安全な環境で、AIアシスタントを利用できるようになる。",
       "term": {
-        "word": "Anthropic",
-        "note": "AIの開発を手がける企業の名前です。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "published": "2026-12-19T14:06:24Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "da0c945328",
-      "title_ja": "自分の顔を守るAI「HeyGen Identity Vault」",
-      "what": "勝手にAIアバターが作られるのを防ぐ仕組みが登場した。",
-      "new": "自分の似姿が無断でAIに使われることから保護できる点。",
-      "impact": "自分の顔や姿が勝手に使われるリスクを減らせる。",
-      "term": {
-        "word": "AIアバター",
-        "note": "AIで作られた、人物そっくりの画像や動く映像のこと。"
+        "word": "パーソナルアシスタント",
+        "note": "スケジュール管理や質問への回答など、個人の作業をサポートしてくれる便利な道具のこと。"
       },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/heygen",
+      "url": "https://www.producthunt.com/products/tarry",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "HeyGen Identity Vault",
-      "published": "2026-12-18T14:53:02Z",
+      "title_en": "Tarry",
+      "published": "2026-12-20T06:19:19Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 22,
+    "collected": 9,
     "candidates": 4,
     "ranked": 4,
-    "selected": 2,
-    "llm_calls": 4,
+    "selected": 1,
+    "llm_calls": 3,
     "providers": [
       "gemini"
     ],
-    "seconds": 17.6
+    "seconds": 12.9
   }
 }
