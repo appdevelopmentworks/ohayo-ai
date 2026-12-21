@@ -1,0 +1,216 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "4600b918ad",
+      "impact": "仕事でのデータ分析やウェブ制作、3Dモデルの作成などがよりスムーズにできるようになる。",
+      "new": "画像認識や空間認識の能力が大きく向上し、3Dモデルの作成や複雑なシミュレーションが得意になった。",
+      "published": "2026-12-21T19:36:02Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "Anthropicが提供するAIモデルの一つで、日常的な作業や無料プランの標準として使われる。",
+        "word": "Sonnet 5.6"
+      },
+      "title_en": "Opus 5.6 and Sonnet 5.6",
+      "title_ja": "Anthropicが新モデル「Opus 5.6」と「Sonnet 5.6」を発表",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "what": "Anthropicが、プログラミングや分析能力を高めた新モデル「Opus 5.6」と「Sonnet 5.6」を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "6c6bf9729b",
+      "impact": "AIが複雑なチップ設計や高速なコード作成を支援し、開発コストや時間を大幅に削減できる可能性がある",
+      "new": "企業や研究者が未公開の最先端AI機能に早期アクセスし、共同で開発できるプログラムを開始した",
+      "published": "2026-12-21T14:00:00Z",
+      "score": 4,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "AIがチップの設計図や回路のコードを自動生成・最適化することを指す。従来の人間の手作業を大幅に短縮する技術である",
+        "word": "AIによるチップ設計"
+      },
+      "title_en": "Introducing OpenAI Voyager",
+      "title_ja": "OpenAIが最先端AIに企業アクセス可能プログラム開始",
+      "url": "https://openai.com/index/voyager",
+      "what": "OpenAIが企業や研究者向けに、未公開の最先端AI機能へのアクセスを提供する新プログラム「Voyager」を開始した"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "a0e914825c",
+      "impact": "AIチャット利用時のプライバシーリスクを認識し、機密情報の扱いに注意する必要がある",
+      "new": "ログイン不要で他者のGeminiチャットタイトルをリアルタイムで取得できる脆弱性が見つかった",
+      "published": "2026-12-20T19:52:05Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "IDや権限を確認せずに、他者のデータにアクセスできてしまうセキュリティ上の弱点のこと",
+        "word": "IDOR"
+      },
+      "title_en": "I got a live feed of everyone's Gemini chat titles",
+      "title_ja": "Geminiで他者のチャットタイトルが漏洩する脆弱性",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "what": "Geminiの通知機能に不備があり、他者のチャットタイトルが漏れることが判明した"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "35e85e6448",
+      "impact": "AI企業のポリシーや利用制限によっては、ユーザーが他社サービスへ乗り換える可能性が高まる。",
+      "new": "企業の過度な管理や方針に強い不満を抱き、利便性よりも企業の姿勢を拒絶した点。",
+      "published": "2026-12-20T23:50:36Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIモデル「Claude」などを開発・提供しているアメリカのAI企業。",
+        "word": "Anthropic"
+      },
+      "title_en": "Goodbye, Anthropic",
+      "title_ja": "AI提供企業の対応に反発しAnthropicを解約",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "what": "長年利用してきたAnthropicの有料サービスとアプリの全解約を発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "b2314f97e6",
+      "impact": "日常の業務や生活で使えるAI活用のヒントを一度に得られる",
+      "new": "2026年のGemini関連の便利な機能やプロンプトを70個にまとめた",
+      "published": "2026-12-21T16:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "AIに指示を出すための文章や命令文のこと。うまく書くとAIがより正確に答えてくれる",
+        "word": "プロンプト"
+      },
+      "title_en": "70 of our most helpful tips and prompts of 2026",
+      "title_ja": "Googleが2026年のAI活用テクニック70選を公開",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "what": "Googleが2026年を通じて紹介したAIの活用方法やプロンプトを70個にまとめた"
+    },
+    {
+      "also_in": [],
+      "category": "研究・論文",
+      "id": "161319e6b5",
+      "impact": "宇宙の仕組みや物質の根本的な法則を解明する手がかりとなり、将来の科学技術の発展に寄与する可能性がある。",
+      "new": "数十年間解決が難しかった物理理論の複雑な計算やモデル構築を、AIが支援して進めた点が新しい。",
+      "published": "2026-12-21T06:00:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "重力と量子力学を一つの理論で統一しようとする試みの一つで、空間に私たちが認識している3次元の他に、さらに次元が存在すると考える理論です。",
+        "word": "M理論"
+      },
+      "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title_ja": "OpenAIのAIが物理学者の数十年の課題解決を支援",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "what": "OpenAIのAIモデルGPT-Adaが、物理学者が長年取り組んできた宇宙や粒子の理論研究を支援した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "f63c4d8b71",
+      "impact": "ゲーム開発の試作期間が短縮され、より多くのアイデアを試せるようになる",
+      "new": "動画理解と3Dモデリングを統合し、編集可能な3D世界を自動生成する",
+      "published": "2026-12-21T05:44:00Z",
+      "score": 3,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "OpenAIが提供する、3D世界やキャラクターの自動生成に特化したAIモデル",
+        "word": "GPT-Ada"
+      },
+      "title_en": "The next generation of game development",
+      "title_ja": "OpenAIが3Dゲーム開発支援AI「GPT-Ada」を公開",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "what": "OpenAIが、3D世界やキャラクターを自動生成するAIモデル「GPT-Ada」を公開した"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "72623fe194",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-21T14:47:45Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "I hope Anthropic don’t bring an end to our luck",
+      "title_ja": "AI開発の幸運な歴史を振り返る記事",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "what": "AI技術の発展を支えた歴史的な偶然や選択を振り返る記事が紹介された"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "b1f28bfd38",
+      "impact": "撮影し直さずに動画の構図や不要な物を修正できる",
+      "new": "再撮影なしで動画のフレーム変更や物体削除が可能",
+      "published": "2026-12-20T17:57:35Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Descript Expand Frame & Erase",
+      "title_ja": "Descriptが動画の構図変更と物体削除機能を追加",
+      "url": "https://www.producthunt.com/products/descript",
+      "what": "Descriptが動画の再撮影なしで構図変更や物体削除できる機能を追加した"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "f8958a0795",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-20T02:30:17Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Year of Travel",
+      "title_ja": "旅行経路を地球儀に描くツール公開",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "what": "旅行した年間の経路を地球儀上に描画するツールが公開された"
+    }
+  ],
+  "date": "2026-12-22",
+  "digest": [
+    "Anthropicが新モデルOpus 5.6を発表",
+    "OpenAIが企業向け新プログラム開始",
+    "Geminiに情報漏洩脆弱性が見つかる"
+  ],
+  "generated_at": "2026-12-21T23:38:18.965416Z",
+  "mascot_line": "今日はちょっと動きがあるね。新モデルとセキュリティニュース、どちらも要チェックだよ。",
+  "stats": {
+    "candidates": 18,
+    "collected": 20,
+    "llm_calls": 18,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 18,
+    "seconds": 359.3,
+    "selected": 10
+  },
+  "weather": "cloudy"
+}
