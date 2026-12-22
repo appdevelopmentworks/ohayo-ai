@@ -1,0 +1,121 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "aeb6ccc70b",
+      "impact": "金融の専門家が企業の調査やデータ分析、資料作成をより効率的に進められるようになる。",
+      "new": "複雑な財務書類から情報を探し出す検索機能や、企業のスクリーニング機能が新しくなった。",
+      "published": "2026-12-22T19:00:00Z",
+      "score": 4,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "金融の複雑な推論や判断、データ検索を行うために高度に訓練された新しいAIモデル。",
+        "word": "GPT-6.3 Astra"
+      },
+      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_ja": "金融業務向けChatGPTが新モデルGPT-6.3 Astraに対応",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "what": "金融業務向けChatGPTが、金融の推論や検索を強化したGPT-6.3 Astraに対応した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "c70e9f4491",
+      "impact": "プログラミングやロボット開発の効率が上がる可能性がある。",
+      "new": "チップやコード、ロボットに対応している点が新しい。",
+      "published": "2026-12-21T14:55:25Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "最先端の技術を使って作られた、非常に高性能なAIモデルのこと。",
+        "word": "フロンティアモデル"
+      },
+      "title_en": "GPT-Ada",
+      "title_ja": "OpenAIがチップやコード向けの新しいモデルを発表",
+      "url": "https://www.producthunt.com/products/openai",
+      "what": "OpenAIが新しい先進的なモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "2118b36fd2",
+      "impact": "毎日の事務作業や仕事がよりスムーズに進むようになる。",
+      "new": "普段の業務を効率的に進めるための新しいモデルであること。",
+      "published": "2026-12-22T02:49:14Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "処理速度が速く、日常的な作業を手軽に行えるように作られたAIモデルのこと。",
+        "word": "フラッシュモデル"
+      },
+      "title_en": "Kimi K3.2 Flash",
+      "title_ja": "Kimiが日常業務向けのフラッシュモデルを発表",
+      "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+      "what": "Kimiが日常の仕事で使える初めてのフラッシュモデルを公開した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "e394b2ab00",
+      "impact": "プログラミングやデザイン、3D制作の作業を効率的に進められるようになる。",
+      "new": "コーディングやデザイン、3D構築に特化した性能を備えている点が新しい。",
+      "published": "2026-12-21T20:08:49Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "パソコン上で立体のモノや空間を組み立てて作ることを指します。",
+        "word": "3Dビルド"
+      },
+      "title_en": "Claude Opus 5.6",
+      "title_ja": "Anthropicがプログラミングやデザイン向けの新モデルを発表",
+      "url": "https://www.producthunt.com/products/claude",
+      "what": "Anthropicがプログラミングやデザイン、3D制作に向けた新しいモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "99dc492ff5",
+      "impact": "音楽や動画を作る作業がより自分の思い通りに進められるようになる。",
+      "new": "動画やボーカル、ツールの制御がこれまで以上に向上した点。",
+      "published": "2026-12-21T19:59:41Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Suno Studio 2.1",
+      "title_ja": "音楽生成AIのSuno Studioが新機能を追加",
+      "url": "https://www.producthunt.com/products/suno",
+      "what": "Suno Studioが動画やボーカル、ツールをより細かく操作できるようになった。"
+    }
+  ],
+  "date": "2026-12-23",
+  "digest": [
+    "金融向けやコード・日常用など新モデルが続々登場したよ。",
+    "Anthropicがプログラミング用などの新モデルを発表。",
+    "Suno Studioに動画やボーカルの新機能が追加された。"
+  ],
+  "generated_at": "2026-12-22T22:07:47.685809Z",
+  "mascot_line": "きょうは、おだやかなはれ！新しいモデルがたくさん登場して、わくわくする一日になりそうだね！",
+  "stats": {
+    "candidates": 26,
+    "collected": 32,
+    "llm_calls": 7,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 26,
+    "seconds": 35.7,
+    "selected": 5
+  },
+  "weather": "sunny"
+}
