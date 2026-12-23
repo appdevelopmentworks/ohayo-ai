@@ -1,0 +1,162 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "47c8b33940",
+      "impact": "アニメ制作の負担が減り、個人や少人数でも大規模な映像作品の制作に挑戦しやすくなる。",
+      "new": "コードやプロフェッショナルな3Dツールを使い、光や物理法則をシミュレーションしてアニメの世界を構築できる。",
+      "published": "2026-12-23T00:00:00Z",
+      "score": 4,
+      "source": "openai",
+      "source_name": "OpenAI News",
+      "summary_only": false,
+      "term": {
+        "note": "コードを書いたり3Dツールを操作したりして、アニメのキャラクターや背景を作る最新のAIモデル。",
+        "word": "GPT-Ada"
+      },
+      "title_en": "Animating worlds",
+      "title_ja": "AIでアニメ制作を支援する新モデルGPT-Adaを発表",
+      "url": "https://openai.com/index/animating-worlds",
+      "what": "OpenAIがアーティスト向けに編集可能なアニメーションを制作できる最新AIモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "1f2a872a86",
+      "impact": "預けたデータがAIの学習に使われる可能性を懸念する声が出ている。",
+      "new": "顧客データを使わないとしていた文言が、短期間の間にホームページから消去されたこと。",
+      "published": "2026-12-23T00:28:03Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "大規模言語モデルの略で、人間のように自然な文章を理解したり作ったりできるAIのこと。",
+        "word": "LLM"
+      },
+      "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "title_ja": "CloudflareのAI方針からデータ学習否定の文言が消える",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "what": "CloudflareのAIに関するページから、顧客データでAIを訓練しないという説明が削除された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "89ef39eb0c",
+      "impact": "研究者や学生が手元のノートパソコンで高度なAIを使って科学の実験や計算ができるようになる。",
+      "new": "オープンで安価に利用できる科学用のAIモデルやシミュレーションツールを開発する。",
+      "published": "2026-12-22T15:58:09Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの設計図や重みと呼ばれるデータを一般に公開し、誰でも自由に使えるようにすること。",
+        "word": "オープンウェイト"
+      },
+      "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "title_ja": "Mistralが科学研究向けのチームを発足",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "what": "Mistral AIが科学の発展を支援する新しい研究チーム「Mistral Discovery」を立ち上げた。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "0b766003c1",
+      "impact": "画像のデザインや文字の修正が簡単になり、画像編集の手間を減らせる。",
+      "new": "平面的な画像を、文字などの要素ごとに編集できる層に分解できるようになった。",
+      "published": "2026-12-22T17:38:42Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "画像編集ソフトで、透明なフィルムを何枚も重ねるように、要素を分けて管理する仕組みのこと。",
+        "word": "レイヤー"
+      },
+      "title_en": "Ideogram 4.6 Layerize",
+      "title_ja": "Ideogramが画像を編集可能な層に分ける機能を追加",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "what": ""
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "817f3317d1",
+      "impact": "企業ユーザーは契約やルールの要件に合わせてデータの扱いを検討する必要がある。",
+      "new": "企業向けに顧客自身がデータを暗号化し保存する仕組みが用意された。",
+      "published": "2026-12-22T17:21:32Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIを提供する企業にデータを保存させない仕組みのこと。",
+        "word": "ゼロデータリテンション"
+      },
+      "title_en": "Claude Opus 5.6 requires data retention by default",
+      "title_ja": "Claude Opus 5.6のデータ保存方針について",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "what": "Claude Opus 5.6ではデータ保存が標準設定となった。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "990a065c9f",
+      "impact": "AIがタスク管理を代行し、手作業での整理負担を減らせる",
+      "new": "AIアシスタントがThings内のタスクを自動で整理する機能",
+      "published": "2026-12-22T18:59:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "AIが外部のアプリやサービスと連携し、データをやり取りするための共通規格",
+        "word": "MCP"
+      },
+      "title_en": "Things MCP",
+      "title_ja": "AIがThingsのタスクを自動整理",
+      "url": "https://www.producthunt.com/products/things",
+      "what": "AIアシスタントがThingsのタスクを整理できる"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "2fadb9d590",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-22T07:01:36Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Playyy",
+      "title_ja": "AIキャンバスでデザインやサイトを一括作成",
+      "url": "https://www.producthunt.com/products/playyy",
+      "what": "PlayyyというAIツールが、デザインや資料、サイトを一つのキャンバスで編集可能にしている。"
+    }
+  ],
+  "date": "2026-12-24",
+  "digest": [
+    "OpenAIがアニメ制作支援モデルGPT-Adaを発表",
+    "Mistralが科学研究向けチームを新設",
+    "CloudflareのAIデータ方針から文言が消える"
+  ],
+  "generated_at": "2026-12-23T21:58:20.816600Z",
+  "mascot_line": "今日は穏やかなお天気。AIの新しい動きを、ゆっくりと見ていきましょう。",
+  "stats": {
+    "candidates": 18,
+    "collected": 25,
+    "llm_calls": 13,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 18,
+    "seconds": 111.5,
+    "selected": 7
+  },
+  "weather": "sunny"
+}
