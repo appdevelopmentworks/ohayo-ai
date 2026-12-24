@@ -1,0 +1,142 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "d259095bd8",
+      "impact": "企業が自社向けの専門的なAIを作りやすくなり、あらゆる企業がAIを活用できるようになる。",
+      "new": "言語だけでなくロボットや生物学など多分野で最先端を目指し、無料の公開モデルを展開する。",
+      "published": "2026-12-24T11:33:09Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの設計図やデータを一般に公開し、誰もが自由に改良して使えるようにした仕組み。",
+        "word": "オープンモデル"
+      },
+      "title_en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "title_ja": "Nvidiaが最先端AIモデルの開発企業へ舵を切る",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "what": "Nvidiaの最高経営責任者が、同社を最先端AIモデルの開発企業にすると表明した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "fa72fb5abf",
+      "impact": "専門知識がなくても、アイデア次第で手軽にオリジナルのゲームを作って楽しめるようになる。",
+      "new": "テキストで指示するだけで、スマホから直接ゲームを構築できるようになった。",
+      "published": "2026-12-23T17:44:23Z",
+      "score": 4,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "多くのユーザーが自分で作ったゲームを遊んだり公開したりできる、人気のオンラインプラットフォームのこと。",
+        "word": "Roblox"
+      },
+      "title_en": "Roblox Build",
+      "title_ja": "ゲームを説明するだけでRobloxが自動構築",
+      "url": "https://www.producthunt.com/products/roblox",
+      "what": "スマホでゲームの内容を説明するだけで、Robloxが自動で作ってくれる機能が登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "73a1428e16",
+      "impact": "AI企業の個性やモデルごとの特徴を知るユニークな視点が得られる。",
+      "new": "最新のOpus 5.6が、前作のOpus 5.5を超えて最も上から目線なモデルになった。",
+      "published": "2026-12-23T23:53:32Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "チェスなどの対戦ゲームで、強さを数値化して比べるための評価方法のこと。",
+        "word": "Eloランキング"
+      },
+      "title_en": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "title_ja": "AIモデルの「上から目度」を調査した結果",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "what": "AIモデルの「上から目線な態度」を比較するランキングが公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "debce99268",
+      "impact": "今後のAI規制の方針が変わることで、個人事業主や企業が利用するオープンソースAIの入手性や価格に影響が出る可能性がある。",
+      "new": "研究者や非営利団体、テック企業が協力し、議員への働きかけや独自の提案を行うための連合体を作り始めている。",
+      "published": "2026-12-23T19:17:45Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "誰でも自由に使えるように公開されたAIの仕組みやデータのこと。",
+        "word": "オープンソースAI"
+      },
+      "title_en": "Open-source AI backers are organizing for a Washington fight",
+      "title_ja": "オープンソースAIの支持者たちがワシントンで組織化",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "what": "オープンソースAIの支持者たちが、政治的な議論や法案に対抗するためワシントンで組織化の動きを見せている。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "a2b4d40c2b",
+      "impact": "セキュリティの学習や特殊な解析作業でAIが協力してくれなくなる可能性がある。",
+      "new": "暗号の兆候を検知すると、問題の難易度に関わらず処理を自動で停止するようになった。",
+      "published": "2026-12-23T19:26:21Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "コンピュータセキュリティの技術を競う競技やイベントのこと。",
+        "word": "CTF"
+      },
+      "title_en": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "title_ja": "OpenAIのAIモデルが安全機能を強めて制限",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "what": "OpenAIのモデルで、暗号関連の処理を拒否する制限が強まっていることが報告された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "540ee21cef",
+      "impact": "日々のパソコン作業の指示出しが音声でできるようになり、作業時間を減らせる。",
+      "new": "音声での指示と画面の視覚情報を組み合わせて自動で作業を行える点が新しい。",
+      "published": "2026-12-23T20:16:52Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Fastdive",
+      "title_ja": "Macに話しかけて画面作業をお任せするAI",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "what": "Macに話しかけるだけで画面を見ながら作業を代行してくれるツールが登場した。"
+    }
+  ],
+  "date": "2026-12-25",
+  "digest": [
+    "Nvidiaが最先端AIモデル開発企業へ転換",
+    "Robloxが説明だけでゲームを自動構築",
+    "オープンソースAI陣営がワシントンで組織化"
+  ],
+  "generated_at": "2026-12-24T22:01:24.650574Z",
+  "mascot_line": "今日は少しだけ動きがある日。ニュー助がやさしく案内しますね。",
+  "stats": {
+    "candidates": 12,
+    "collected": 16,
+    "llm_calls": 10,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 12,
+    "seconds": 49.0,
+    "selected": 6
+  },
+  "weather": "cloudy"
+}

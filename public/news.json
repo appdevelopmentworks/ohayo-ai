@@ -1,162 +1,142 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-23T21:58:20.816600Z",
-  "weather": "sunny",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T22:01:24.650574Z",
+  "weather": "cloudy",
   "digest": [
-    "OpenAIがアニメ制作支援モデルGPT-Adaを発表",
-    "Mistralが科学研究向けチームを新設",
-    "CloudflareのAIデータ方針から文言が消える"
+    "Nvidiaが最先端AIモデル開発企業へ転換",
+    "Robloxが説明だけでゲームを自動構築",
+    "オープンソースAI陣営がワシントンで組織化"
   ],
-  "mascot_line": "今日は穏やかなお天気。AIの新しい動きを、ゆっくりと見ていきましょう。",
+  "mascot_line": "今日は少しだけ動きがある日。ニュー助がやさしく案内しますね。",
   "articles": [
     {
-      "id": "47c8b33940",
-      "title_ja": "AIでアニメ制作を支援する新モデルGPT-Adaを発表",
-      "what": "OpenAIがアーティスト向けに編集可能なアニメーションを制作できる最新AIモデルを発表した。",
-      "new": "コードやプロフェッショナルな3Dツールを使い、光や物理法則をシミュレーションしてアニメの世界を構築できる。",
-      "impact": "アニメ制作の負担が減り、個人や少人数でも大規模な映像作品の制作に挑戦しやすくなる。",
+      "id": "d259095bd8",
+      "title_ja": "Nvidiaが最先端AIモデルの開発企業へ舵を切る",
+      "what": "Nvidiaの最高経営責任者が、同社を最先端AIモデルの開発企業にすると表明した。",
+      "new": "言語だけでなくロボットや生物学など多分野で最先端を目指し、無料の公開モデルを展開する。",
+      "impact": "企業が自社向けの専門的なAIを作りやすくなり、あらゆる企業がAIを活用できるようになる。",
       "term": {
-        "word": "GPT-Ada",
-        "note": "コードを書いたり3Dツールを操作したりして、アニメのキャラクターや背景を作る最新のAIモデル。"
+        "word": "オープンモデル",
+        "note": "AIの設計図やデータを一般に公開し、誰もが自由に改良して使えるようにした仕組み。"
       },
-      "category": "画像・動画",
+      "category": "新モデル",
       "score": 4,
-      "url": "https://openai.com/index/animating-worlds",
-      "source": "openai",
-      "source_name": "OpenAI News",
-      "title_en": "Animating worlds",
-      "published": "2026-12-23T00:00:00Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "1f2a872a86",
-      "title_ja": "CloudflareのAI方針からデータ学習否定の文言が消える",
-      "what": "CloudflareのAIに関するページから、顧客データでAIを訓練しないという説明が削除された。",
-      "new": "顧客データを使わないとしていた文言が、短期間の間にホームページから消去されたこと。",
-      "impact": "預けたデータがAIの学習に使われる可能性を懸念する声が出ている。",
-      "term": {
-        "word": "LLM",
-        "note": "大規模言語モデルの略で、人間のように自然な文章を理解したり作ったりできるAIのこと。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "published": "2026-12-23T00:28:03Z",
+      "title_en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "published": "2026-12-24T11:33:09Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "89ef39eb0c",
-      "title_ja": "Mistralが科学研究向けのチームを発足",
-      "what": "Mistral AIが科学の発展を支援する新しい研究チーム「Mistral Discovery」を立ち上げた。",
-      "new": "オープンで安価に利用できる科学用のAIモデルやシミュレーションツールを開発する。",
-      "impact": "研究者や学生が手元のノートパソコンで高度なAIを使って科学の実験や計算ができるようになる。",
+      "id": "fa72fb5abf",
+      "title_ja": "ゲームを説明するだけでRobloxが自動構築",
+      "what": "スマホでゲームの内容を説明するだけで、Robloxが自動で作ってくれる機能が登場した。",
+      "new": "テキストで指示するだけで、スマホから直接ゲームを構築できるようになった。",
+      "impact": "専門知識がなくても、アイデア次第で手軽にオリジナルのゲームを作って楽しめるようになる。",
       "term": {
-        "word": "オープンウェイト",
-        "note": "AIの設計図や重みと呼ばれるデータを一般に公開し、誰でも自由に使えるようにすること。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "published": "2026-12-22T15:58:09Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "0b766003c1",
-      "title_ja": "Ideogramが画像を編集可能な層に分ける機能を追加",
-      "what": "",
-      "new": "平面的な画像を、文字などの要素ごとに編集できる層に分解できるようになった。",
-      "impact": "画像のデザインや文字の修正が簡単になり、画像編集の手間を減らせる。",
-      "term": {
-        "word": "レイヤー",
-        "note": "画像編集ソフトで、透明なフィルムを何枚も重ねるように、要素を分けて管理する仕組みのこと。"
-      },
-      "category": "画像・動画",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Ideogram 4.6 Layerize",
-      "published": "2026-12-22T17:38:42Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "817f3317d1",
-      "title_ja": "Claude Opus 5.6のデータ保存方針について",
-      "what": "Claude Opus 5.6ではデータ保存が標準設定となった。",
-      "new": "企業向けに顧客自身がデータを暗号化し保存する仕組みが用意された。",
-      "impact": "企業ユーザーは契約やルールの要件に合わせてデータの扱いを検討する必要がある。",
-      "term": {
-        "word": "ゼロデータリテンション",
-        "note": "AIを提供する企業にデータを保存させない仕組みのこと。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Claude Opus 5.6 requires data retention by default",
-      "published": "2026-12-22T17:21:32Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "990a065c9f",
-      "title_ja": "AIがThingsのタスクを自動整理",
-      "what": "AIアシスタントがThingsのタスクを整理できる",
-      "new": "AIアシスタントがThings内のタスクを自動で整理する機能",
-      "impact": "AIがタスク管理を代行し、手作業での整理負担を減らせる",
-      "term": {
-        "word": "MCP",
-        "note": "AIが外部のアプリやサービスと連携し、データをやり取りするための共通規格"
+        "word": "Roblox",
+        "note": "多くのユーザーが自分で作ったゲームを遊んだり公開したりできる、人気のオンラインプラットフォームのこと。"
       },
       "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/things",
+      "score": 4,
+      "url": "https://www.producthunt.com/products/roblox",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Things MCP",
-      "published": "2026-12-22T18:59:34Z",
+      "title_en": "Roblox Build",
+      "published": "2026-12-23T17:44:23Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "2fadb9d590",
-      "title_ja": "AIキャンバスでデザインやサイトを一括作成",
-      "what": "PlayyyというAIツールが、デザインや資料、サイトを一つのキャンバスで編集可能にしている。",
-      "new": "",
-      "impact": "",
+      "id": "73a1428e16",
+      "title_ja": "AIモデルの「上から目度」を調査した結果",
+      "what": "AIモデルの「上から目線な態度」を比較するランキングが公開された。",
+      "new": "最新のOpus 5.6が、前作のOpus 5.5を超えて最も上から目線なモデルになった。",
+      "impact": "AI企業の個性やモデルごとの特徴を知るユニークな視点が得られる。",
+      "term": {
+        "word": "Eloランキング",
+        "note": "チェスなどの対戦ゲームで、強さを数値化して比べるための評価方法のこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "published": "2026-12-23T23:53:32Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "debce99268",
+      "title_ja": "オープンソースAIの支持者たちがワシントンで組織化",
+      "what": "オープンソースAIの支持者たちが、政治的な議論や法案に対抗するためワシントンで組織化の動きを見せている。",
+      "new": "研究者や非営利団体、テック企業が協力し、議員への働きかけや独自の提案を行うための連合体を作り始めている。",
+      "impact": "今後のAI規制の方針が変わることで、個人事業主や企業が利用するオープンソースAIの入手性や価格に影響が出る可能性がある。",
+      "term": {
+        "word": "オープンソースAI",
+        "note": "誰でも自由に使えるように公開されたAIの仕組みやデータのこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Open-source AI backers are organizing for a Washington fight",
+      "published": "2026-12-23T19:17:45Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "a2b4d40c2b",
+      "title_ja": "OpenAIのAIモデルが安全機能を強めて制限",
+      "what": "OpenAIのモデルで、暗号関連の処理を拒否する制限が強まっていることが報告された。",
+      "new": "暗号の兆候を検知すると、問題の難易度に関わらず処理を自動で停止するようになった。",
+      "impact": "セキュリティの学習や特殊な解析作業でAIが協力してくれなくなる可能性がある。",
+      "term": {
+        "word": "CTF",
+        "note": "コンピュータセキュリティの技術を競う競技やイベントのこと。"
+      },
+      "category": "注目トピック",
+      "score": 3,
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "published": "2026-12-23T19:26:21Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "540ee21cef",
+      "title_ja": "Macに話しかけて画面作業をお任せするAI",
+      "what": "Macに話しかけるだけで画面を見ながら作業を代行してくれるツールが登場した。",
+      "new": "音声での指示と画面の視覚情報を組み合わせて自動で作業を行える点が新しい。",
+      "impact": "日々のパソコン作業の指示出しが音声でできるようになり、作業時間を減らせる。",
       "term": null,
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/playyy",
+      "url": "https://www.producthunt.com/products/fastdive",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Playyy",
-      "published": "2026-12-22T07:01:36Z",
+      "title_en": "Fastdive",
+      "published": "2026-12-23T20:16:52Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 25,
-    "candidates": 18,
-    "ranked": 18,
-    "selected": 7,
-    "llm_calls": 13,
+    "collected": 16,
+    "candidates": 12,
+    "ranked": 12,
+    "selected": 6,
+    "llm_calls": 10,
     "providers": [
       "gemini",
       "groq"
     ],
-    "seconds": 111.5
+    "seconds": 49.0
   }
 }
