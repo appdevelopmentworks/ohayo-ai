@@ -1,145 +1,62 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-25T21:58:21.600744Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T20:57:05.944619Z",
   "weather": "sunny",
   "digest": [
-    "ChatGPTで効果音生成、Codexは作曲禁止に",
-    "軽量モデルNeutrino-2、高度な推論が可能",
-    "Macノッチ音声アシ、ElevenLabs自動化ツール"
+    "ノートPC用AI、最高性能との差約11ヶ月に",
+    "プログラミング分野では差が5〜7ヶ月へ縮小",
+    "Google Flow Agentで60秒動画が自動作成"
   ],
-  "mascot_line": "今日は穏やかなお天気。AIの新しい便利機能、ぜひ試してみてくださいね。",
+  "mascot_line": "今日は穏やかな晴れ。AIの進化が身近に感じられる一日ですね。",
   "articles": [
     {
-      "id": "eddc298fb3",
-      "title_ja": "ChatGPTでリアルな効果音が作れるように",
-      "what": "ゲームや動画向けの本物そっくりな音を生成できる機能が登場した。",
-      "new": "ChatGPTやCodexで手軽に音声素材を作れるようになったこと。",
-      "impact": "動画やアニメーションの制作時に、ぴったりの効果音を簡単に用意できるようになる。",
+      "id": "a9af9ae659",
+      "title_ja": "ノートPCで動くAI、最高性能との差は約11ヶ月に",
+      "what": "ノートPCサイズで動く軽量な公開型AIモデルが、最高性能のAIのレベルに約11ヶ月遅れで迫っている。",
+      "new": "プログラミングや科学技術の分野では最高性能との差が5〜7ヶ月とさらに縮まっている。",
+      "impact": "自分のパソコン上で高性能なAIを動かせるようになり、仕事での活用がさらに便利になる。",
       "term": {
-        "word": "Codex",
-        "note": "AIを使ってプログラムのコード作成を支援してくれるツールのこと。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Sound Generation in ChatGPT and Codex",
-      "published": "2026-12-24T10:32:34Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "b37816112f",
-      "title_ja": "AIがMIDIなどの音楽データの作成を拒否する不具合",
-      "what": "OpenAI Codexなどのモデルが、MIDIやコードを使った直接的な音楽の作成を拒否するようになった。",
-      "new": "音声機能の統合により、編集可能な音楽データの作成ができなくなり、音声ファイルの生成に置き換わった。",
-      "impact": "音楽制作やゲーム開発などで、編集可能なMIDIデータを使った作業ができなくなり、不便になる。",
-      "term": {
-        "word": "MIDI",
-        "note": "楽器の演奏情報や音のデータをやり取りするための規格で、後から音の編集ができる。"
+        "word": "オープンウェイトモデル",
+        "note": "AIの頭脳にあたるデータが一般に公開されており、自分のパソコンなどで自由に動かせる仕組みのこと。"
       },
       "category": "注目トピック",
       "score": 3,
-      "url": "https://github.com/openai/codex/issues/70477",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "published": "2026-12-24T20:02:13Z",
+      "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "published": "2026-12-26T16:19:19Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "22c048dda3",
-      "title_ja": "OpenAIがCodexでの音楽作曲を禁止",
-      "what": "OpenAIが、プログラミング支援ツールであるCodexを使った音楽の作曲を禁止した。",
-      "new": "Codexの利用規約や機能において音楽の作曲ができなくなったこと。",
-      "impact": "Codexで音楽を作っていた人は、別の方法を探す必要がある。",
-      "term": {
-        "word": "Codex",
-        "note": "AIを使ってプログラミングの作業を助けてくれるツールのこと。"
-      },
-      "category": "便利なツール",
+      "id": "fdf92143ae",
+      "title_ja": "Google Flow Agentで60秒動画を作成",
+      "what": "1回のチャットで音声や音楽付きの60秒動画が作れる。",
+      "new": "チャットの指示だけで音声や音楽を含む動画を自動で作れること。",
+      "impact": "動画制作の専門知識がなくても、短時間で簡単に動画を作れるようになる。",
+      "term": null,
+      "category": "画像・動画",
       "score": 3,
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "OpenAI has banned composing music in Codex",
-      "published": "2026-12-24T12:47:51Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "de410de9cf",
-      "title_ja": "4.8GBの軽量サイズで高度な推論ができるNeutrino-2",
-      "what": "Neutrino-2という新しいAIモデルが公開された。",
-      "new": "4.8GBという小さなサイズでありながら、高度な推論機能を持っていること。",
-      "impact": "パソコンのスペックを気にせず、より手軽に賢いAIを使えるようになる。",
-      "term": {
-        "word": "推論",
-        "note": "AIが学習したデータをもとに、自分で考えて答えを導き出すこと。"
-      },
-      "category": "新モデル",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/neutrino-2",
+      "url": "https://www.producthunt.com/products/google-flow",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Neutrino-2",
-      "published": "2026-12-25T03:25:06Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "e728c69b2b",
-      "title_ja": "Macのノッチに住むオープンソースの音声アシスタント",
-      "what": "Macのノッチ部分で動作するオープンソースの音声アシスタントが登場した。",
-      "new": "パソコンの画面上部にあるノッチに直接配置して利用できる。",
-      "impact": "デスクトップ操作中に音声を使ったアシスタント機能をより手軽に呼び出せる。",
-      "term": {
-        "word": "ノッチ",
-        "note": "パソコンやスマートフォン画面の上部にある、カメラなどを収めるための小さな切り欠き部分のこと。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/hey-mint",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "HeyMint",
-      "published": "2026-12-24T21:16:34Z",
-      "summary_only": true,
-      "also_in": []
-    },
-    {
-      "id": "516de625a9",
-      "title_ja": "ElevenLabsがクリエイティブ作業を自動化するツールを公開",
-      "what": "繰り返しのクリエイティブ作業をワンクリックのツールに変換できる機能が公開された。",
-      "new": "日々の決まった制作作業を効率化できる点。",
-      "impact": "繰り返しの作業が減り、日々の仕事の時間を短縮できるようになる。",
-      "term": {
-        "word": "ElevenLabs",
-        "note": "音声合成などのAI技術でよく知られているサービスや企業の名前。"
-      },
-      "category": "便利なツール",
-      "score": 3,
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-      "source": "producthunt",
-      "source_name": "Product Hunt (AI)",
-      "title_en": "Apps in ElevenCreative",
-      "published": "2026-12-24T13:52:45Z",
+      "title_en": "Google Flow Agent",
+      "published": "2026-12-25T12:39:59Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 13,
-    "candidates": 12,
-    "ranked": 12,
-    "selected": 6,
-    "llm_calls": 10,
+    "collected": 11,
+    "candidates": 6,
+    "ranked": 6,
+    "selected": 2,
+    "llm_calls": 9,
     "providers": [
       "gemini",
       "groq"
     ],
-    "seconds": 44.9
+    "seconds": 63.4
   }
 }

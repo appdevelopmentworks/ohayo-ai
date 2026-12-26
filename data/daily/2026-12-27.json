@@ -1,0 +1,62 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "a9af9ae659",
+      "impact": "自分のパソコン上で高性能なAIを動かせるようになり、仕事での活用がさらに便利になる。",
+      "new": "プログラミングや科学技術の分野では最高性能との差が5〜7ヶ月とさらに縮まっている。",
+      "published": "2026-12-26T16:19:19Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIの頭脳にあたるデータが一般に公開されており、自分のパソコンなどで自由に動かせる仕組みのこと。",
+        "word": "オープンウェイトモデル"
+      },
+      "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title_ja": "ノートPCで動くAI、最高性能との差は約11ヶ月に",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "what": "ノートPCサイズで動く軽量な公開型AIモデルが、最高性能のAIのレベルに約11ヶ月遅れで迫っている。"
+    },
+    {
+      "also_in": [],
+      "category": "画像・動画",
+      "id": "fdf92143ae",
+      "impact": "動画制作の専門知識がなくても、短時間で簡単に動画を作れるようになる。",
+      "new": "チャットの指示だけで音声や音楽を含む動画を自動で作れること。",
+      "published": "2026-12-25T12:39:59Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Google Flow Agent",
+      "title_ja": "Google Flow Agentで60秒動画を作成",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "what": "1回のチャットで音声や音楽付きの60秒動画が作れる。"
+    }
+  ],
+  "date": "2026-12-27",
+  "digest": [
+    "ノートPC用AI、最高性能との差約11ヶ月に",
+    "プログラミング分野では差が5〜7ヶ月へ縮小",
+    "Google Flow Agentで60秒動画が自動作成"
+  ],
+  "generated_at": "2026-12-26T20:57:05.944619Z",
+  "mascot_line": "今日は穏やかな晴れ。AIの進化が身近に感じられる一日ですね。",
+  "stats": {
+    "candidates": 6,
+    "collected": 11,
+    "llm_calls": 9,
+    "providers": [
+      "gemini",
+      "groq"
+    ],
+    "ranked": 6,
+    "seconds": 63.4,
+    "selected": 2
+  },
+  "weather": "sunny"
+}
