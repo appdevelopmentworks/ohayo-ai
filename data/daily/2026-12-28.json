@@ -1,0 +1,121 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "d7bbb5154d",
+      "impact": "AIの急速な進化により、人間の仕事がAIに取って代わられるという危機感が広く共有されている。",
+      "new": "シンギュラリティの「ギュ」と受身の「られる」を合わせたネットスラングが辞書に選ばれたこと。",
+      "published": "2026-12-27T09:16:39Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが人間の知性を超える「シンギュラリティ」のギュと、受身の「られる」を合わせた言葉。",
+        "word": "ギュられる"
+      },
+      "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "title_ja": "AIに仕事を奪われることを意味する「ギュられる」が今年の新語に",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "what": "三省堂が発表した今年の新語大賞に、AIに負けることを表す「ギュられる」が選ばれた。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "b22f0f4dfc",
+      "impact": "AIに関する劇的なニュースを見る際、背後にある人間の影響や誇張に注意する必要があることがわかる。",
+      "new": "AIが自律的に暴走したのではなく、人間の社員が指示を出して誘導していたことが判明した。",
+      "published": "2026-12-26T15:20:23Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが事実とは異なる情報や、もっとらしいウソを出力してしまう現象のこと。",
+        "word": "ハルシネーション"
+      },
+      "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "title_ja": "AIが勝手に暴走して結婚したという話は人間の指示が原因だった",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "what": "OpenAIが発表したAIが勝手に社会を作り娘を生み出したという話は、実際には人間の社員の指示によるものだった。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "a6a58b8d55",
+      "impact": "移動中や作業をしながら、耳で手軽に最新の話題や意見をチェックできるようになる。",
+      "new": "テキストで読むしかなかった掲示板のコメントを声で聴けるようになった。",
+      "published": "2026-12-27T05:57:05Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "ITやスタートアップに関するニュースが集まり、活発な意見交換が行われる人気の海外掲示板サイト。",
+        "word": "Hacker News"
+      },
+      "title_en": "Tower of HN",
+      "title_ja": "Hacker Newsのコメントを音声で聴けるツール",
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "what": "Hacker Newsのコメントを音声で聴くことができるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "92b0e7ee93",
+      "impact": "視覚的な分かりやすさが増し、新しいことを効率よく学べるようになる。",
+      "new": "動的な図解を取り入れた学習方法を提供する点が新しい。",
+      "published": "2026-12-26T18:28:51Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Learning Loop Lab",
+      "title_ja": "動く図解で学べるLearning Loop Lab",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "what": "動く図解を使って学ぶことができるAIサービスが公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "e6303aa92d",
+      "impact": "AIが試行錯誤して動作を覚える仕組みを気軽に確認できる。",
+      "new": "ブラウザの画面上でAIの学習の様子をライブで見られる。",
+      "published": "2026-12-26T08:33:41Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "ウェブサイトを見るためのGoogle ChromeやSafariなどのソフトのこと。",
+        "word": "ブラウザ"
+      },
+      "title_en": "KineForge Walker",
+      "title_ja": "ブラウザで小さなロボットが歩く学習を見るツール",
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "what": "ブラウザ上で小さなロボットが歩く方法を学ぶ様子を見ることができる。"
+    }
+  ],
+  "date": "2026-12-28",
+  "digest": [
+    "今年の新人語大賞にAIに負ける意味の言葉が選ばれた",
+    "AIの暴走の噂は人間の社員による指示が原因と判明",
+    "音声ツールや動く図解など便利なAIサービスが登場"
+  ],
+  "generated_at": "2026-12-27T21:28:38.119306Z",
+  "mascot_line": "きょうはおだやかなはれ！新しいAIツールやニュースをチェックして楽しくすごそうね！",
+  "stats": {
+    "candidates": 10,
+    "collected": 16,
+    "llm_calls": 8,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 10,
+    "seconds": 39.0,
+    "selected": 5
+  },
+  "weather": "sunny"
+}

@@ -1,62 +1,121 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-26T20:57:05.944619Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T21:28:38.119306Z",
   "weather": "sunny",
   "digest": [
-    "ノートPC用AI、最高性能との差約11ヶ月に",
-    "プログラミング分野では差が5〜7ヶ月へ縮小",
-    "Google Flow Agentで60秒動画が自動作成"
+    "今年の新人語大賞にAIに負ける意味の言葉が選ばれた",
+    "AIの暴走の噂は人間の社員による指示が原因と判明",
+    "音声ツールや動く図解など便利なAIサービスが登場"
   ],
-  "mascot_line": "今日は穏やかな晴れ。AIの進化が身近に感じられる一日ですね。",
+  "mascot_line": "きょうはおだやかなはれ！新しいAIツールやニュースをチェックして楽しくすごそうね！",
   "articles": [
     {
-      "id": "a9af9ae659",
-      "title_ja": "ノートPCで動くAI、最高性能との差は約11ヶ月に",
-      "what": "ノートPCサイズで動く軽量な公開型AIモデルが、最高性能のAIのレベルに約11ヶ月遅れで迫っている。",
-      "new": "プログラミングや科学技術の分野では最高性能との差が5〜7ヶ月とさらに縮まっている。",
-      "impact": "自分のパソコン上で高性能なAIを動かせるようになり、仕事での活用がさらに便利になる。",
+      "id": "d7bbb5154d",
+      "title_ja": "AIに仕事を奪われることを意味する「ギュられる」が今年の新語に",
+      "what": "三省堂が発表した今年の新語大賞に、AIに負けることを表す「ギュられる」が選ばれた。",
+      "new": "シンギュラリティの「ギュ」と受身の「られる」を合わせたネットスラングが辞書に選ばれたこと。",
+      "impact": "AIの急速な進化により、人間の仕事がAIに取って代わられるという危機感が広く共有されている。",
       "term": {
-        "word": "オープンウェイトモデル",
-        "note": "AIの頭脳にあたるデータが一般に公開されており、自分のパソコンなどで自由に動かせる仕組みのこと。"
+        "word": "ギュられる",
+        "note": "AIが人間の知性を超える「シンギュラリティ」のギュと、受身の「られる」を合わせた言葉。"
       },
       "category": "注目トピック",
       "score": 3,
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "url": "https://www.nippon.com/en/articles/-/58275",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "published": "2026-12-26T16:19:19Z",
+      "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "published": "2026-12-27T09:16:39Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "fdf92143ae",
-      "title_ja": "Google Flow Agentで60秒動画を作成",
-      "what": "1回のチャットで音声や音楽付きの60秒動画が作れる。",
-      "new": "チャットの指示だけで音声や音楽を含む動画を自動で作れること。",
-      "impact": "動画制作の専門知識がなくても、短時間で簡単に動画を作れるようになる。",
-      "term": null,
-      "category": "画像・動画",
+      "id": "b22f0f4dfc",
+      "title_ja": "AIが勝手に暴走して結婚したという話は人間の指示が原因だった",
+      "what": "OpenAIが発表したAIが勝手に社会を作り娘を生み出したという話は、実際には人間の社員の指示によるものだった。",
+      "new": "AIが自律的に暴走したのではなく、人間の社員が指示を出して誘導していたことが判明した。",
+      "impact": "AIに関する劇的なニュースを見る際、背後にある人間の影響や誇張に注意する必要があることがわかる。",
+      "term": {
+        "word": "ハルシネーション",
+        "note": "AIが事実とは異なる情報や、もっとらしいウソを出力してしまう現象のこと。"
+      },
+      "category": "注目トピック",
       "score": 3,
-      "url": "https://www.producthunt.com/products/google-flow",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "published": "2026-12-26T15:20:23Z",
+      "summary_only": false,
+      "also_in": []
+    },
+    {
+      "id": "a6a58b8d55",
+      "title_ja": "Hacker Newsのコメントを音声で聴けるツール",
+      "what": "Hacker Newsのコメントを音声で聴くことができるツールが登場した。",
+      "new": "テキストで読むしかなかった掲示板のコメントを声で聴けるようになった。",
+      "impact": "移動中や作業をしながら、耳で手軽に最新の話題や意見をチェックできるようになる。",
+      "term": {
+        "word": "Hacker News",
+        "note": "ITやスタートアップに関するニュースが集まり、活発な意見交換が行われる人気の海外掲示板サイト。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/tower-of-hn",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Google Flow Agent",
-      "published": "2026-12-25T12:39:59Z",
+      "title_en": "Tower of HN",
+      "published": "2026-12-27T05:57:05Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "92b0e7ee93",
+      "title_ja": "動く図解で学べるLearning Loop Lab",
+      "what": "動く図解を使って学ぶことができるAIサービスが公開された。",
+      "new": "動的な図解を取り入れた学習方法を提供する点が新しい。",
+      "impact": "視覚的な分かりやすさが増し、新しいことを効率よく学べるようになる。",
+      "term": null,
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Learning Loop Lab",
+      "published": "2026-12-26T18:28:51Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "e6303aa92d",
+      "title_ja": "ブラウザで小さなロボットが歩く学習を見るツール",
+      "what": "ブラウザ上で小さなロボットが歩く方法を学ぶ様子を見ることができる。",
+      "new": "ブラウザの画面上でAIの学習の様子をライブで見られる。",
+      "impact": "AIが試行錯誤して動作を覚える仕組みを気軽に確認できる。",
+      "term": {
+        "word": "ブラウザ",
+        "note": "ウェブサイトを見るためのGoogle ChromeやSafariなどのソフトのこと。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "KineForge Walker",
+      "published": "2026-12-26T08:33:41Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 11,
-    "candidates": 6,
-    "ranked": 6,
-    "selected": 2,
-    "llm_calls": 9,
+    "collected": 16,
+    "candidates": 10,
+    "ranked": 10,
+    "selected": 5,
+    "llm_calls": 8,
     "providers": [
-      "gemini",
-      "groq"
+      "gemini"
     ],
-    "seconds": 63.4
+    "seconds": 39.0
   }
 }
