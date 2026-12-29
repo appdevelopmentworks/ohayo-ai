@@ -1,0 +1,138 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "5b47fd9501",
+      "impact": "仕事や日常の作業をより速く、正確かつクリエイティブに行えるようになる。",
+      "new": "高速でコストを抑えたGemini Heliumや、画像や音楽の編集機能が大幅に向上した。",
+      "published": "2026-12-29T15:00:00Z",
+      "score": 5,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "コンピュータやネットをサイバー攻撃から守るための仕組みや対策のこと。",
+        "word": "サイバーセキュリティ"
+      },
+      "title_en": "The latest AI news we announced in December 2026",
+      "title_ja": "Googleが12月に発表した最新AIニュースまとめ",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "what": "Googleが12月に、効率性やセキュリティを高めた新しいAIモデルや機能を多数発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "0a64d9598d",
+      "impact": "Googleの多彩なAIサービスやツールの進化をまとめて確認できる。",
+      "new": "1月から12月にかけて、GmailやChromeへのGemini機能追加や新モデルの登場など多くの発表があった。",
+      "published": "2026-12-29T15:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "Googleが開発した人工知能モデルや、それを使ったサービスの名称。",
+        "word": "Gemini"
+      },
+      "title_en": "60 of our biggest announcements in 2026",
+      "title_ja": "Googleが2026年のAIに関する主な発表60選を総括",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "what": "Googleが2026年に発表した新機能やモデルなどの主なニュース60選を月ごとに振り返った。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "267d9a2daf",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-29T14:26:54Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "title_ja": "Claudeとの対話に弁護士が必要と感じる声",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "what": "Claudeとのやり取りについて、弁護士の同席が必要なほどだと感じるという意見が投稿された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "a5d2979e5d",
+      "impact": "Webサイトや資料のデザインを簡単におしゃれに彩ることができる。",
+      "new": "動くSVGイラストを手軽に利用できる。",
+      "published": "2026-12-29T07:28:34Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "拡大しても画質が粗くならない、Webでよく使われる画像形式のこと。",
+        "word": "SVG"
+      },
+      "title_en": "Trinkets",
+      "title_ja": "小さなアニメーション付きのSVGイラスト集",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "what": "アニメーション付きの小さなSVGイラストを提供するツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "9efe3d1ba3",
+      "impact": "製品開発やプロジェクトに関する情報の検索や確認がスムーズになる。",
+      "new": "製品の質問に対して発言者やその場所まで特定できる点が新しい。",
+      "published": "2026-12-28T14:32:47Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Ask by AllthingsPM",
+      "title_ja": "製品に関する質問と発言者を探せるAIツール",
+      "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+      "what": "製品に関する質問をすると、誰がどこで言ったかを確認できるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "abc79cdddf",
+      "impact": "インターネット環境がない場所でも、スマートに音声をテキストへ変換できるようになる。",
+      "new": "容量が約35MBと非常に軽量でありながら、多彩な言語をオフラインで処理できる。",
+      "published": "2026-12-28T12:18:27Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "軽量な音声認識モデルのことで、インターネットを使わずに音声を文字へ変換できる仕組みです。",
+        "word": "TinyASR"
+      },
+      "title_en": "TinyASR by Telegram",
+      "title_ja": "Telegramが音声文字変換ツール「TinyASR」を公開",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "what": "オフラインで利用できる75言語対応の音声文字変換機能が登場した。"
+    }
+  ],
+  "date": "2026-12-30",
+  "digest": [
+    "グーグルが十二月に新機能や新モデルを多数発表した。",
+    "グーグルの一年間の主な発表やニュースが総括された。",
+    "便利な新ツールや音声文字変換機能などが登場した。"
+  ],
+  "generated_at": "2026-12-29T22:43:57.964125Z",
+  "mascot_line": "今日はくもり空だけど、新しいAIツールがたくさん登場してワクワクするね！",
+  "stats": {
+    "candidates": 17,
+    "collected": 21,
+    "llm_calls": 9,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 17,
+    "seconds": 43.9,
+    "selected": 6
+  },
+  "weather": "cloudy"
+}

@@ -761,6 +761,12 @@
     "note": "短い動画を投稿したり見たりできる人気のSNSアプリのこと。",
     "title": "TikTokの検索需要を調べるRankTheSearch"
   },
+  "TinyASR": {
+    "article_id": "abc79cdddf",
+    "date": "2026-12-30",
+    "note": "軽量な音声認識モデルのことで、インターネットを使わずに音声を文字へ変換できる仕組みです。",
+    "title": "Telegramが音声文字変換ツール「TinyASR」を公開"
+  },
   "Transformer": {
     "article_id": "a58808d0bc",
     "date": "2026-11-26",
