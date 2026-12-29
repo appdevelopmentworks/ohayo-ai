@@ -1,0 +1,118 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "5837efec41",
+      "impact": "利用しているアプリの安全性を確認する必要が出てくる。",
+      "new": "Claude Desktopに関してセキュリティ上の懸念が生じた。",
+      "published": "2026-12-28T02:32:15Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "便利な機能に見せかけてパソコンに入り込み、秘密裏に悪さをするプログラムのことです。",
+        "word": "トロイの木馬"
+      },
+      "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "title_ja": "Claude Desktopにトロイの木馬が仕込まれたとの噂",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "what": "AnthropicのエンジニアがClaude Desktopにトロイの木馬を入れたと確認した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "1710eb37c6",
+      "impact": "日々の目標管理や旅行の計画、料理の準備などがより簡単になり、生活の効率が上がる。",
+      "new": "AIモードを活用して家計管理やトレーニング計画、旅行の予約などがスムーズに行えるようになった。",
+      "published": "2026-12-28T16:00:00Z",
+      "score": 3,
+      "source": "google_ai",
+      "source_name": "Google AI (The Keyword)",
+      "summary_only": false,
+      "term": {
+        "note": "AIと対話しながら検索や計画の作成ができるGoogle検索の新機能。",
+        "word": "AIモード"
+      },
+      "title_en": "6 ways to stick to your 2027 resolutions with Search",
+      "title_ja": "Google検索が新年の目標達成をサポートする6つの機能",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "what": "Google検索を使って新年の目標達成をサポートする6つの方法が発表された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "b5ded3646b",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-28T12:36:17Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "Anthropic is stealing researchers' work and banning their accounts?",
+      "title_ja": "Anthropicのアカウント閉鎖をめぐる議論",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "what": "Anthropicが研究者の仕事を盗みアカウントをBANしたという話題がHacker Newsで共有された。"
+    },
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "594b78570a",
+      "impact": "",
+      "new": "",
+      "published": "2026-12-27T23:05:55Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": null,
+      "title_en": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "title_ja": "AnthropicのエンジニアがAIの判断について発言",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "what": "AnthropicのエンジニアがClaudeに関する意見を述べた。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "92d7c4c539",
+      "impact": "外出先や移動中でも簡単に会議の記録が残せるようになる。",
+      "new": "いつでもどこでも持ち歩いて会議のメモを残せる。",
+      "published": "2026-12-28T06:49:33Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "アップルのiPhoneやiPadで使われている基本ソフトのこと。",
+        "word": "iOS"
+      },
+      "title_en": "Willow Notetaker for iOS",
+      "title_ja": "スマホで会議のメモが取れるWillow",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "what": "iOS端末で使える会議用メモ作成ツールが登場した。"
+    }
+  ],
+  "date": "2026-12-29",
+  "digest": [
+    "クロードデスクトップに懸念と議論",
+    "グーグル検索の新機能で目標達成",
+    "スマホで使える会議用メモが登場"
+  ],
+  "generated_at": "2026-12-29T01:08:43.699616Z",
+  "mascot_line": "おはよう！今日は穏やかな晴れだから、便利なツールを使って楽しく目標に向かって進もうね！",
+  "stats": {
+    "candidates": 9,
+    "collected": 13,
+    "llm_calls": 7,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 9,
+    "seconds": 33.0,
+    "selected": 5
+  },
+  "weather": "sunny"
+}
