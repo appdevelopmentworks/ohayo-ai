@@ -1,0 +1,81 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "注目トピック",
+      "id": "2621724d6d",
+      "impact": "AIが言葉を理解して文章を作る仕組みの基礎を直感的に理解できるようになる。",
+      "new": "シンプルな予測モデルから、文脈に合わせて確率を変化させる仕組みまでを段階的に説明している点。",
+      "published": "2026-12-30T16:38:29Z",
+      "score": 3,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "AIが文章を処理するときの言葉や記号の最小単位のこと。",
+        "word": "トークン"
+      },
+      "title_en": "How LLMs work, an intuitive and visual guide",
+      "title_ja": "大規模言語モデルの仕組みを視覚的に解説したガイド",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "what": "大規模言語モデルが文章の次の言葉を予測する仕組みについて、基本から分かりやすく解説した記事。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "de3bec50ea",
+      "impact": "インターネット接続を気にせず、自分のペースでAIを使った画像や動画の作成を楽しめる。",
+      "new": "外部のサーバーを使わず手元のパソコン環境で多様な創作ができる。",
+      "published": "2026-12-31T04:02:02Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "外部のサーバーではなく、自分のパソコンの中にAIを置いて動かす仕組みのこと。",
+        "word": "ローカルAI"
+      },
+      "title_en": "Unsloth Creative Studio",
+      "title_ja": "自分のパソコンで画像や動画を作れるAIツール",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "what": "自分のパソコン上で動くAIを使って画像や動画、音声を作成できるツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "bed9cca783",
+      "impact": "音楽の練習やリミックス作業が手軽になり、音声の編集がしやすくなる。",
+      "new": "",
+      "published": "2026-12-30T12:14:35Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Stem Fission by Meta",
+      "title_ja": "Metaが曲をボーカルや楽器ごとに分けるツールを公開",
+      "url": "https://www.producthunt.com/products/meta",
+      "what": "任意の曲をボーカルやドラム、ベースなどに分解できるツールが公開された。"
+    }
+  ],
+  "date": "2027-01-01",
+  "digest": [
+    "大規模言語モデルの仕組みを視覚的に解説したガイドが登場した",
+    "自分のパソコンで画像や動画を作れるAIツールが公開された",
+    "Metaが曲をボーカルや楽器ごとに分けるツールを公開した"
+  ],
+  "generated_at": "2026-12-31T22:41:48.066777Z",
+  "mascot_line": "きょうはおだやかないい天気だね！便利なツールを使って楽しくAIにふれあおう！",
+  "stats": {
+    "candidates": 11,
+    "collected": 13,
+    "llm_calls": 5,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 11,
+    "seconds": 22.6,
+    "selected": 3
+  },
+  "weather": "sunny"
+}

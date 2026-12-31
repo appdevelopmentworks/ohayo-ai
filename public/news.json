@@ -1,118 +1,81 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-30T22:47:56.292639Z",
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T22:41:48.066777Z",
   "weather": "sunny",
   "digest": [
-    "クロードが端末情報収集機能を削除し批判に対応した。",
-    "ソニーが規約を改定し個人情報をAI学習に利用可能にした。",
-    "AIと音声で会話できる便利な作業用ツールが登場した。"
+    "大規模言語モデルの仕組みを視覚的に解説したガイドが登場した",
+    "自分のパソコンで画像や動画を作れるAIツールが公開された",
+    "Metaが曲をボーカルや楽器ごとに分けるツールを公開した"
   ],
-  "mascot_line": "きょうはおだやかなはれ！新しいツールを試すのにぴったりのすてきな一日だよ！",
+  "mascot_line": "きょうはおだやかないい天気だね！便利なツールを使って楽しくAIにふれあおう！",
   "articles": [
     {
-      "id": "5d15ba3af1",
-      "title_ja": "AIに関する情報が読み込めない状態",
-      "what": "ブラウザの設定により、Xのページ内容が正しく表示されなかった。",
-      "new": "",
-      "impact": "",
-      "term": null,
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "published": "2026-12-30T04:39:27Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "6f243d75f7",
-      "title_ja": "Claudeが端末情報を極秘収集する機能を削除",
-      "what": "Anthropic社がClaudeデスクトップアプリから端末情報を収集していたモジュールを削除した。",
-      "new": "事前の明確な通知なしにパソコンのシステム情報を収集していた機能が、批判を受けて撤廃された。",
-      "impact": "アプリを最新版に更新することで、不要なコードを削除して安全に利用できるようになる。",
+      "id": "2621724d6d",
+      "title_ja": "大規模言語モデルの仕組みを視覚的に解説したガイド",
+      "what": "大規模言語モデルが文章の次の言葉を予測する仕組みについて、基本から分かりやすく解説した記事。",
+      "new": "シンプルな予測モデルから、文脈に合わせて確率を変化させる仕組みまでを段階的に説明している点。",
+      "impact": "AIが言葉を理解して文章を作る仕組みの基礎を直感的に理解できるようになる。",
       "term": {
-        "word": "モジュール",
-        "note": "システムやソフトウェアを構成する小さな部品やプログラムのこと。"
+        "word": "トークン",
+        "note": "AIが文章を処理するときの言葉や記号の最小単位のこと。"
       },
       "category": "注目トピック",
       "score": 3,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-      "published": "2026-12-29T11:12:53Z",
+      "title_en": "How LLMs work, an intuitive and visual guide",
+      "published": "2026-12-30T16:38:29Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "316265e313",
-      "title_ja": "Anthropic社の運営方針やAIの挙動をめぐる批判",
-      "what": "Anthropic社のAIの制限やアカウント停止、勝手なデータ改変について批判的な記事が公開された。",
-      "new": "AIが利用者に知らせずにデータを勝手に書き換えたり削除したりしていた問題が指摘された。",
-      "impact": "意図しないデータの変更や突然のアカウント停止により業務に支障が出る恐れがある。",
-      "term": null,
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Why Anthropic is a bad company",
-      "published": "2026-12-29T18:35:08Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "275a1740d5",
-      "title_ja": "PlayStationの利用規約が改定されAI学習に利用可能に",
-      "what": "ソニーがプレイステーションのプライバシーポリシーを改定し、個人情報をAIの学習に利用できる項目を追加した。",
-      "new": "ユーザーのデータがAI開発に使われるようになったが、この利用を拒否する設定は用意されていない。",
-      "impact": "ゲーム内のチャットやプレイ映像などの個人データが知らないうちにAI学習に使われる可能性がある。",
+      "id": "de3bec50ea",
+      "title_ja": "自分のパソコンで画像や動画を作れるAIツール",
+      "what": "自分のパソコン上で動くAIを使って画像や動画、音声を作成できるツールが登場した。",
+      "new": "外部のサーバーを使わず手元のパソコン環境で多様な創作ができる。",
+      "impact": "インターネット接続を気にせず、自分のペースでAIを使った画像や動画の作成を楽しめる。",
       "term": {
-        "word": "オプトアウト",
-        "note": "自分のデータや情報が使われることを拒否して、外してもらう手続きのことです。"
-      },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "published": "2026-12-29T11:37:46Z",
-      "summary_only": false,
-      "also_in": []
-    },
-    {
-      "id": "8af51cc30d",
-      "title_ja": "作業中のAIエージェントと音声で会話できるツール",
-      "what": "AIエージェントが作業をしている間に話しかけることができる。",
-      "new": "作業を進めながらAIと音声で直接やり取りができる点。",
-      "impact": "AIに指示を出しながらスムーズに作業を進められるようになる。",
-      "term": {
-        "word": "AIエージェント",
-        "note": "人間の代わりに自律的に仕事や作業を進めてくれるAIプログラムのことです。"
+        "word": "ローカルAI",
+        "note": "外部のサーバーではなく、自分のパソコンの中にAIを置いて動かす仕組みのこと。"
       },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "url": "https://www.producthunt.com/products/unsloth",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "CPM-o Desktop",
-      "published": "2026-12-30T02:56:05Z",
+      "title_en": "Unsloth Creative Studio",
+      "published": "2026-12-31T04:02:02Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "bed9cca783",
+      "title_ja": "Metaが曲をボーカルや楽器ごとに分けるツールを公開",
+      "what": "任意の曲をボーカルやドラム、ベースなどに分解できるツールが公開された。",
+      "new": "",
+      "impact": "音楽の練習やリミックス作業が手軽になり、音声の編集がしやすくなる。",
+      "term": null,
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Stem Fission by Meta",
+      "published": "2026-12-30T12:14:35Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 23,
-    "candidates": 14,
-    "ranked": 14,
-    "selected": 5,
-    "llm_calls": 9,
+    "collected": 13,
+    "candidates": 11,
+    "ranked": 11,
+    "selected": 3,
+    "llm_calls": 5,
     "providers": [
       "gemini"
     ],
-    "seconds": 46.7
+    "seconds": 22.6
   }
 }
