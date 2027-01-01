@@ -1,0 +1,121 @@
+{
+  "articles": [
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "bf63ea3e0b",
+      "impact": "プログラミングやデータ分析などの専門作業が、これまでより低コストで高速に処理できるようになる。",
+      "new": "宇宙開発や自動運転の現場で使われる実際のテストで、従来の公開モデルを超える性能を記録した。",
+      "published": "2026-12-31T20:43:39Z",
+      "score": 4,
+      "source": "hn",
+      "source_name": "Hacker News",
+      "summary_only": false,
+      "term": {
+        "note": "外部のシステムやアプリから、AIの機能やデータを呼び出して利用できるようにする仕組みのこと。",
+        "word": "API"
+      },
+      "title_en": "Grok 5",
+      "title_ja": "プログラミングや技術開発に強いAI「Grok 5」のベータ版が登場",
+      "url": "https://spacexsi.com/news/grok-5",
+      "what": "エンジニアリングや数学などの難問に向けた新しいAIモデル「Grok 5」のベータ版が公開された。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "9c75019f39",
+      "impact": "仕事の企画出しやブレインストーミングの効率を上げることができる。",
+      "new": "AIを使って思考やアイデアを自動で整理し広げることができる点。",
+      "published": "2026-12-31T23:26:03Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "広がりが制限されず、どこまでも書き込めるデジタル上の作業スペースのこと。",
+        "word": "無限のキャンバス"
+      },
+      "title_en": "DoTell",
+      "title_ja": "AIがアイデアを無限のキャンバスに整理するDoTell",
+      "url": "https://www.producthunt.com/products/dotell",
+      "what": "AIがあなたのアイデアをマッピングして無限のキャンバスに整理するツールが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "新モデル",
+      "id": "0ecb520d6a",
+      "impact": "将来的に多様な作業をこなすロボットが普及し、仕事や生活の自動化が進む。",
+      "new": "1つのAIモデルで多様な現実のロボット作業をこなせるようになったこと。",
+      "published": "2026-12-31T20:38:58Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "AIの頭脳にあたる部分で、データから学習して判断や作業を行う仕組みのこと。",
+        "word": "AIモデル"
+      },
+      "title_en": "Xiaomi-Robotics-2",
+      "title_ja": "Xiaomiが200以上のロボット作業に対応するAIを発表",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "what": "Xiaomiが200以上の実際のロボット作業を行える1つのAIモデルを発表した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "09a6bd5763",
+      "impact": "動画で気になった美味しそうな料理の名前を簡単に調べて、自分で作ったり注文したりできるようになる。",
+      "new": "動画をみるだけで、そこに映っている食べ物をすぐに見つけ出せる点が新しい。",
+      "published": "2026-12-31T19:05:48Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": null,
+      "title_en": "Spotyum",
+      "title_ja": "動画内の食べ物の名前を調べられるSpotyum",
+      "url": "https://www.producthunt.com/products/spotyum",
+      "what": "動画に映った食べ物の名前を特定し、注文や調理ができるサービスが登場した。"
+    },
+    {
+      "also_in": [],
+      "category": "便利なツール",
+      "id": "55221f4da9",
+      "impact": "音楽制作での耳コピやデータ入力の作業が効率化できる。",
+      "new": "ドラムの音符を94パーセントの精度で正しく認識して変換できる。",
+      "published": "2026-12-31T15:37:45Z",
+      "score": 3,
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "summary_only": true,
+      "term": {
+        "note": "楽器の演奏データを音の高さや長さとして記録する規格のこと。",
+        "word": "MIDI"
+      },
+      "title_en": "Audial Audio to MIDI",
+      "title_ja": "音源をMIDIに変換できるツール",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "what": "任意の音源データをMIDIに変換できるツールが登場した。"
+    }
+  ],
+  "date": "2027-01-02",
+  "digest": [
+    "プログラミングや難問に強い新しいAIモデルグロック5が登場",
+    "シャオミが二百以上の作業に対応するロボット用AIを発表",
+    "アイデア整理や動画の食べ物特定など便利なツールが登場"
+  ],
+  "generated_at": "2027-01-01T22:47:05.769922Z",
+  "mascot_line": "きょうは青空が広がるおだやかなAI天気！便利な道具で楽しく学習しようね。",
+  "stats": {
+    "candidates": 19,
+    "collected": 22,
+    "llm_calls": 9,
+    "providers": [
+      "gemini"
+    ],
+    "ranked": 19,
+    "seconds": 44.8,
+    "selected": 5
+  },
+  "weather": "sunny"
+}

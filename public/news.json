@@ -1,81 +1,121 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2026-12-31T22:41:48.066777Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T22:47:05.769922Z",
   "weather": "sunny",
   "digest": [
-    "大規模言語モデルの仕組みを視覚的に解説したガイドが登場した",
-    "自分のパソコンで画像や動画を作れるAIツールが公開された",
-    "Metaが曲をボーカルや楽器ごとに分けるツールを公開した"
+    "プログラミングや難問に強い新しいAIモデルグロック5が登場",
+    "シャオミが二百以上の作業に対応するロボット用AIを発表",
+    "アイデア整理や動画の食べ物特定など便利なツールが登場"
   ],
-  "mascot_line": "きょうはおだやかないい天気だね！便利なツールを使って楽しくAIにふれあおう！",
+  "mascot_line": "きょうは青空が広がるおだやかなAI天気！便利な道具で楽しく学習しようね。",
   "articles": [
     {
-      "id": "2621724d6d",
-      "title_ja": "大規模言語モデルの仕組みを視覚的に解説したガイド",
-      "what": "大規模言語モデルが文章の次の言葉を予測する仕組みについて、基本から分かりやすく解説した記事。",
-      "new": "シンプルな予測モデルから、文脈に合わせて確率を変化させる仕組みまでを段階的に説明している点。",
-      "impact": "AIが言葉を理解して文章を作る仕組みの基礎を直感的に理解できるようになる。",
+      "id": "bf63ea3e0b",
+      "title_ja": "プログラミングや技術開発に強いAI「Grok 5」のベータ版が登場",
+      "what": "エンジニアリングや数学などの難問に向けた新しいAIモデル「Grok 5」のベータ版が公開された。",
+      "new": "宇宙開発や自動運転の現場で使われる実際のテストで、従来の公開モデルを超える性能を記録した。",
+      "impact": "プログラミングやデータ分析などの専門作業が、これまでより低コストで高速に処理できるようになる。",
       "term": {
-        "word": "トークン",
-        "note": "AIが文章を処理するときの言葉や記号の最小単位のこと。"
+        "word": "API",
+        "note": "外部のシステムやアプリから、AIの機能やデータを呼び出して利用できるようにする仕組みのこと。"
       },
-      "category": "注目トピック",
-      "score": 3,
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "category": "新モデル",
+      "score": 4,
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "hn",
       "source_name": "Hacker News",
-      "title_en": "How LLMs work, an intuitive and visual guide",
-      "published": "2026-12-30T16:38:29Z",
+      "title_en": "Grok 5",
+      "published": "2026-12-31T20:43:39Z",
       "summary_only": false,
       "also_in": []
     },
     {
-      "id": "de3bec50ea",
-      "title_ja": "自分のパソコンで画像や動画を作れるAIツール",
-      "what": "自分のパソコン上で動くAIを使って画像や動画、音声を作成できるツールが登場した。",
-      "new": "外部のサーバーを使わず手元のパソコン環境で多様な創作ができる。",
-      "impact": "インターネット接続を気にせず、自分のペースでAIを使った画像や動画の作成を楽しめる。",
+      "id": "9c75019f39",
+      "title_ja": "AIがアイデアを無限のキャンバスに整理するDoTell",
+      "what": "AIがあなたのアイデアをマッピングして無限のキャンバスに整理するツールが登場した。",
+      "new": "AIを使って思考やアイデアを自動で整理し広げることができる点。",
+      "impact": "仕事の企画出しやブレインストーミングの効率を上げることができる。",
       "term": {
-        "word": "ローカルAI",
-        "note": "外部のサーバーではなく、自分のパソコンの中にAIを置いて動かす仕組みのこと。"
+        "word": "無限のキャンバス",
+        "note": "広がりが制限されず、どこまでも書き込めるデジタル上の作業スペースのこと。"
       },
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/unsloth",
+      "url": "https://www.producthunt.com/products/dotell",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Unsloth Creative Studio",
-      "published": "2026-12-31T04:02:02Z",
+      "title_en": "DoTell",
+      "published": "2026-12-31T23:26:03Z",
       "summary_only": true,
       "also_in": []
     },
     {
-      "id": "bed9cca783",
-      "title_ja": "Metaが曲をボーカルや楽器ごとに分けるツールを公開",
-      "what": "任意の曲をボーカルやドラム、ベースなどに分解できるツールが公開された。",
-      "new": "",
-      "impact": "音楽の練習やリミックス作業が手軽になり、音声の編集がしやすくなる。",
+      "id": "0ecb520d6a",
+      "title_ja": "Xiaomiが200以上のロボット作業に対応するAIを発表",
+      "what": "Xiaomiが200以上の実際のロボット作業を行える1つのAIモデルを発表した。",
+      "new": "1つのAIモデルで多様な現実のロボット作業をこなせるようになったこと。",
+      "impact": "将来的に多様な作業をこなすロボットが普及し、仕事や生活の自動化が進む。",
+      "term": {
+        "word": "AIモデル",
+        "note": "AIの頭脳にあたる部分で、データから学習して判断や作業を行う仕組みのこと。"
+      },
+      "category": "新モデル",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Xiaomi-Robotics-2",
+      "published": "2026-12-31T20:38:58Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "09a6bd5763",
+      "title_ja": "動画内の食べ物の名前を調べられるSpotyum",
+      "what": "動画に映った食べ物の名前を特定し、注文や調理ができるサービスが登場した。",
+      "new": "動画をみるだけで、そこに映っている食べ物をすぐに見つけ出せる点が新しい。",
+      "impact": "動画で気になった美味しそうな料理の名前を簡単に調べて、自分で作ったり注文したりできるようになる。",
       "term": null,
       "category": "便利なツール",
       "score": 3,
-      "url": "https://www.producthunt.com/products/meta",
+      "url": "https://www.producthunt.com/products/spotyum",
       "source": "producthunt",
       "source_name": "Product Hunt (AI)",
-      "title_en": "Stem Fission by Meta",
-      "published": "2026-12-30T12:14:35Z",
+      "title_en": "Spotyum",
+      "published": "2026-12-31T19:05:48Z",
+      "summary_only": true,
+      "also_in": []
+    },
+    {
+      "id": "55221f4da9",
+      "title_ja": "音源をMIDIに変換できるツール",
+      "what": "任意の音源データをMIDIに変換できるツールが登場した。",
+      "new": "ドラムの音符を94パーセントの精度で正しく認識して変換できる。",
+      "impact": "音楽制作での耳コピやデータ入力の作業が効率化できる。",
+      "term": {
+        "word": "MIDI",
+        "note": "楽器の演奏データを音の高さや長さとして記録する規格のこと。"
+      },
+      "category": "便利なツール",
+      "score": 3,
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "source": "producthunt",
+      "source_name": "Product Hunt (AI)",
+      "title_en": "Audial Audio to MIDI",
+      "published": "2026-12-31T15:37:45Z",
       "summary_only": true,
       "also_in": []
     }
   ],
   "stats": {
-    "collected": 13,
-    "candidates": 11,
-    "ranked": 11,
-    "selected": 3,
-    "llm_calls": 5,
+    "collected": 22,
+    "candidates": 19,
+    "ranked": 19,
+    "selected": 5,
+    "llm_calls": 9,
     "providers": [
       "gemini"
     ],
-    "seconds": 22.6
+    "seconds": 44.8
   }
 }
